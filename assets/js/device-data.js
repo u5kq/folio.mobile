@@ -120,12 +120,16 @@ const deviceOverrides={
 devices.forEach(d=>{const v=deviceOverrides[d.id];if(v)Object.assign(d,v);});
 const DEVICE_IMAGE_ASSETS={
 "iphone-17":{url:"https://shop.uqmobile.jp/system/images/audevices/au-iphone-17.jpg",source:"UQ mobile オンラインショップ",sourceUrl:"https://shop.uqmobile.jp/shop/lineup/"},
+"iphone-17-pro-max":{url:"https://shop.uqmobile.jp/system/images/audevices/au-iphone-17-pro-max.jpg",source:"UQ mobile オンラインショップ",sourceUrl:"https://shop.uqmobile.jp/shop/lineup/"},
+"iphone-air":{url:"https://shop.uqmobile.jp/system/images/audevices/au-iphone-air.jpg",source:"UQ mobile オンラインショップ",sourceUrl:"https://shop.uqmobile.jp/shop/lineup/"},
 "iphone-17-pro":{url:"https://shop.uqmobile.jp/system/images/audevices/au-iphone-17-pro.jpg",source:"UQ mobile オンラインショップ",sourceUrl:"https://shop.uqmobile.jp/shop/lineup/"},
 "iphone-17e":{url:"https://shop.uqmobile.jp/system/images/audevices/au-iphone-17-e.jpg",source:"UQ mobile オンラインショップ",sourceUrl:"https://shop.uqmobile.jp/shop/lineup/"},
 "pixel-10a":{url:"https://shop.uqmobile.jp/system/images/audevices/au-google-pixel-10-a.jpg",source:"UQ mobile オンラインショップ",sourceUrl:"https://shop.uqmobile.jp/shop/lineup/"},
 "galaxy-s26":{url:"https://shop.uqmobile.jp/system/images/audevices/au-galaxy-s-26.jpg",source:"UQ mobile オンラインショップ",sourceUrl:"https://shop.uqmobile.jp/shop/lineup/"},
 "xperia-1-viii":{url:"https://shop.uqmobile.jp/system/images/audevices/au-xperia-1-viii.jpg",source:"UQ mobile オンラインショップ",sourceUrl:"https://shop.uqmobile.jp/shop/lineup/"},
 "aquos-sense10":{url:"https://shop.uqmobile.jp/system/images/audevices/au-aquos-sense-10.jpg",source:"UQ mobile オンラインショップ",sourceUrl:"https://shop.uqmobile.jp/shop/lineup/"},
+"arrows-we3":{url:"https://shop.uqmobile.jp/system/images/audevices/au-arrows-we-3.jpg",source:"UQ mobile オンラインショップ",sourceUrl:"https://shop.uqmobile.jp/shop/lineup/"},
+"uq-xperia-10-vii":{url:"https://shop.uqmobile.jp/system/images/audevices/au-xperia-10-vii.jpg",source:"UQ mobile オンラインショップ",sourceUrl:"https://shop.uqmobile.jp/shop/lineup/"},
 "xperia-10-vii":{url:"https://shop.uqmobile.jp/system/images/audevices/au-xperia-10-vii.jpg",source:"UQ mobile オンラインショップ",sourceUrl:"https://shop.uqmobile.jp/shop/lineup/"},
 "iij-oppo-find-x9":{url:"https://shop.uqmobile.jp/system/images/audevices/au-oppo-find-x9.jpg",source:"UQ mobile オンラインショップ",sourceUrl:"https://shop.uqmobile.jp/shop/lineup/"},
 };
