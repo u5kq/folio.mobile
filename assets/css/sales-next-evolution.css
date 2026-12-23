@@ -1,0 +1,39 @@
+/* folio.mobile — estimate workspace refinement */
+.sales-pro-page{overflow-x:clip}
+.sales-pro-hero,.sales-pro-shell,.sales-pro-content,.sales-pro-section{min-width:0}
+.sales-pro-content{gap:12px}
+.sales-pro-section{scroll-margin-top:116px}
+.sales-pro-section.is-step-active{animation:fmStepEnter 220ms cubic-bezier(.22,.7,.25,1) both}
+.sales-pro-section:not(.is-step-active){display:none}
+.sales-stepper{z-index:30;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.sales-stepper-items{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.sales-stepper-items button{min-width:0;white-space:nowrap}
+.sales-stepper-items button span{overflow:hidden;text-overflow:ellipsis}
+.sales-step-actions{display:grid;grid-template-columns:minmax(90px,auto) 1fr minmax(110px,auto);align-items:center;gap:12px;margin-top:24px;padding-top:16px;border-top:1px solid #ecece7}
+.sales-step-actions .sales-step-counter{text-align:center;color:#777;font-size:11px}
+.sales-step-actions button{min-height:44px;border:1px solid #deded7;border-radius:5px;padding:0 16px;background:#fff;color:#222}
+.sales-step-actions button.next{background:#171717;color:#fff;border-color:#171717}
+.sales-step-actions button:disabled{opacity:.35}
+.sales-pro-home-grid>article{align-content:start}
+.sales-pro-home-grid .sales-pro-field{display:grid;gap:6px}
+.sales-pro-home-grid input{min-height:42px}
+.sales-pro-device-preview-inner{grid-template-columns:minmax(104px,136px) minmax(0,1fr)}
+.sales-device-visual img{display:block;object-fit:contain}
+.sales-pro-line-card,.sales-step-summary-card{min-width:0}
+.sales-pro-line-fields label,.sales-pro-device-grid label{min-width:0}
+.sales-pro-line-fields input,.sales-pro-line-fields select,.sales-pro-device-grid input,.sales-pro-device-grid select{max-width:100%;min-width:0}
+@keyframes fmStepEnter{from{opacity:.55;transform:translateY(5px)}to{opacity:1;transform:none}}
+@media(max-width:680px){
+ .sales-stepper{top:58px;padding-inline:8px}
+ .sales-stepper-items{gap:2px}
+ .sales-stepper-items button{padding:7px 2px;gap:3px}
+ .sales-stepper-items button span{font-size:8px}
+ .sales-step-actions{grid-template-columns:1fr 1fr;gap:8px}
+ .sales-step-actions .sales-step-counter{grid-column:1/-1;grid-row:1}
+ .sales-step-actions button{min-height:46px;padding:0 8px}
+ .sales-pro-home-grid{grid-template-columns:minmax(0,1fr)}
+ .sales-pro-home-discount{grid-template-columns:minmax(0,1fr)}
+ .sales-pro-device-preview-inner{grid-template-columns:100px minmax(0,1fr);gap:10px}
+ .sales-device-visual{height:128px}
+}
+@media(prefers-reduced-motion:reduce){.sales-pro-section.is-step-active{animation:none}}
