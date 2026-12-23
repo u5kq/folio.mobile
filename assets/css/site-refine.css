@@ -127,3 +127,11 @@ input,select,textarea{max-width:100%}
  .maker-product-info h3{font-size:12px!important}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* Real product photography must remain unobstructed: no labels or mock-device decorations over photos. */
+.device-directory-art:has(.device-directory-photo)>span,
+.device-directory-art:has(.device-directory-photo)>b,
+.device-directory-art:has(.device-directory-photo)>small{display:none!important}
+.apple-card-photo:before,.apple-card-photo:after{content:none!important;display:none!important}
+.apple-card-photo img{position:relative;z-index:1;object-fit:contain!important;object-position:center!important}
+.device-product-art.has-real-photo>img{display:block!important;object-fit:contain!important;object-position:center!important}
