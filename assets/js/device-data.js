@@ -135,6 +135,9 @@ const DEVICE_IMAGE_ASSETS={
 "uq-xperia-10-vii":{url:"https://shop.uqmobile.jp/system/images/audevices/au-xperia-10-vii.jpg",source:"UQ mobile オンラインショップ",sourceUrl:"https://shop.uqmobile.jp/shop/lineup/"},
 "xperia-10-vii":{url:"https://shop.uqmobile.jp/system/images/audevices/au-xperia-10-vii.jpg",source:"UQ mobile オンラインショップ",sourceUrl:"https://shop.uqmobile.jp/shop/lineup/"},
 "iij-oppo-find-x9":{url:"https://shop.uqmobile.jp/system/images/audevices/au-oppo-find-x9.jpg",source:"UQ mobile オンラインショップ",sourceUrl:"https://shop.uqmobile.jp/shop/lineup/"},
+"aquos-sense11":{url:"https://jp.sharp/k-tai/products/aquos-sense11/images/morning_img08_copper_pc.jpg",source:"SHARP AQUOS sense11 公式製品ページ",sourceUrl:"https://jp.sharp/k-tai/products/aquos-sense11/"},
+"galaxy-s26-plus":{url:"https://images.samsung.com/is/image/samsung/assets/jp/s2602/specs/Galaxy-S26-Plus_Cobalt-Violet_163x346.jpg",source:"Samsung Galaxy S26+ 公式製品ページ",sourceUrl:"https://www.samsung.com/jp/smartphones/galaxy-s26/specs/"},
+"arrows-alpha2":{url:"https://www.fcnt.com/product/arrows/alpha2/images/feat01-main.webp",source:"FCNT arrows Alpha2 公式製品ページ",sourceUrl:"https://www.fcnt.com/product/arrows/alpha2/"},
 "xperia-10-viii":{url:"https://www.sony.jp/xperia/products/xperia10m8/assets/overview/gray_s.webp",source:"Sony Xperia 10 VIII 公式製品ページ",sourceUrl:"https://www.sony.jp/xperia/products/xperia10m8/"},
 "ymobile-redmi-note-17-pro-max":{url:"https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-17-pro-max-5g/pc/icon-screen05-slider-3.png",source:"Xiaomi REDMI Note 17 Pro Max 公式製品ページ",sourceUrl:"https://www.mi.com/jp/product/redmi-note-17-pro-max-5g/"},
 };
