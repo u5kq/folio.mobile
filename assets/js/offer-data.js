@@ -5,6 +5,11 @@
 window.FOLIO_OFFERS={
  verifiedAt:"2026-12-23",
  devicePrices:[
+  {carrier:"rakuten",device:"nubia-s3",price:25990,url:"https://network.mobile.rakuten.co.jp/product/smartphone/nubia-s3/",label:"nubia S3・楽天モバイル"},
+  {carrier:"rakuten",device:"aquos-sense11",price:91920,url:"https://network.mobile.rakuten.co.jp/product/smartphone/aquos-sense11/",label:"AQUOS sense11・楽天モバイル"},
+  {carrier:"rakuten",device:"arrows-alpha2",price:79900,url:"https://network.mobile.rakuten.co.jp/product/smartphone/arrows-alpha2/",label:"arrows Alpha2・楽天モバイル"},
+  {carrier:"rakuten",device:"oppo-reno15-a",price:57990,url:"https://network.mobile.rakuten.co.jp/product/smartphone/oppo-reno15-a/",label:"OPPO Reno15 A・楽天モバイル"},
+  {carrier:"rakuten",device:"arrows-we3",price:34980,url:"https://network.mobile.rakuten.co.jp/product/smartphone/arrows-we3/",label:"arrows We3・楽天モバイル"},
   {carrier:"au",device:"iphone-17",price:170800,url:"https://www.au.com/iphone/product/iphone-17/",label:"iPhone 17 256GB・au Online Shop"},
   {carrier:"au",device:"iphone-17e",price:132800,url:"https://www.au.com/iphone/",label:"iPhone 17e・au公式"},
   {carrier:"docomo",device:"iphone-17",price:199793,url:"https://www.docomo.ne.jp/iphone/",label:"iPhone 17・ドコモオンラインショップ"},
