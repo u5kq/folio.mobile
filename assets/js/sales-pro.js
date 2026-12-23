@@ -81,6 +81,7 @@ function updateEstimate(){
  const status=missing?'未入力・未確認の金額があります。表示額は確定見積もりではありません。':'入力された金額を集計しています。適用条件は公式確認が必要です。';
  $('hero-estimate-status').textContent=status;$('estimate-status').textContent=status;
  $('hearing-tip').textContent=$('scenario').selectedOptions[0].text+' ／ '+$('usage').value+' ／ 重視：'+$('priority').value+'。回線ごとの利用量・通話・端末残債も確認しましょう。';
+ $('global-estimate-note').textContent=$('discount-name').value?'共通メモ：'+$('discount-name').value:'';
  $('estimate-line-summary').innerHTML=rows.map(r=>'<article class="sales-pro-summary-row"><div><b>'+safe(r.role)+' ・ '+safe(r.provider)+' ／ '+safe(r.plan)+'</b><small>'+safe(r.device)+' / '+safe(r.method)+' / '+safe(r.usage)+'</small><div class="sales-pro-summary-tags">'+(r.missing.length?'<span>確認待ち：'+safe(r.missing.join('・'))+'</span>':'<span>入力金額集計済み</span>')+(r.discountName?'<span>'+safe(r.discountName)+'</span>':'')+'</div></div><div><small>通信 '+money(r.base+r.voice)+' − 割引 '+money(r.discount)+'<br>端末 '+money(r.deviceMonthly)+'/月</small></div><strong>'+money(r.total)+'/月</strong></article>').join('')||'<p class="sales-pro-empty">回線カードを作成すると、ここに内訳が表示されます。</p>';
 }
 lineRoot.addEventListener('input',onLineChange);lineRoot.addEventListener('change',onLineChange);
