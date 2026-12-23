@@ -127,8 +127,7 @@ const DEVICE_IMAGE_ASSETS={
 "xperia-1-viii":{url:"https://shop.uqmobile.jp/system/images/audevices/au-xperia-1-viii.jpg",source:"UQ mobile オンラインショップ",sourceUrl:"https://shop.uqmobile.jp/shop/lineup/"},
 "aquos-sense10":{url:"https://shop.uqmobile.jp/system/images/audevices/au-aquos-sense-10.jpg",source:"UQ mobile オンラインショップ",sourceUrl:"https://shop.uqmobile.jp/shop/lineup/"},
 "xperia-10-vii":{url:"https://shop.uqmobile.jp/system/images/audevices/au-xperia-10-vii.jpg",source:"UQ mobile オンラインショップ",sourceUrl:"https://shop.uqmobile.jp/shop/lineup/"},
-"oppo-find-x9":{url:"https://shop.uqmobile.jp/system/images/audevices/au-oppo-find-x9.jpg",source:"UQ mobile オンラインショップ",sourceUrl:"https://shop.uqmobile.jp/shop/lineup/"},
-"motorola-razr-60-ultra":{url:"https://shop.uqmobile.jp/system/images/audevices/au-motorola-razr-60-ultra.jpg",source:"UQ mobile オンラインショップ",sourceUrl:"https://shop.uqmobile.jp/shop/lineup/"}
+"iij-oppo-find-x9":{url:"https://shop.uqmobile.jp/system/images/audevices/au-oppo-find-x9.jpg",source:"UQ mobile オンラインショップ",sourceUrl:"https://shop.uqmobile.jp/shop/lineup/"},
 };
 window.FOLIO_DEVICES=devices.map(d=>({...d,image:d.image||DEVICE_IMAGE_ASSETS[d.id]?.url||null,imageSource:d.imageSource||DEVICE_IMAGE_ASSETS[d.id]?.source||null,imageSourceUrl:d.imageSourceUrl||DEVICE_IMAGE_ASSETS[d.id]?.sourceUrl||null,verifiedAt:"2026-12-23",price:d.price??null,storage:d.storage||[],colors:d.colors||[],specs:d.specs||{},productUrl:d.productUrl||d.makerUrl,image:d.image||null,stockStatus:d.stockStatus||"在庫・カラー・容量は販売ページで要確認"}));
 window.FOLIO_DEVICE_SOURCES={docomo:DOCOMO,softbank:SOFTBANK,au:AU_PRODUCTS,uqmobile:UQ_PRODUCTS,ymobile:Y_PRODUCTS,rakuten:RAKUTEN,iijmio:IIJ_PRODUCTS,mineo:MINEO_PRODUCTS};
