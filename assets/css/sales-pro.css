@@ -75,3 +75,7 @@
 .sales-pro-device-preview-inner a{font-size:8px;text-decoration:underline;text-underline-offset:3px}
 .device-preview-placeholder{width:58px;height:66px;display:grid;place-items:center;background:#f7f7f5;border-radius:5px;font-size:28px;color:#aaa}
 .sales-pro-line-tools button{min-height:28px}
+
+.sales-pro-proposal{border:0;background:#dce36b;color:#171717;padding:13px 19px;border-radius:3px;font:inherit;font-size:10px;font-weight:800;cursor:pointer}
+.sales-pro-proposal:hover{background:#cbd45c}
+@media(max-width:520px){.sales-pro-proposal{width:100%}}
