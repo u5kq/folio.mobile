@@ -1,0 +1,69 @@
+/* folio.mobile — consistent spacing and alignment pass */
+:root{--fm-page-width:1320px;--fm-page-gutter:clamp(16px,4.8vw,64px);--fm-block-gap:clamp(22px,3vw,36px)}
+html{scroll-padding-top:96px}
+body{line-height:1.7;text-rendering:optimizeLegibility}
+main{width:100%;min-width:0}
+main>section,main>.directory-wrap,main>.catalog-body,main>.brand-index-wrap,main>.maker-content,main>.carrier-content,main>.compare-main{min-width:0}
+.topbar{min-height:64px;height:auto;padding:10px var(--fm-page-gutter);gap:20px}
+.brand{flex-shrink:0}
+.main-nav{gap:clamp(14px,2vw,30px)}
+.main-nav a{font-size:12px;line-height:1.4}
+.store-statusbar{min-height:25px}
+.fm-section-nav{max-width:var(--fm-page-width);width:100%}
+.fm-breadcrumb{max-width:var(--fm-page-width);width:100%;line-height:1.5}
+.directory-hero,.catalog-hero,.brand-index-hero,.compare-hero{padding:clamp(34px,5vw,66px) var(--fm-page-gutter) clamp(26px,3vw,42px)}
+.directory-wrap,.catalog-body,.brand-index-wrap,.maker-content,.carrier-content,.compare-main{width:min(100%,var(--fm-page-width));margin-inline:auto;padding-inline:var(--fm-page-gutter)}
+.detail-content,.device-product-content{width:min(100%,var(--fm-page-width));margin-inline:auto}
+.provider-grid,.device-directory-grid,.maker-grid,.carrier-grid,.maker-products,.brand-plan-grid{align-items:stretch}
+.provider-card,.device-directory-card,.maker-index-card,.carrier-index-card,.maker-product-card,.brand-plan-card{height:100%;min-width:0}
+.provider-card,.maker-product-card,.brand-plan-card{border-color:#e9e9e6}
+.provider-copy h2,.maker-product-info h3,.carrier-product-name h2{overflow-wrap:anywhere}
+.device-directory-copy p,.maker-product-info p,.provider-copy p{line-height:1.7}
+.device-directory-art,.maker-product-visual,.device-product-art{display:flex;align-items:center;justify-content:center}
+.device-directory-photo,.maker-product-visual img,.device-product-art img{max-width:100%;max-height:100%}
+.detail-section,.side-panel,.catalog-panel,.provider-device-showcase{min-width:0}
+.detail-section h2,.catalog-panel h2,.side-panel h2{line-height:1.45}
+.fm-section-nav a{transition:background .18s,border-color .18s,color .18s}
+button,.pill,.main-nav a,.fm-section-nav a{touch-action:manipulation}
+input,select,textarea{min-height:42px;border-radius:5px}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline-offset:3px}
+.footer{width:100%;margin-top:clamp(32px,5vw,58px)}
+.footer-bottom{justify-content:space-between}
+.sales-pro-hero{width:100%;max-width:1440px;margin-inline:auto}
+.sales-pro-shell{max-width:1320px}
+.sales-pro-content{gap:18px}
+.sales-pro-section{scroll-margin-top:132px}
+.sales-pro-section-head{align-items:flex-start}
+.sales-pro-section-head p{line-height:1.8}
+.sales-pro-field{min-width:0}
+.sales-pro-field>span{line-height:1.5}
+.sales-pro-line-card,.sales-pro-home-grid>article,.sales-pro-cost-grid>article{height:100%}
+.sales-pro-estimate-metrics article{display:flex;flex-direction:column;justify-content:space-between;gap:8px}
+.sales-stepper{box-shadow:0 5px 18px #00000008}
+@media(max-width:760px){
+ :root{--fm-page-gutter:16px}
+ .topbar{min-height:58px;height:58px;padding-inline:16px}
+ .main-nav{gap:0}
+ .main-nav a{font-size:13px}
+ .fm-section-nav{gap:6px;padding:10px 16px}
+ .fm-section-nav a{padding:7px 10px}
+ .directory-hero,.catalog-hero,.brand-index-hero,.compare-hero{padding:34px 16px 24px}
+ .directory-wrap,.catalog-body,.brand-index-wrap,.maker-content,.carrier-content,.compare-main{padding-inline:16px}
+ .detail-content,.device-product-content{padding:22px 16px 48px}
+ .provider-grid,.device-directory-grid,.maker-grid,.carrier-grid{gap:10px}
+ .provider-device-showcase{margin-inline:12px}
+ .sales-pro-shell{width:calc(100% - 24px)}
+ .sales-pro-content{gap:12px}
+ .sales-pro-section{scroll-margin-top:118px}
+ .sales-stepper{top:58px}
+ .sales-stepper-items button{min-width:0}
+ .sales-step-actions{margin-top:18px}
+ .footer{padding-inline:16px}
+}
+@media(max-width:390px){
+ .brand{font-size:16px}
+ .brand-mark{width:28px;height:28px}
+ .store-statusbar{letter-spacing:.02em}
+ .sales-stepper-items button span{letter-spacing:-.03em}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
