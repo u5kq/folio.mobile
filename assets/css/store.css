@@ -21,3 +21,52 @@
 .device-directory-art{background:linear-gradient(145deg,#f5f4ef,#e9e8e1)!important;border-bottom:1px solid #e5e2d8}
 .result-count{padding:8px 0;border-bottom:1px solid #eceae2}
 @media(max-width:760px){.store-statusbar span:nth-child(2){display:none}}
+
+/* Unified page grid and spacing */
+:root{--counter-width:1180px;--counter-gutter:clamp(16px,4vw,52px)}
+body{min-width:320px}
+main{width:min(100% - var(--counter-gutter)*2,var(--counter-width));margin-inline:auto;padding-bottom:54px}
+.topbar{padding-inline:var(--counter-gutter)!important}
+.store-statusbar{padding-inline:var(--counter-gutter)!important;position:relative;z-index:5}
+main>.directory-hero,main>.catalog-hero,main>.compare-hero,main>.sales-hero,main>.brand-detail-hero,main>.device-detail-head{margin-inline:calc(var(--counter-gutter)*-1);padding-inline:var(--counter-gutter)!important}
+main>.breadcrumbs{padding-top:17px;padding-bottom:12px}
+.directory-hero,.catalog-hero,.compare-hero{padding-top:36px!important;padding-bottom:32px!important}
+.directory-wrap,.catalog-body,.compare-main{padding-top:28px!important;padding-bottom:34px!important}
+.directory-intro{display:flex;align-items:end;justify-content:space-between;gap:26px;margin-bottom:20px}
+.directory-intro>p{max-width:490px}
+.directory-toolbar,.catalog-toolbar{display:grid;grid-template-columns:minmax(220px,1fr);gap:12px;margin-bottom:16px}
+.search-box{min-height:44px}
+.filter-pills{display:flex;flex-wrap:wrap;gap:7px}
+.provider-grid,.device-directory-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.provider-card,.device-directory-card{min-width:0}
+.compare-main{max-width:1000px;margin-inline:auto}
+.compare-toolbar{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:15px}
+#provider-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.compare-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:17px}
+.comparison-result{margin-top:26px;overflow:hidden}
+.comparison-result table{min-width:620px}
+.catalog-layout,.detail-content{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:22px;align-items:start;padding-top:24px}
+.catalog-layout>div,.catalog-layout>aside,.detail-main,.detail-side{min-width:0}
+.catalog-panel,.detail-section,.side-panel{border:1px solid #e8e7e1;border-radius:7px;background:#fff;padding:20px;margin-bottom:14px}
+.catalog-panel h2,.detail-section h2{margin-top:4px}
+.spec-list>div,.profile-facts>div{display:grid;grid-template-columns:minmax(120px,.8fr) minmax(0,1.2fr);gap:16px;padding:11px 0;border-bottom:1px solid #eee}
+.spec-list>div:last-child,.profile-facts>div:last-child{border-bottom:0}
+.catalog-layout aside{position:sticky;top:78px}
+.brand-detail-hero,.device-detail-head{display:flex;align-items:center;gap:24px;padding-top:30px!important;padding-bottom:30px!important;background:#f4f3ee;border-bottom:1px solid #e5e2d8}
+.brand-detail-copy,.device-detail-head>div:last-child{min-width:0}
+.detail-content{padding-top:24px!important}
+.sales-layout{display:grid;grid-template-columns:210px minmax(0,1fr);gap:22px;align-items:start}
+.sales-sidebar{position:sticky;top:76px;min-width:0}
+.sales-main{min-width:0}
+.sales-section{scroll-margin-top:84px}
+.home-hero{padding:clamp(42px,7vw,82px) var(--counter-gutter)!important}
+.home-workspace,.home-footnote{max-width:var(--counter-width);margin-inline:auto;padding-inline:var(--counter-gutter)}
+.home-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.home-card{min-width:0}
+.footer{padding-inline:var(--counter-gutter)!important}
+.data-note{line-height:1.8;margin-top:18px}
+button,input,select{font:inherit}
+:focus-visible{outline:2px solid #a6aa00!important;outline-offset:3px}
+@media(max-width:900px){.provider-grid,.device-directory-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.home-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.catalog-layout,.detail-content{grid-template-columns:minmax(0,1fr) 250px;gap:14px}.sales-layout{grid-template-columns:170px minmax(0,1fr);gap:14px}}
+@media(max-width:680px){main{width:calc(100% - 28px);padding-bottom:32px}main>.directory-hero,main>.catalog-hero,main>.compare-hero,main>.sales-hero,main>.brand-detail-hero,main>.device-detail-head{margin-inline:-14px;padding-inline:14px!important}.directory-hero,.catalog-hero,.compare-hero{padding-top:27px!important;padding-bottom:24px!important}.directory-intro{display:block}.directory-intro>p{margin-top:10px}.provider-grid,.device-directory-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}#provider-options{grid-template-columns:1fr}.compare-toolbar{align-items:start}.compare-actions>*{flex:1}.catalog-layout,.detail-content{grid-template-columns:1fr;gap:10px}.catalog-layout aside{position:static}.catalog-panel,.detail-section,.side-panel{padding:15px;margin-bottom:10px}.brand-detail-hero,.device-detail-head{align-items:flex-start;gap:13px;padding-top:23px!important;padding-bottom:23px!important}.brand-detail-mark,.device-placeholder{flex:0 0 66px}.sales-layout{display:block}.sales-sidebar{position:static;display:flex;overflow-x:auto;gap:6px;padding:8px!important;margin-bottom:12px;white-space:nowrap}.sales-sidebar .workspace-label,.sales-sidebar .sidebar-note{display:none}.sales-sidebar>a{flex:0 0 auto}.sales-main{width:100%}.home-hero{padding:42px 14px!important}.home-workspace,.home-footnote{padding-inline:14px}.home-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.spec-list>div,.profile-facts>div{grid-template-columns:minmax(100px,.8fr) minmax(0,1.2fr);gap:8px}}
+@media(max-width:390px){.provider-grid,.device-directory-grid{grid-template-columns:1fr}.home-grid{grid-template-columns:1fr}.store-statusbar{font-size:8px}}
