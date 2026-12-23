@@ -107,3 +107,49 @@
 .sales-pro-estimate-breakdown b{font-variant-numeric:tabular-nums;white-space:nowrap}
 .sales-pro-disclaimer{max-width:900px;line-height:1.9}
 @media(max-width:680px){.sales-pro-hero{grid-template-columns:1fr;gap:18px}.sales-pro-line-fields{grid-template-columns:1fr}.sales-pro-line-fields .field-wide{grid-column:1}.sales-pro-estimate-breakdown>div{font-size:11px}.sales-pro-estimate-breakdown b{font-size:12px}}
+
+
+/* 2026-12-23 — estimate workspace clarity pass */
+.sales-pro-line-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;align-items:start}
+.sales-pro-line-card{min-width:0;overflow:hidden;border:1px solid #e4e3dc;border-radius:9px;background:#fff;box-shadow:0 5px 18px #17171708}
+.sales-pro-line-head{position:relative;flex-wrap:wrap;min-height:54px}
+.sales-pro-line-title{min-width:110px}
+.sales-pro-line-total{margin-left:auto;padding:7px 10px;border-radius:5px;background:#f0f0e9;color:#222;white-space:nowrap}
+.sales-pro-line-fields{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px;padding:18px}
+.sales-pro-line-fields label,.sales-pro-device-grid label{min-width:0}
+.sales-pro-line-card input,.sales-pro-line-card select{min-height:42px;font-size:12px;line-height:1.4}
+.sales-pro-line-card input::placeholder{color:#aaa}
+.sales-pro-device-fields{margin:0 18px 18px;padding:17px;background:#f8f8f5;border-color:#e6e5de}
+.sales-pro-device-fields-head{padding-bottom:10px;border-bottom:1px solid #e5e4dd}
+.sales-pro-device-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.sales-pro-device-grid label>span,.sales-pro-line-fields label>span{font-size:10px;line-height:1.5;color:#626262}
+.sales-pro-offer-source{grid-column:1/-1;margin:0;padding:11px 13px;border:1px solid #e7e6df;background:#fff;font-size:11px;line-height:1.7}
+.sales-pro-offer-source a{font-weight:700;color:#202020}
+.sales-pro-offer-source small{display:block;margin-top:4px;color:#777;font-size:10px;line-height:1.65}
+.sales-pro-device-preview{min-width:0}
+.sales-pro-device-preview img{max-width:100%;height:118px;object-fit:contain}
+.sales-pro-device-overview{align-items:flex-start}
+.sales-pro-device-overview p{line-height:1.8}
+.sales-pro-estimate-head{border-radius:9px}
+.sales-pro-estimate-metrics{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.sales-pro-estimate-metrics article{min-width:0;padding:14px;border:1px solid #e9e8e2;border-radius:7px;background:#fff}
+.sales-pro-estimate-metrics article b{overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.sales-pro-estimate-breakdown{border-radius:8px}
+@media(max-width:760px){
+ .sales-pro-line-fields{grid-template-columns:minmax(0,1fr);gap:12px;padding:14px}
+ .sales-pro-device-grid{grid-template-columns:minmax(0,1fr)}
+ .sales-pro-device-fields{margin:0 10px 12px;padding:12px}
+ .sales-pro-line-head{padding:11px 12px;gap:8px}
+ .sales-pro-line-tools{margin-left:auto}
+ .sales-pro-estimate-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .sales-pro-device-overview{flex-wrap:wrap}
+}
+@media(max-width:390px){
+ .sales-pro-estimate-metrics{grid-template-columns:minmax(0,1fr)}
+ .sales-pro-line-no{font-size:7px}
+ .sales-pro-line-title b{font-size:11px}
+}
+@media print{
+ .sales-pro-line-card{break-inside:avoid;box-shadow:none}
+ .sales-pro-line-fields{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
