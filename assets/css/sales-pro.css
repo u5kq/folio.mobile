@@ -177,7 +177,7 @@
 .campaign-state.is-points{background:#edf1f4;color:#36566b}
 .campaign-amount{font-size:16px;line-height:1.4;color:#202020;font-variant-numeric:tabular-nums}
 .sales-pro-device-grid [data-role="campaign-note"] a{font-weight:700;color:#222;text-decoration:underline;text-underline-offset:3px}
-.sales-pro-device-grid label:has([data-key="campaignId"]){grid-column:1/-1;padding:12px;border:1px solid #e7e6df;border-radius:7px;background:#f8f8f5}
+.sales-pro-campaign-field{grid-column:1/-1;padding:12px;border:1px solid #e7e6df;border-radius:7px;background:#f8f8f5}
 .sales-pro-campaign-confirm{display:flex;align-items:center;gap:8px;margin-top:9px;font-size:10px;color:#333}
 .sales-pro-campaign-confirm input{width:15px;min-height:0;height:15px;accent-color:#222}
 @media(max-width:760px){.sales-pro-plan-discounts{padding:12px}.sales-pro-device-grid label:has([data-key="campaignId"]){padding:10px}}
