@@ -26,7 +26,7 @@ function syncLineCount(){const n=lineRoot.querySelectorAll('.sales-pro-line-card
 function onLineChange(e){
  const card=e.target.closest('.sales-pro-line-card');if(!card)return;
  const key=e.target.dataset.key;
- if(key==='carrier'){const p=providerById(e.target.value),plan=card.querySelector('[data-key="plan"]');plan.innerHTML=planOptions(p,0);card.querySelector('[data-key="discountId"]').innerHTML=discountOptions(p,'');const fee=card.querySelector('[data-key="fee"]');fee.value='';delete fee.dataset.autoPrice;const dev=card.querySelector('[data-key="device"]');dev.innerHTML=deviceOptions('',e.target.value);card.querySelector('[data-role="device-panel"]').hidden=true;updatePlanPrice(card);updateCardMeta(card);updateDeviceNote(card);}
+ if(key==='carrier'){const p=providerById(e.target.value),plan=card.querySelector('[data-key="plan"]');plan.innerHTML=planOptions(p,0);card.querySelector('[data-key="discountId"]').innerHTML=discountOptions(p,'');const fee=card.querySelector('[data-key="fee"]');fee.value='';delete fee.dataset.autoPrice;const dev=card.querySelector('[data-key="device"]');dev.innerHTML=deviceOptions('',e.target.value);card.querySelector('[data-role="device-panel"]').hidden=true;const dl=card.querySelector('[data-role="discount-link"]');if(dl){dl.href=p?.website||'#';dl.textContent='割引条件を公式確認 ↗';}updatePlanPrice(card);updateCardMeta(card);updateDeviceNote(card);}
  if(key==='plan'||key==='usageGb'){updatePlanPrice(card);updateCardMeta(card);}
  if(key==='device'){card.querySelector('[data-role="device-panel"]').hidden=!e.target.value;updateDeviceNote(card);}
  if(['method','terms','deviceTotal','deviceDiscount','deviceMonthly'].includes(key))updateDeviceNote(card);
@@ -72,7 +72,7 @@ function updateEstimate(){
  let base=0,voice=0,discount=0,device=0,currentTotal=0,currentCount=0,initial=(num($('global-initial').value)||0)+(num($('other-initial').value)||0),missing=0;
  rows.forEach((r,i)=>{if(r.currentFee!==null){currentTotal+=r.currentFee;currentCount++;}base+=r.base;voice+=r.voice;discount+=r.discount;device+=r.deviceMonthly;initial+=r.initial;missing+=r.missing.length;cards[i].querySelector('[data-role="line-total"]').textContent=r.missing.includes('基本料金')?'金額確認待ち':money(r.total)+'/月';});
  const commNet=Math.max(0,base+voice-discount),grand=commNet+device,ready=missing===0&&rows.length>0;
- $('grand-monthly').textContent=money(grand);$('monthly-all').textContent=money(commNet);$('device-monthly').textContent=money(device);$('initial-total').textContent=money(initial);$('summary-line-count').textContent=rows.length+'回線';
+ $('grand-monthly').textContent=money(grand);$('monthly-all').textContent=money(commNet);$('device-monthly').textContent=money(device);$('initial-total').textContent=money(initial);$('summary-line-count').textContent=rows.length+'回線';$('first-month-total').textContent=money(grand+initial);$('annual-total').textContent=money(grand*12);
  $('estimate-before').textContent=currentCount===rows.length&&rows.length?money(currentTotal):'未入力';
  $('estimate-difference').textContent=currentCount===rows.length&&rows.length?((currentTotal-grand)>=0?money(currentTotal-grand)+' 安くなる目安':money(grand-currentTotal)+' 高くなる目安'):'比較未入力';
  $('breakdown-base').textContent=money(base+voice);$('breakdown-discount').textContent='− '+money(discount);$('breakdown-device').textContent='＋ '+money(device);$('breakdown-total').textContent=money(grand);
