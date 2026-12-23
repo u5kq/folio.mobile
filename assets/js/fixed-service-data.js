@@ -20,7 +20,7 @@ window.FOLIO_FIXED_SERVICES = {
   {id:"docomo-denki",provider:"NTTアノードエナジー",name:"ドコモでんき",plans:["Basic M・L","Green M・L"],url:"https://denki.docomo.ne.jp/",status:"供給エリア・dポイント還元条件を確認"},
   {id:"rakuten-denki",provider:"楽天エナジー",name:"楽天でんき",plans:["プランS","プランM"],url:"https://energy.rakuten.co.jp/electricity/",status:"供給エリア・市場連動要素・ポイント条件を確認"},
   {id:"eneos-denki",provider:"ENEOS Power",name:"ENEOSでんき",plans:["東京Vプラン","オール電化向け等"],url:"https://www.eneos-power.co.jp/denki/",status:"エリア別単価・契約アンペア・特典を確認"},
-  {id:"tokyo-gas-denki",provider:"東京ガス",name:"東京ガスの電気",plans:["基本プラン","ずっとも電気"],url:"https://www.tokyo-gas.co.jp/ electricity/",status:"ガスとのセット条件・供給エリアを確認"},
+  {id:"tokyo-gas-denki",provider:"東京ガス",name:"東京ガスの電気",plans:["基本プラン","ずっとも電気"],url:"https://www.tokyo-gas.co.jp/",status:"ガスとのセット条件・供給エリアを確認"},
   {id:"looop-denki",provider:"Looop",name:"Looopでんき",plans:["スマートタイムONE（電灯）"],url:"https://looop-denki.com/home/menu/plan/",status:"市場価格連動の仕組み・時間帯別単価を確認"},
   {id:"jcom-denki",provider:"J:COM",name:"J:COMでんき",plans:["家庭用コース 従量B・C"],url:"https://www.jcom.co.jp/service/electricity/",status:"供給エリア・対象コース・セット条件を確認"},
   {id:"cd-energy",provider:"CDエナジーダイレクト",name:"CDエナジー",plans:["ベーシックでんき","ファミリーでんき"],url:"https://www.cdedirect.co.jp/",status:"契約容量・使用量・ガスセット条件を確認"}
