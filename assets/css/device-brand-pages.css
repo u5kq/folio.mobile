@@ -104,3 +104,57 @@
 .apple-source-note{margin:25px 8% 0;font-size:9px;line-height:1.9;color:#888}
 @media(max-width:760px){.apple-intro{grid-template-columns:1fr;padding:40px 6% 25px;gap:15px}.apple-intro-art{height:190px}.apple-catalog-head{padding:35px 6% 16px}.apple-category-grid{grid-template-columns:1fr;padding:0 6%;gap:12px}.apple-category-copy{padding:18px 18px 8px}.apple-card-photo{height:190px}.apple-model-list{grid-template-columns:1fr 1fr}.apple-source-note{margin:20px 6% 0}}
 @media(min-width:1100px){.apple-category-card:nth-child(1){grid-column:1/-1;display:grid;grid-template-columns:.8fr 1.2fr;grid-template-rows:auto 1fr}.apple-category-card:nth-child(1) .apple-category-copy{grid-column:1;grid-row:1}.apple-category-card:nth-child(1) .apple-card-photo{grid-column:2;grid-row:1/3;height:330px;margin:18px}.apple-category-card:nth-child(1) .apple-model-list{grid-column:1;grid-row:2;align-content:start}}
+
+/* Manufacturer product pages: remove decorative mock devices from real product photos */
+.maker-product-visual.has-real-photo:before,.maker-product-visual.has-real-photo:after{display:none!important;content:none!important}
+.maker-product-visual.has-real-photo{height:clamp(210px,24vw,290px)!important;min-height:210px;background:#f7f7f5!important;padding:0!important;display:flex;align-items:center;justify-content:center}
+.maker-product-visual.has-real-photo img{position:static!important;inset:auto!important;display:block;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:contain!important;padding:20px!important;box-sizing:border-box;z-index:1}
+.maker-product-visual.has-real-photo span,.maker-product-visual.has-real-photo b,.maker-product-visual.has-real-photo small{display:none!important}
+.maker-product-visual.no-real-photo{height:clamp(210px,24vw,290px)!important;min-height:210px;display:grid;place-items:center;background:var(--brand-bg,#f4f4f4)}
+.maker-no-photo{display:grid;gap:9px;text-align:center;padding:20px;color:var(--brand-ink,#222)}
+.maker-no-photo span{font-size:9px;letter-spacing:.16em}
+.maker-no-photo b{font-size:19px;line-height:1.3}
+.maker-no-photo small{font-size:9px;color:#888}
+.maker-product-info{padding:17px!important}
+.maker-product-kicker{font-size:8px!important;letter-spacing:.08em;text-transform:uppercase;color:#999!important;margin:0 0 8px!important}
+.maker-product-info h3{font-size:15px!important;line-height:1.45;margin:0 0 9px!important}
+.maker-product-link{display:flex;justify-content:space-between;align-items:center;margin-top:12px}
+.maker-product-link b{font-size:15px;color:var(--brand)}
+.maker-products{align-items:stretch}
+.maker-product-card{display:flex;flex-direction:column;height:100%;min-width:0;box-shadow:0 3px 14px #00000006}
+.maker-product-info{display:flex;flex-direction:column;flex:1}
+.maker-product-info .image-credit{margin-top:auto;padding-top:9px}
+.brand-data-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:24px 0}
+.brand-data-strip>div{background:#fff;border:1px solid #e8e8e4;border-radius:10px;padding:14px}
+.brand-data-strip small{display:block;font-size:8px;color:#888;margin-bottom:6px}
+.brand-data-strip b{font-size:16px}
+.apple-experience{padding-bottom:80px}
+.apple-intro{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:30px;padding:54px clamp(20px,7vw,100px);background:#f5f5f7}
+.apple-intro h2{font-size:clamp(32px,5vw,58px);line-height:1.12;letter-spacing:-.055em;margin:12px 0}
+.apple-intro>div:first-child>p:not(.eyebrow){font-size:12px;line-height:1.9;color:#666;max-width:520px}
+.apple-intro-art{height:300px;display:grid;place-items:center;position:relative;overflow:hidden}
+.apple-intro-art img{width:100%;height:100%;object-fit:contain;padding:15px}
+.apple-intro-art small{position:absolute;bottom:4px;right:8px;font-size:8px;color:#888}
+.apple-quick-nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.apple-quick-nav a{font-size:10px;padding:9px 12px;border:1px solid #d2d2d7;border-radius:30px;text-decoration:none;color:#1d1d1f}
+.apple-catalog-head{display:flex;align-items:end;justify-content:space-between;padding:42px clamp(20px,7vw,100px) 20px}
+.apple-catalog-head h2{font-size:28px;margin:6px 0}
+.apple-category-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;padding:0 clamp(20px,7vw,100px)}
+.apple-category-card{min-width:0;overflow:hidden;border:1px solid #e7e7eb;border-radius:18px;background:#fff;display:grid;grid-template-columns:1fr;align-content:start}
+.apple-category-copy{padding:24px 24px 10px}
+.apple-category-copy h3{font-size:27px;margin:5px 0 10px}
+.apple-category-copy>p:not(.eyebrow){font-size:11px;line-height:1.8;color:#777;min-height:40px}
+.apple-card-photo{height:230px;position:relative;overflow:hidden;background:#f5f5f7;display:grid;place-items:center}
+.apple-card-photo img{width:100%;height:100%;object-fit:contain;padding:15px;display:block}
+.apple-card-photo small{position:absolute;bottom:7px;right:10px;background:#ffffffd9;padding:4px 7px;border-radius:4px;font-size:8px;color:#777}
+.apple-model-list,.apple-family-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;padding:14px 18px}
+.apple-model-list a,.apple-family-list span{min-width:0;border:1px solid #eee;border-radius:8px;padding:10px;text-decoration:none;color:#222;font-size:10px}
+.apple-model-list a{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.apple-model-list small{font-size:8px;color:#888}
+.apple-family-list span{background:#fafafa}
+.apple-official-link{display:inline-block;font-size:10px;margin-top:7px;color:#06c}
+.apple-source-note{margin:24px clamp(20px,7vw,100px) 0;font-size:9px;line-height:1.8;color:#888}
+@media(max-width:760px){.apple-intro{grid-template-columns:1fr;padding:34px 20px 20px;gap:12px}.apple-intro-art{height:190px}.apple-category-grid{grid-template-columns:1fr;padding:0 14px;gap:12px}.apple-category-copy{padding:18px 18px 8px}.apple-card-photo{height:200px}.apple-catalog-head{padding:30px 18px 15px}.apple-model-list,.apple-family-list{grid-template-columns:1fr 1fr}.brand-data-strip b{font-size:13px}}
+@media(max-width:560px){.maker-products{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px}.maker-product-visual.has-real-photo,.maker-product-visual.no-real-photo{height:158px!important;min-height:158px}.maker-product-visual.has-real-photo img{padding:9px!important}.maker-product-info{padding:11px!important}.maker-product-info h3{font-size:12px!important}.maker-product-kicker{font-size:7px!important}.product-carrier-tags{gap:4px}.product-carrier-tags i{font-size:7px}.brand-data-strip{gap:6px}.brand-data-strip>div{padding:10px}.brand-data-strip small{font-size:7px}.brand-data-strip b{font-size:11px}.apple-card-photo{height:175px}.apple-category-copy h3{font-size:23px}}
+/* Explicitly suppress the floating mock phone silhouette when actual product media is present */
+.device-product-art.has-real-photo:after,.device-product-art.has-real-photo:before{display:none!important}
