@@ -68,3 +68,39 @@
 .brand-data-strip b{display:block;font-size:13px;line-height:1.5;overflow-wrap:anywhere}
 .carrier-data-strip>div:last-child b{font-size:10px}.maker-intro{max-width:760px;font-size:12px;line-height:1.9;color:#777;margin:12px 0 22px}
 @media(max-width:600px){.brand-data-strip>div{padding:10px}.brand-data-strip b{font-size:11px}.carrier-data-strip{grid-template-columns:1fr 1fr}.carrier-data-strip>div:last-child{grid-column:1/-1}}
+
+/* Apple brand experience — editorial product catalog */
+.apple-experience{background:#fff;color:#1d1d1f;padding:0 0 76px}
+.apple-intro{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:34px;padding:64px 8% 54px;background:#f5f5f7;overflow:hidden}
+.apple-intro .eyebrow,.apple-category-copy .eyebrow{font-size:9px;letter-spacing:.16em;color:#777}
+.apple-intro h2{font-size:clamp(34px,5vw,62px);line-height:1.08;letter-spacing:-.06em;margin:15px 0}
+.apple-intro p:not(.eyebrow){font-size:13px;line-height:1.9;color:#666;max-width:520px}
+.apple-intro-art{height:300px;display:grid;place-items:center;position:relative;overflow:hidden}
+.apple-intro-art img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+.apple-intro-art small{position:absolute;bottom:2px;right:8px;font-size:8px;color:#888}
+.apple-intro-art a,.apple-card-photo a{color:inherit;text-decoration:underline}
+.apple-quick-nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.apple-quick-nav a{font-size:10px;color:#333;text-decoration:none;border:1px solid #d7d7d9;border-radius:30px;padding:9px 13px;background:#fff}
+.apple-catalog-head{display:flex;justify-content:space-between;align-items:end;padding:50px 8% 20px}
+.apple-catalog-head h2{font-size:28px;letter-spacing:-.04em;margin:6px 0}
+.apple-catalog-head>span{font-size:9px;letter-spacing:.14em;color:#888}
+.apple-category-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding:0 8%}
+.apple-category-card{border:1px solid #e7e7e9;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;background:#fff;scroll-margin-top:20px}
+.apple-category-copy{padding:22px 22px 10px}
+.apple-category-copy h3{font-size:26px;letter-spacing:-.04em;margin:6px 0}
+.apple-category-copy>p:not(.eyebrow){font-size:11px;line-height:1.8;color:#777;min-height:40px}
+.apple-official-link{font-size:10px;color:#06c;text-decoration:none}
+.apple-card-photo{height:220px;background:#f5f5f7;position:relative;display:grid;place-items:center;overflow:hidden;margin:12px 14px;border-radius:10px}
+.apple-card-photo img{width:100%;height:100%;object-fit:contain;padding:12px;mix-blend-mode:multiply}
+.apple-card-photo small{position:absolute;bottom:7px;right:9px;font-size:7px;color:#888;background:#ffffffc9;padding:3px 5px;border-radius:3px}
+.apple-placeholder span{font-size:70px;color:#aaa}
+.apple-placeholder small{position:absolute}
+.apple-model-list{padding:0 14px 14px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.apple-model-list a{padding:10px 11px;border:1px solid #eee;border-radius:8px;text-decoration:none;color:#222;display:grid;gap:4px}
+.apple-model-list b{font-size:10px;line-height:1.5}
+.apple-model-list small{font-size:8px;color:#888}
+.apple-family-list{display:flex;flex-wrap:wrap;gap:6px;padding:0 18px 18px}
+.apple-family-list span{font-size:9px;color:#555;background:#f5f5f7;padding:7px 9px;border-radius:5px}
+.apple-source-note{margin:25px 8% 0;font-size:9px;line-height:1.9;color:#888}
+@media(max-width:760px){.apple-intro{grid-template-columns:1fr;padding:40px 6% 25px;gap:15px}.apple-intro-art{height:190px}.apple-catalog-head{padding:35px 6% 16px}.apple-category-grid{grid-template-columns:1fr;padding:0 6%;gap:12px}.apple-category-copy{padding:18px 18px 8px}.apple-card-photo{height:190px}.apple-model-list{grid-template-columns:1fr 1fr}.apple-source-note{margin:20px 6% 0}}
+@media(min-width:1100px){.apple-category-card:nth-child(1){grid-column:1/-1;display:grid;grid-template-columns:.8fr 1.2fr;grid-template-rows:auto 1fr}.apple-category-card:nth-child(1) .apple-category-copy{grid-column:1;grid-row:1}.apple-category-card:nth-child(1) .apple-card-photo{grid-column:2;grid-row:1/3;height:330px;margin:18px}.apple-category-card:nth-child(1) .apple-model-list{grid-column:1;grid-row:2;align-content:start}}
