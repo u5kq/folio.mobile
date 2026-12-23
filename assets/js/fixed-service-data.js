@@ -3,11 +3,11 @@
    Checked: 2026-12-23. Availability, tariff, campaign and contract eligibility must be checked on official pages. */
 window.FOLIO_FIXED_SERVICES = {
  internet: [
-  {id:"docomo-hikari",provider:"NTTドコモ",name:"ドコモ光",plans:["1ギガ タイプA・タイプB","10ギガ"],url:"https://www.docomo.ne.jp/hikari/",status:"提供条件・プロバイダ・住居タイプを確認"},
+  {id:"docomo-hikari",provider:"NTTドコモ",name:"ドコモ光",plans:["1ギガ タイプA・タイプB","10ギガ"],url:"https://www.docomo.ne.jp/hikari/",status:"提供条件・プロバイダ・住居タイプを確認",referencePrices:[{plan:"1ギガ マンション",monthly:4400,verifiedAt:"2026-12-23"},{plan:"1ギガ 戸建て",monthly:5720,verifiedAt:"2026-12-23"},{plan:"10ギガ",monthly:6380,verifiedAt:"2026-12-23"}]},
   {id:"softbank-hikari-plus",provider:"ソフトバンク",name:"SoftBank 光＋",plans:["2.5/1ギガ","10ギガ"],url:"https://www.softbank.jp/internet/sbhikari/price/",status:"2026年12月の名称・プラン改定後の条件を確認"},
-  {id:"au-hikari",provider:"KDDI",name:"auひかり",plans:["ホーム1ギガ","ホーム10ギガ","マンション"],url:"https://www.au.com/internet/auhikari_1g/charge/",status:"提供エリア・契約年数・2027年1月料金改定を確認"},
-  {id:"gmo-hikari",provider:"GMOインターネット",name:"GMOとくとくBB光",plans:["1ギガ ファミリー","1ギガ マンション","10ギガ"],url:"https://gmobb.jp/service/gmohikari/price/",status:"事務手数料・工事費・キャンペーン条件を確認"},
-  {id:"biglobe-hikari",provider:"ビッグローブ",name:"BIGLOBE光",plans:["1ギガ ファミリー","1ギガ マンション","10ギガ"],url:"https://join.biglobe.ne.jp/ftth/hikari/price/",status:"契約期間・工事費・オプションを確認"},
+  {id:"au-hikari",provider:"KDDI",name:"auひかり",plans:["ホーム1ギガ","ホーム10ギガ","マンション"],url:"https://www.au.com/internet/auhikari_1g/charge/",status:"提供エリア・契約年数・2027年1月料金改定を確認",referencePrices:[{plan:"ホーム1ギガ・ネットのみ",monthly:5610,validUntil:"2026-12-31",verifiedAt:"2026-12-23"},{plan:"ホーム1ギガ・ネットのみ",monthly:5940,validFrom:"2027-01-01",verifiedAt:"2026-12-23"}]},
+  {id:"gmo-hikari",provider:"GMOインターネット",name:"GMOとくとくBB光",plans:["1ギガ ファミリー","1ギガ マンション","10ギガ"],url:"https://gmobb.jp/service/gmohikari/price/",status:"事務手数料・工事費・キャンペーン条件を確認",referencePrices:[{plan:"1ギガ ファミリー",monthly:5390,verifiedAt:"2026-12-23"},{plan:"1ギガ マンション",monthly:4290,verifiedAt:"2026-12-23"},{plan:"10ギガ",monthly:5940,verifiedAt:"2026-12-23"}]},
+  {id:"biglobe-hikari",provider:"ビッグローブ",name:"BIGLOBE光",plans:["1ギガ ファミリー","1ギガ マンション","10ギガ"],url:"https://join.biglobe.ne.jp/ftth/hikari/price/",status:"契約期間・工事費・オプションを確認",referencePrices:[{plan:"1ギガ ファミリー",monthly:5478,verifiedAt:"2026-12-23"},{plan:"1ギガ マンション",monthly:4378,verifiedAt:"2026-12-23"},{plan:"10ギガ",monthly:6270,verifiedAt:"2026-12-23"}]},
   {id:"rakuten-hikari",provider:"楽天モバイル",name:"楽天ひかり",plans:["マンションプラン","ファミリープラン"],url:"https://network.mobile.rakuten.co.jp/hikari/",status:"2026年12月23日時点で新規申込受付休止の告知あり。再開状況を要確認"},
   {id:"nuro-hikari",provider:"ソニーネットワークコミュニケーションズ",name:"NURO 光",plans:["2ギガ","10ギガ"],url:"https://www.nuro.jp/hikari/",status:"提供エリア・建物設備・工事条件を確認"},
   {id:"jcom-net",provider:"J:COM",name:"J:COM NET",plans:["1ギガ","10ギガ","集合住宅向けプラン"],url:"https://www.jcom.co.jp/service/net/",status:"建物導入状況・テレビ等とのセット条件を確認"},
