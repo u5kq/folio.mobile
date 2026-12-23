@@ -87,3 +87,13 @@
 .sales-pro-campaign-confirm{display:flex;align-items:center;gap:7px;margin-top:9px;font-size:10px;color:#333}
 .sales-pro-campaign-confirm input{width:16px;height:16px;accent-color:#222}
 @media(max-width:640px){.sales-pro-offer-source{grid-column:1/-1}}
+
+
+.sales-pro-plan-discounts{grid-column:1/-1;display:grid;gap:8px;padding:12px;background:#f8f8f6;border:1px solid #e9e8e2;border-radius:6px}
+.sales-pro-plan-discounts>b{font-size:10px}
+.sales-pro-plan-discounts>label{display:flex;align-items:flex-start;gap:9px;padding:8px;background:#fff;border:1px solid #ecebe6;border-radius:4px}
+.sales-pro-plan-discounts input{width:16px;height:16px;flex:none;margin-top:2px;accent-color:#222}
+.sales-pro-plan-discounts label>span{display:grid;gap:4px}
+.sales-pro-plan-discounts strong{font-size:10px}
+.sales-pro-plan-discounts small{font-size:9px;line-height:1.6;color:#777}
+.sales-pro-plan-discounts a{font-size:9px;color:#333;text-decoration:underline;text-underline-offset:3px}
