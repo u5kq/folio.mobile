@@ -64,3 +64,14 @@
  .sales-pro-status{border:1px solid #999;background:#fff!important;color:#111!important}
  .footer{display:none!important}
 }
+
+.sales-pro-device-preview{margin:0 0 12px}
+.sales-pro-device-preview:empty{display:none}
+.sales-pro-device-preview-inner{display:flex;align-items:center;gap:13px;padding:10px 12px;background:#fff;border:1px solid #e7e7e0;border-radius:6px}
+.sales-pro-device-preview-inner img{width:58px;height:66px;object-fit:contain;background:#f7f7f5;border-radius:5px;padding:4px}
+.sales-pro-device-preview-inner>div{display:grid;gap:4px;min-width:0}
+.sales-pro-device-preview-inner b{font-size:10px}
+.sales-pro-device-preview-inner small{font-size:8px;color:#999}
+.sales-pro-device-preview-inner a{font-size:8px;text-decoration:underline;text-underline-offset:3px}
+.device-preview-placeholder{width:58px;height:66px;display:grid;place-items:center;background:#f7f7f5;border-radius:5px;font-size:28px;color:#aaa}
+.sales-pro-line-tools button{min-height:28px}
