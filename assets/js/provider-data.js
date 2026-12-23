@@ -323,7 +323,8 @@ window.FOLIO_PROVIDERS = [
         "capacity": "3GB～30GB・条件による",
         "price": null,
         "url": "https://www.softbank.jp/mobile/price_plan/",
-        "notes": "対象年齢・旧端末利用歴・申込区分・期間等で料金と容量が変わるため自動価格入力対象外。"
+        "notes": "対象年齢・旧端末利用歴・申込区分・期間等で料金と容量が変わるため自動価格入力対象外。",
+        "verifiedAt": "2026-12-23"
       }
     ],
     "discounts": [
