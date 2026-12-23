@@ -119,6 +119,9 @@ const deviceOverrides={
 };
 devices.forEach(d=>{const v=deviceOverrides[d.id];if(v)Object.assign(d,v);});
 const DEVICE_IMAGE_ASSETS={
+"pixel-10-pro":{url:"https://www.au.com/adobe/dynamicmedia/deliver/dm-aid--92d7fa66-8387-4e31-b7b4-0e006b020f58/pixel10p_moonstone_01_d92aceb2690e766f.jpg?preferwebp=true&quality=90",source:"au公式製品ページ",sourceUrl:"https://www.au.com/mobile/product/smartphone/pixel10p/"},
+"galaxy-s26-ultra":{url:"https://cache.cil.ahamo.com/products/android/samsung-galaxy-s26-ultra-512gb-sc53g/ASC48161/ASC48161_L_01.jpg",source:"ahamo公式製品ページ",sourceUrl:"https://ahamo.com/products/android/samsung-galaxy-s26-ultra-512gb-sc53g/index.html"},
+
 "iphone-17":{url:"https://shop.uqmobile.jp/system/images/audevices/au-iphone-17.jpg",source:"UQ mobile オンラインショップ",sourceUrl:"https://shop.uqmobile.jp/shop/lineup/"},
 "iphone-17-pro-max":{url:"https://shop.uqmobile.jp/system/images/audevices/au-iphone-17-pro-max.jpg",source:"UQ mobile オンラインショップ",sourceUrl:"https://shop.uqmobile.jp/shop/lineup/"},
 "iphone-air":{url:"https://shop.uqmobile.jp/system/images/audevices/au-iphone-air.jpg",source:"UQ mobile オンラインショップ",sourceUrl:"https://shop.uqmobile.jp/shop/lineup/"},
