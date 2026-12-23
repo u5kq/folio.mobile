@@ -549,7 +549,65 @@ window.FOLIO_PROVIDERS = [
     "channel": "オンライン・一部店頭",
     "summary": "音声SIM・データSIMなどを提供するMVNO。プランごとの回線タイプと端末セットを確認します。",
     "status": "現行ブランド",
-    "website": "https://www.iijmio.jp/"
+    "website": "https://www.iijmio.jp/",
+    "plans": [
+      {
+        "name": "2ギガプラン（音声SIM）",
+        "price": 850,
+        "detail": "2GB・音声SIM／音声eSIMの通常月額料金。通話料別途",
+        "url": "https://www.iijmio.jp/gigaplan/",
+        "verifiedAt": "2026-12-23"
+      },
+      {
+        "name": "5ギガプラン（音声SIM）",
+        "price": 950,
+        "detail": "5GB・音声SIM／音声eSIMの通常月額料金。通話料別途",
+        "url": "https://www.iijmio.jp/gigaplan/",
+        "verifiedAt": "2026-12-23"
+      },
+      {
+        "name": "10ギガプラン（音声SIM）",
+        "price": 1400,
+        "detail": "10GB・音声SIM／音声eSIMの通常月額料金。通話料別途",
+        "url": "https://www.iijmio.jp/gigaplan/",
+        "verifiedAt": "2026-12-23"
+      },
+      {
+        "name": "15ギガプラン（音声SIM）",
+        "price": 1600,
+        "detail": "15GB・音声SIM／音声eSIMの通常月額料金。通話料別途",
+        "url": "https://www.iijmio.jp/gigaplan/",
+        "verifiedAt": "2026-12-23"
+      },
+      {
+        "name": "25ギガプラン（音声SIM）",
+        "price": 2000,
+        "detail": "25GB・音声SIM／音声eSIMの通常月額料金。通話料別途",
+        "url": "https://www.iijmio.jp/gigaplan/",
+        "verifiedAt": "2026-12-23"
+      },
+      {
+        "name": "35ギガプラン（音声SIM）",
+        "price": 2400,
+        "detail": "35GB・音声SIM／音声eSIMの通常月額料金。通話料別途",
+        "url": "https://www.iijmio.jp/gigaplan/",
+        "verifiedAt": "2026-12-23"
+      },
+      {
+        "name": "45ギガプラン（音声SIM）",
+        "price": 3300,
+        "detail": "45GB・音声SIM／音声eSIMの通常月額料金。通話料別途",
+        "url": "https://www.iijmio.jp/gigaplan/",
+        "verifiedAt": "2026-12-23"
+      },
+      {
+        "name": "55ギガプラン（音声SIM）",
+        "price": 3900,
+        "detail": "55GB・音声SIM／音声eSIMの通常月額料金。通話料別途",
+        "url": "https://www.iijmio.jp/gigaplan/",
+        "verifiedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "bic-sim",
@@ -577,7 +635,44 @@ window.FOLIO_PROVIDERS = [
     "channel": "オンライン・一部店頭",
     "summary": "複数の回線タイプを選べるMVNO。データ容量・速度・独自サービスを確認します。",
     "status": "現行ブランド",
-    "website": "https://mineo.jp/"
+    "website": "https://mineo.jp/",
+    "plans": [
+      {
+        "name": "マイピタ 3GB（デュアルタイプ）",
+        "price": 1298,
+        "detail": "3GB・音声通話＋データ通信（デュアルタイプ）",
+        "url": "https://mineo.jp/price/mypita/",
+        "verifiedAt": "2026-12-23"
+      },
+      {
+        "name": "マイピタ 7GB（デュアルタイプ）",
+        "price": 1518,
+        "detail": "7GB・音声通話＋データ通信（デュアルタイプ）",
+        "url": "https://mineo.jp/price/mypita/",
+        "verifiedAt": "2026-12-23"
+      },
+      {
+        "name": "マイピタ 15GB（デュアルタイプ）",
+        "price": 1958,
+        "detail": "15GB・音声通話＋データ通信（デュアルタイプ）",
+        "url": "https://mineo.jp/price/mypita/",
+        "verifiedAt": "2026-12-23"
+      },
+      {
+        "name": "マイピタ 30GB（デュアルタイプ）",
+        "price": 2178,
+        "detail": "30GB・音声通話＋データ通信（デュアルタイプ）",
+        "url": "https://mineo.jp/price/mypita/",
+        "verifiedAt": "2026-12-23"
+      },
+      {
+        "name": "マイピタ 50GB（デュアルタイプ）",
+        "price": 2948,
+        "detail": "50GB・音声通話＋データ通信（デュアルタイプ）",
+        "url": "https://mineo.jp/price/mypita/",
+        "verifiedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "aeon",
