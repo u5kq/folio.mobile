@@ -27,7 +27,7 @@ function updateCampaignUI(card,selected,resetConfirmation=false){
  if(!campaign){if(note)note.textContent='対象キャンペーンは未登録、または条件未確認です。公式ページで最新情報を確認してください。';if(check&&resetConfirmation)check.checked=false;return;}
  if(note)note.innerHTML=safe(campaign.conditions)+' <a href="'+safe(campaign.url)+'" target="_blank" rel="noopener">公式条件 ↗</a>';
  const discount=card.querySelector('[data-key="deviceDiscount"]');
- if(discount&&(!discount.value||discount.dataset.campaignAuto==="true")){discount.value=String(campaign.amount);discount.dataset.campaignAuto="true";}
+ if(discount&&(!discount.value||Number(discount.value)===0||discount.dataset.campaignAuto==="true")){discount.value=String(campaign.amount);discount.dataset.campaignAuto="true";}
  if(check)check.checked=false;
 }
 
