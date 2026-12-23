@@ -15,7 +15,7 @@ window.FOLIO_PROVIDERS = [
     "plans": [
       {
         "name": "ドコモ MAX",
-        "detail": "1GB未満・3GB未満・3GB以上の段階制／データ無制限",
+        "detail": "データ無制限。1GB未満・3GB未満・3GB以上の段階制。通話料別途。",
         "priceMode": "tiered",
         "tiers": [
           {
@@ -31,19 +31,35 @@ window.FOLIO_PROVIDERS = [
             "price": 8448
           }
         ],
+        "capacity": "無制限（段階制）",
+        "voice": "国内通話 22円／30秒。通話オプション別途。",
+        "sim": "音声SIM／eSIM",
+        "initial": "契約事務手数料等は手続き方法により異なるため公式確認。",
+        "addons": "かけ放題オプション等。",
+        "extra": "データ無制限。利用条件・速度制御あり。",
+        "conditions": "みんなドコモ割、ドコモ光セット割／home 5Gセット割、dカードお支払割など。併用・対象条件は公式確認。",
+        "cancel": "契約期間・解約金・短期解約時条件は申込内容と約款を確認。",
         "url": "https://www.docomo.ne.jp/charge/",
         "verifiedAt": "2026-12-23"
       },
       {
         "name": "ドコモ ポイ活 MAX",
-        "detail": "データ無制限・ポイント還元型",
+        "detail": "データ無制限とdポイント還元を組み合わせたプラン。",
         "price": 11748,
+        "capacity": "データ無制限",
+        "voice": "国内通話 22円／30秒。通話オプション別途。",
+        "sim": "音声SIM／eSIM",
+        "conditions": "対象決済・ポイント還元率・還元上限・各種割引条件を公式確認。",
+        "addons": "かけ放題オプション等。",
+        "extra": "データ無制限。利用条件・速度制御あり。",
+        "initial": "契約事務手数料等は手続き方法により異なるため公式確認。",
+        "cancel": "契約約款・解約条件を公式確認。",
         "url": "https://www.docomo.ne.jp/charge/",
         "verifiedAt": "2026-12-23"
       },
       {
         "name": "ドコモ ポイ活 20",
-        "detail": "20GBまで／20GB超の2段階制",
+        "detail": "20GBまで／20GB超の2段階制。ポイント還元特典あり。",
         "priceMode": "tiered",
         "tiers": [
           {
@@ -55,12 +71,20 @@ window.FOLIO_PROVIDERS = [
             "price": 9570
           }
         ],
+        "capacity": "20GB超は追加段階",
+        "voice": "国内通話 22円／30秒。通話オプション別途。",
+        "sim": "音声SIM／eSIM",
+        "conditions": "ポイント還元・決済条件・上限・各種割引は公式確認。",
+        "addons": "通話オプション等。",
+        "extra": "20GB超の料金段階に注意。",
+        "initial": "契約事務手数料等は手続き方法により異なるため公式確認。",
+        "cancel": "契約約款・解約条件を公式確認。",
         "url": "https://www.docomo.ne.jp/charge/",
         "verifiedAt": "2026-12-23"
       },
       {
         "name": "ドコモ mini2",
-        "detail": "6GB／12GBの2段階制・2026年12月開始",
+        "detail": "6GB・12GBの2段階制。家族割・カード割・固定回線等の条件で割引。",
         "priceMode": "tiered",
         "tiers": [
           {
@@ -72,12 +96,20 @@ window.FOLIO_PROVIDERS = [
             "price": 4598
           }
         ],
+        "capacity": "6GB／12GB",
+        "voice": "家族間国内通話無料対象。その他国内通話 22円／30秒。",
+        "sim": "音声SIM／eSIM",
+        "conditions": "みんなドコモ割（2回線以上）550円、dカードお支払割（対象カード）550円、ドコモ光／home 5Gセット割1,210円、ドコモでんきセット割110円。最大割引の同時適用条件を要確認。",
+        "addons": "かけ放題オプション。60歳以上向け特典あり。",
+        "extra": "上限設定オプションで6GB上限設定可能。",
+        "initial": "契約事務手数料等は手続き方法により異なるため公式確認。",
+        "cancel": "契約約款・解約条件を公式確認。",
         "url": "https://www.docomo.ne.jp/charge/docomo_mini2/",
         "verifiedAt": "2026-12-23"
       },
       {
         "name": "ドコモ mini",
-        "detail": "4GB／10GB・2026年11月30日新規受付終了、既存契約者向け",
+        "detail": "4GB・10GB。2026年11月30日新規受付終了、既存契約者向け。",
         "priceMode": "tiered",
         "tiers": [
           {
@@ -89,10 +121,18 @@ window.FOLIO_PROVIDERS = [
             "price": 3850
           }
         ],
+        "capacity": "4GB／10GB",
+        "status": "新規受付終了・既存契約者向け",
+        "voice": "国内通話 22円／30秒。",
+        "sim": "音声SIM／eSIM",
+        "conditions": "既存契約の割引条件は契約内容と公式案内を確認。",
+        "initial": "新規受付終了。",
+        "cancel": "既存契約の変更・解約条件を公式確認。",
         "url": "https://www.docomo.ne.jp/charge/docomo_mini/",
         "verifiedAt": "2026-12-23"
       }
-    ]
+    ],
+    "theme": "docomo"
   },
   {
     "id": "au",
@@ -110,24 +150,48 @@ window.FOLIO_PROVIDERS = [
     "plans": [
       {
         "name": "auバリューリンクプラン",
-        "detail": "データ使い放題・割引前基本料金",
+        "detail": "データ使い放題。200GB／月超は最大5Mbpsの速度制御、テザリング等は合計60GB／月まで。",
         "price": 8008,
+        "capacity": "使い放題（テザリング等60GB）",
+        "voice": "国内通話 22円／30秒。",
+        "sim": "音声SIM／eSIM",
+        "conditions": "家族割プラス（3人以上）1,210円、auスマートバリュー1,100円、au PAYカードお支払い割220円の例。対象条件・併用を確認。",
+        "addons": "通話定額ライト／通話定額など。Pontaパス等のサービス含む。",
+        "extra": "200GB／月超で最大5Mbps。",
+        "initial": "契約事務手数料等は手続き方法により異なる。",
+        "cancel": "契約約款・解約条件を公式確認。",
         "url": "https://www.au.com/mobile/charge/smartphone/plan/auvaluelink/",
         "verifiedAt": "2026-12-23"
       },
       {
         "name": "auバリューリンク マネ活2",
-        "detail": "データ使い放題・金融サービス連携特典。基本料金は公式確認",
-        "url": "https://www.au.com/mobile/charge/"
+        "detail": "データ使い放題と金融サービス連携特典を組み合わせたプラン。",
+        "capacity": "使い放題（利用条件・速度制御あり）",
+        "voice": "国内通話 22円／30秒。",
+        "sim": "音声SIM／eSIM",
+        "conditions": "au PAY・auじぶん銀行・au PAYカード等の金融サービス条件、還元上限を公式確認。",
+        "addons": "マネ活特典・通話オプション等。",
+        "extra": "テザリング等の上限・速度制御は公式確認。",
+        "initial": "契約事務手数料等は手続き方法により異なる。",
+        "url": "https://www.au.com/mobile/charge/",
+        "verifiedAt": "2026-12-23"
       },
       {
         "name": "使い放題MAX＋ 5G／4G",
-        "detail": "データ使い放題系・割引前料金は契約条件を公式確認",
-        "url": "https://www.au.com/mobile/charge/"
+        "detail": "データ使い放題。200GB／月超は最大5Mbpsの速度制御。",
+        "capacity": "使い放題（テザリング等60GB）",
+        "voice": "国内通話 22円／30秒。",
+        "sim": "音声SIM／eSIM",
+        "conditions": "家族割プラス・auスマートバリュー・au PAYカードお支払い割等。",
+        "addons": "通話定額・各種コンテンツセットプランあり。",
+        "extra": "1GB以下利用時の割引条件等は公式確認。",
+        "initial": "契約事務手数料等は手続き方法により異なる。",
+        "url": "https://www.au.com/mobile/charge/",
+        "verifiedAt": "2026-12-23"
       },
       {
         "name": "スマホミニプラン＋",
-        "detail": "1GB／3GB／5GBの段階制",
+        "detail": "1GB・3GB・5GBの段階制プラン。",
         "priceMode": "tiered",
         "tiers": [
           {
@@ -143,13 +207,28 @@ window.FOLIO_PROVIDERS = [
             "price": 8228
           }
         ],
+        "capacity": "1GB／3GB／5GB",
+        "voice": "国内通話 22円／30秒。",
+        "sim": "音声SIM／eSIM",
+        "conditions": "家族割プラス・auスマートバリュー・au PAYカードお支払い割の対象可否は公式確認。",
+        "addons": "通話定額等。",
+        "extra": "5GB超過時の速度・料金条件を確認。",
+        "initial": "契約事務手数料等は手続き方法により異なる。",
         "url": "https://www.au.com/mobile/information/charge/plan/",
         "verifiedAt": "2026-12-23"
       },
       {
-        "name": "U18／U12バリュープラン",
-        "detail": "対象年齢向けプラン・申込条件あり。料金は公式確認",
-        "url": "https://www.au.com/mobile/charge/"
+        "name": "U18バリュープラン",
+        "detail": "5〜18歳対象の年齢条件付きプラン。申込時の年齢・家族条件等を要確認。",
+        "capacity": "利用量に応じたデータ容量・条件あり",
+        "voice": "国内通話 22円／30秒。",
+        "sim": "音声SIM／eSIM",
+        "conditions": "対象年齢・利用者登録・家族条件・適用期間を公式確認。",
+        "addons": "対象通話オプション等。",
+        "extra": "年齢・契約状況で料金条件が変わる。",
+        "initial": "契約事務手数料等は手続き方法により異なる。",
+        "url": "https://www.au.com/mobile/charge/",
+        "verifiedAt": "2026-12-23"
       }
     ],
     "discounts": [
@@ -182,7 +261,8 @@ window.FOLIO_PROVIDERS = [
         "name": "オンラインショップ",
         "detail": "端末購入・申込"
       }
-    ]
+    ],
+    "theme": "au"
   },
   {
     "id": "softbank",
@@ -299,7 +379,7 @@ window.FOLIO_PROVIDERS = [
     "plans": [
       {
         "name": "Rakuten最強プラン",
-        "detail": "3GBまで／20GBまで／20GB超の段階制・割引前料金",
+        "detail": "月間データ利用量に応じて3GB・20GB・無制限の3段階で料金が決まるプラン。",
         "priceMode": "tiered",
         "tiers": [
           {
@@ -315,18 +395,27 @@ window.FOLIO_PROVIDERS = [
             "price": 3278
           }
         ],
+        "capacity": "無制限（3GB・20GBで段階制）",
+        "voice": "Rakuten Linkアプリ利用時の国内通話無料（対象外番号あり）。OS標準電話アプリは従量課金。",
+        "sim": "音声SIM／eSIM",
+        "conditions": "最強家族割、最強青春割、最強こども割、最強シニアプログラム等は対象条件・併用を公式確認。",
+        "addons": "15分かけ放題等。",
+        "extra": "海外ローミング2GB／月等。通信エリア・公平利用条件を確認。",
+        "initial": "契約事務手数料等は公式確認。",
         "url": "https://network.mobile.rakuten.co.jp/fee/saikyo-plan/",
         "verifiedAt": "2026-12-23"
       },
       {
         "name": "Rakuten最強U-NEXT",
-        "detail": "動画サービスとデータ無制限のセット型・料金は公式確認",
-        "url": "https://network.mobile.rakuten.co.jp/fee/"
-      },
-      {
-        "name": "Rakuten最強プラン（データタイプ）",
-        "detail": "データ通信中心・利用条件を要確認",
-        "url": "https://network.mobile.rakuten.co.jp/fee/"
+        "detail": "楽天モバイルとU-NEXTを組み合わせたデータ無制限系プラン。料金・提供条件は公式ページで確認。",
+        "capacity": "データ無制限系",
+        "voice": "Rakuten Linkの国内通話条件等は公式確認。",
+        "sim": "音声SIM／eSIM",
+        "conditions": "U-NEXTサービス条件、セット特典・キャンペーンを公式確認。",
+        "extra": "利用条件・速度制御等は公式確認。",
+        "initial": "公式確認。",
+        "url": "https://network.mobile.rakuten.co.jp/fee/",
+        "verifiedAt": "2026-12-23"
       }
     ],
     "discounts": [
@@ -359,7 +448,8 @@ window.FOLIO_PROVIDERS = [
         "name": "オンライン申込サポート",
         "detail": "電話・ビデオ通話で相談しながら申込手続き"
       }
-    ]
+    ],
+    "theme": "rakuten"
   },
   {
     "id": "ahamo",
@@ -377,7 +467,7 @@ window.FOLIO_PROVIDERS = [
     "plans": [
       {
         "name": "ahamo（40GB／60GB／120GB段階制）",
-        "detail": "40GBまで3,135円・60GBまで4,125円・120GBまで5,115円。5分以内の国内通話無料を含む",
+        "detail": "40GBから開始し、利用量に応じて60GB・120GBへ自動切替。5分以内の国内通話無料。",
         "priceMode": "tiered",
         "tiers": [
           {
@@ -393,10 +483,19 @@ window.FOLIO_PROVIDERS = [
             "price": 5115
           }
         ],
-        "url": "https://ahamo.com/plan/",
+        "capacity": "40GB／60GB／120GB",
+        "voice": "5分以内の国内通話無料。超過後22円／30秒。",
+        "sim": "音声SIM／eSIM",
+        "conditions": "割引・還元施策は対象サービス、契約時期、dポイント条件を公式確認。",
+        "addons": "かけ放題オプション等。",
+        "extra": "海外データ通信40GBまで。120GB超過後は通信制限。",
+        "initial": "事務手数料0円。端末代金等別途。",
+        "cancel": "契約約款・解約条件を公式確認。",
+        "url": "https://ahamo.com/plan/index.html",
         "verifiedAt": "2026-12-23"
       }
-    ]
+    ],
+    "theme": "ahamo"
   },
   {
     "id": "linemo",
@@ -414,7 +513,7 @@ window.FOLIO_PROVIDERS = [
     "plans": [
       {
         "name": "LINEMOベストプラン",
-        "detail": "3GBまで990円・3GB超～10GB 2,090円。LINEギガフリー。通話従量制",
+        "detail": "3GBまで990円、3GB超〜10GBまで2,090円の段階制。LINEギガフリー。",
         "priceMode": "tiered",
         "tiers": [
           {
@@ -426,17 +525,33 @@ window.FOLIO_PROVIDERS = [
             "price": 2090
           }
         ],
-        "url": "https://www.linemo.jp/plan/",
+        "capacity": "最大10GB",
+        "voice": "国内通話 22円／30秒。通話オプション別途。",
+        "sim": "音声SIM／eSIM",
+        "conditions": "通話オプション割引キャンペーン等の対象・期間は公式確認。",
+        "addons": "通話準定額・通話定額等。",
+        "extra": "LINEギガフリー対象外通信・速度制御条件あり。",
+        "initial": "オンライン申込の手数料・条件は公式確認。",
+        "cancel": "契約約款・解約条件を公式確認。",
+        "url": "https://www.linemo.jp/plan/index.html",
         "verifiedAt": "2026-12-23"
       },
       {
         "name": "LINEMOベストプランV",
-        "detail": "30GB・5分以内の国内通話定額付き",
+        "detail": "30GB。5分以内の国内通話定額付き。",
         "price": 2970,
-        "url": "https://www.linemo.jp/plan/",
+        "capacity": "30GB",
+        "voice": "5分以内の国内通話無料。超過後22円／30秒。",
+        "sim": "音声SIM／eSIM",
+        "conditions": "通話オプション・キャンペーンの適用条件は公式確認。",
+        "addons": "通話定額等。",
+        "extra": "LINEギガフリー対象外通信・速度制御条件あり。",
+        "initial": "オンライン申込の手数料・条件は公式確認。",
+        "url": "https://www.linemo.jp/plan/index.html",
         "verifiedAt": "2026-12-23"
       }
-    ]
+    ],
+    "theme": "linemo"
   },
   {
     "id": "povo",
@@ -450,7 +565,71 @@ window.FOLIO_PROVIDERS = [
     "channel": "オンライン",
     "summary": "KDDIが提供するトッピング型のオンラインブランド。基本料金・トッピング・有効期間を確認します。",
     "status": "現行ブランド",
-    "website": "https://povo.jp/"
+    "website": "https://povo.jp/",
+    "plans": [
+      {
+        "name": "povo2.0（基本料0円＋データトッピング）",
+        "detail": "基本料0円のベースプランに、必要なデータ・通話トッピングを都度またはサブスクで追加する方式。月額固定プランではありません。",
+        "capacity": "トッピングごとに容量・有効期間が異なる",
+        "voice": "国内通話 22円／30秒。5分以内通話かけ放題550円／月、通話かけ放題1,650円／月など。",
+        "sim": "音声SIM／eSIM。データ専用プランは別条件。",
+        "conditions": "180日間以上有料トッピング購入等がない場合の利用停止・契約解除条件あり。詳細は公式規約確認。",
+        "addons": "通話トッピング、留守番電話、サブスクトッピング等。",
+        "extra": "代表的なトッピング：3GB/30日990円、5GB/30日1,380円、30GB/30日2,780円、60GB/365日13,200円、120GB/365日21,600円、360GB/365日26,400円、使い放題24時間330円。販売内容は随時変動。",
+        "initial": "基本料0円。トッピング購入時に決済。",
+        "cancel": "トッピング途中解約・日割返金不可。有効期限、未購入期間の利用停止条件を確認。",
+        "url": "https://povo.jp/topping-simulator/",
+        "toppings": [
+          {
+            "name": "データ追加3GB（30日間）",
+            "price": 990,
+            "validity": "30日"
+          },
+          {
+            "name": "データ追加5GB（30日間）",
+            "price": 1380,
+            "validity": "30日"
+          },
+          {
+            "name": "データ追加30GB（30日間）",
+            "price": 2780,
+            "validity": "30日"
+          },
+          {
+            "name": "データ追加60GB（365日間）",
+            "price": 13200,
+            "validity": "365日"
+          },
+          {
+            "name": "データ追加120GB（365日間）",
+            "price": 21600,
+            "validity": "365日"
+          },
+          {
+            "name": "データ追加360GB（365日間）",
+            "price": 26400,
+            "validity": "365日"
+          },
+          {
+            "name": "データ使い放題（24時間）",
+            "price": 330,
+            "validity": "24時間"
+          },
+          {
+            "name": "5分以内通話かけ放題",
+            "price": 550,
+            "validity": "月額"
+          },
+          {
+            "name": "通話かけ放題",
+            "price": 1650,
+            "validity": "月額"
+          }
+        ],
+        "verifiedAt": "2026-12-23"
+      }
+    ],
+    "theme": "povo"
   },
   {
     "id": "ymobile",
@@ -469,29 +648,44 @@ window.FOLIO_PROVIDERS = [
     "plans": [
       {
         "name": "シンプル3 S",
-        "detail": "小容量向け・データくりこし対応",
-        "capacity": "5GB",
+        "detail": "5GB。余ったデータ容量は翌月にくりこし可能。",
         "price": 3278,
+        "capacity": "5GB",
+        "voice": "国内通話 22円／30秒。",
+        "sim": "音声SIM／eSIM",
+        "conditions": "おうち割 光セット（A）、家族割引サービス（2回線目以降）、PayPayカード割等。併用不可条件に注意。",
+        "addons": "だれとでも定額＋／スーパーだれとでも定額＋等。",
+        "extra": "データ増量オプション等あり。",
+        "initial": "契約事務手数料等は手続き方法により異なる。",
         "url": "https://www.ymobile.jp/plan/",
-        "notes": "データ増量オプション加入時は最大7GB。",
         "verifiedAt": "2026-12-23"
       },
       {
         "name": "シンプル3 M",
-        "detail": "中容量向け・データくりこし対応",
-        "capacity": "30GB",
+        "detail": "30GB。余ったデータ容量は翌月にくりこし可能。",
         "price": 4378,
+        "capacity": "30GB",
+        "voice": "国内通話 22円／30秒。",
+        "sim": "音声SIM／eSIM",
+        "conditions": "おうち割 光セット（A）、家族割引サービス、PayPayカード割、親子割等。対象・期間・併用条件を確認。",
+        "addons": "通話オプション等。",
+        "extra": "データ増量オプション等あり。",
+        "initial": "契約事務手数料等は手続き方法により異なる。",
         "url": "https://www.ymobile.jp/plan/",
-        "notes": "データ増量オプション加入時は最大35GB。",
         "verifiedAt": "2026-12-23"
       },
       {
         "name": "シンプル3 L",
-        "detail": "大容量向け・10分以内の国内通話無料特典付き",
-        "capacity": "35GB",
+        "detail": "35GB。1回10分以内の国内通話無料特典付き。",
         "price": 5478,
+        "capacity": "35GB",
+        "voice": "1回10分以内の国内通話無料。超過後22円／30秒。",
+        "sim": "音声SIM／eSIM",
+        "conditions": "おうち割 光セット（A）、家族割引サービス、PayPayカード割、親子割等。対象・期間・併用条件を確認。",
+        "addons": "通話オプション等。",
+        "extra": "データ増量オプション等あり。",
+        "initial": "契約事務手数料等は手続き方法により異なる。",
         "url": "https://www.ymobile.jp/plan/",
-        "notes": "データ増量オプション加入時は最大40GB。1回10分を超える通話等は別料金。",
         "verifiedAt": "2026-12-23"
       }
     ],
@@ -549,7 +743,39 @@ window.FOLIO_PROVIDERS = [
     "channel": "店舗・オンライン",
     "summary": "KDDIのサブブランド。自宅セット割・家族セット割などの条件を確認します。",
     "status": "現行ブランド",
-    "website": "https://www.uqwimax.jp/mobile/"
+    "website": "https://www.uqwimax.jp/mobile/",
+    "plans": [
+      {
+        "name": "トクトクプラン2",
+        "detail": "基本30GB。月間データ利用量5GB以下の月は追加割引。",
+        "price": 4048,
+        "capacity": "最大30GB",
+        "voice": "国内通話 22円／30秒。通話オプション別途。",
+        "sim": "音声SIM／eSIM",
+        "conditions": "自宅セット割1,100円または家族セット割550円（併用不可）、au PAYカードお支払い割220円。5GB以下の月は追加1,100円割引。",
+        "addons": "通話パック60・通話放題ライト・通話放題等。",
+        "extra": "容量超過後は最大1Mbps、さらに40GB超で最大128kbpsの条件あり。",
+        "initial": "契約事務手数料等は手続き方法により異なる。",
+        "cancel": "契約約款・解約条件を公式確認。",
+        "url": "https://www.uqwimax.jp/mobile/plan/tokutoku2/",
+        "verifiedAt": "2026-12-23"
+      },
+      {
+        "name": "コミコミプランバリュー",
+        "detail": "35GBと1回10分以内の国内通話定額、Pontaパス等を含む。",
+        "price": 3828,
+        "capacity": "35GB",
+        "voice": "1回10分以内の国内通話無料。超過後22円／30秒。",
+        "sim": "音声SIM／eSIM",
+        "conditions": "UQコミコミおトク割：新規加入で最大13カ月間660円割引。au PAYゴールドカード会員条件で14カ月目以降の特典あり。",
+        "addons": "Pontaパス等を含む。",
+        "extra": "容量超過後最大1Mbps、50GB超で最大128kbpsの条件あり。",
+        "initial": "契約事務手数料等は手続き方法により異なる。",
+        "url": "https://www.uqwimax.jp/mobile/plan/komikomi-pv/",
+        "verifiedAt": "2026-12-23"
+      }
+    ],
+    "theme": "uqmobile"
   },
   {
     "id": "iijmio",
@@ -568,60 +794,117 @@ window.FOLIO_PROVIDERS = [
       {
         "name": "2ギガプラン（音声SIM）",
         "price": 850,
-        "detail": "2GB・音声SIM／音声eSIMの通常月額料金。通話料別途",
+        "capacity": "2GB",
+        "detail": "2GB・音声SIM／音声eSIM。余ったデータは翌月繰越。",
+        "voice": "国内通話 11円／30秒（専用アプリ等の条件を公式確認）。",
+        "sim": "音声SIM／音声eSIM",
+        "conditions": "家族割・通話定額・期間限定キャンペーンは公式確認。",
+        "addons": "通話定額5分＋・10分＋・かけ放題＋等。",
+        "extra": "データシェア・繰越対応。",
+        "initial": "初期費用・SIM発行手数料等は申込条件を確認。",
         "url": "https://www.iijmio.jp/gigaplan/",
         "verifiedAt": "2026-12-23"
       },
       {
         "name": "5ギガプラン（音声SIM）",
         "price": 950,
-        "detail": "5GB・音声SIM／音声eSIMの通常月額料金。通話料別途",
+        "capacity": "5GB",
+        "detail": "5GB・音声SIM／音声eSIM。余ったデータは翌月繰越。",
+        "voice": "国内通話 11円／30秒（専用アプリ等の条件を公式確認）。",
+        "sim": "音声SIM／音声eSIM",
+        "conditions": "家族割・通話定額・期間限定キャンペーンは公式確認。",
+        "addons": "通話定額5分＋・10分＋・かけ放題＋等。",
+        "extra": "データシェア・繰越対応。",
+        "initial": "初期費用・SIM発行手数料等は申込条件を確認。",
         "url": "https://www.iijmio.jp/gigaplan/",
         "verifiedAt": "2026-12-23"
       },
       {
         "name": "10ギガプラン（音声SIM）",
         "price": 1400,
-        "detail": "10GB・音声SIM／音声eSIMの通常月額料金。通話料別途",
+        "capacity": "10GB",
+        "detail": "10GB・音声SIM／音声eSIM。余ったデータは翌月繰越。",
+        "voice": "国内通話 11円／30秒（専用アプリ等の条件を公式確認）。",
+        "sim": "音声SIM／音声eSIM",
+        "conditions": "家族割・通話定額・期間限定キャンペーンは公式確認。",
+        "addons": "通話定額5分＋・10分＋・かけ放題＋等。",
+        "extra": "データシェア・繰越対応。",
+        "initial": "初期費用・SIM発行手数料等は申込条件を確認。",
         "url": "https://www.iijmio.jp/gigaplan/",
         "verifiedAt": "2026-12-23"
       },
       {
         "name": "15ギガプラン（音声SIM）",
         "price": 1600,
-        "detail": "15GB・音声SIM／音声eSIMの通常月額料金。通話料別途",
+        "capacity": "15GB",
+        "detail": "15GB・音声SIM／音声eSIM。余ったデータは翌月繰越。",
+        "voice": "国内通話 11円／30秒（専用アプリ等の条件を公式確認）。",
+        "sim": "音声SIM／音声eSIM",
+        "conditions": "家族割・通話定額・期間限定キャンペーンは公式確認。",
+        "addons": "通話定額5分＋・10分＋・かけ放題＋等。",
+        "extra": "データシェア・繰越対応。",
+        "initial": "初期費用・SIM発行手数料等は申込条件を確認。",
         "url": "https://www.iijmio.jp/gigaplan/",
         "verifiedAt": "2026-12-23"
       },
       {
         "name": "25ギガプラン（音声SIM）",
         "price": 2000,
-        "detail": "25GB・音声SIM／音声eSIMの通常月額料金。通話料別途",
+        "capacity": "25GB",
+        "detail": "25GB・音声SIM／音声eSIM。余ったデータは翌月繰越。",
+        "voice": "国内通話 11円／30秒（専用アプリ等の条件を公式確認）。",
+        "sim": "音声SIM／音声eSIM",
+        "conditions": "家族割・通話定額・期間限定キャンペーンは公式確認。",
+        "addons": "通話定額5分＋・10分＋・かけ放題＋等。",
+        "extra": "データシェア・繰越対応。",
+        "initial": "初期費用・SIM発行手数料等は申込条件を確認。",
         "url": "https://www.iijmio.jp/gigaplan/",
         "verifiedAt": "2026-12-23"
       },
       {
         "name": "35ギガプラン（音声SIM）",
         "price": 2400,
-        "detail": "35GB・音声SIM／音声eSIMの通常月額料金。通話料別途",
+        "capacity": "35GB",
+        "detail": "35GB・音声SIM／音声eSIM。余ったデータは翌月繰越。",
+        "voice": "国内通話 11円／30秒（専用アプリ等の条件を公式確認）。",
+        "sim": "音声SIM／音声eSIM",
+        "conditions": "家族割・通話定額・期間限定キャンペーンは公式確認。",
+        "addons": "通話定額5分＋・10分＋・かけ放題＋等。",
+        "extra": "データシェア・繰越対応。",
+        "initial": "初期費用・SIM発行手数料等は申込条件を確認。",
         "url": "https://www.iijmio.jp/gigaplan/",
         "verifiedAt": "2026-12-23"
       },
       {
         "name": "45ギガプラン（音声SIM）",
         "price": 3300,
-        "detail": "45GB・音声SIM／音声eSIMの通常月額料金。通話料別途",
+        "capacity": "45GB",
+        "detail": "45GB・音声SIM／音声eSIM。余ったデータは翌月繰越。",
+        "voice": "国内通話 11円／30秒（専用アプリ等の条件を公式確認）。",
+        "sim": "音声SIM／音声eSIM",
+        "conditions": "家族割・通話定額・期間限定キャンペーンは公式確認。",
+        "addons": "通話定額5分＋・10分＋・かけ放題＋等。",
+        "extra": "データシェア・繰越対応。",
+        "initial": "初期費用・SIM発行手数料等は申込条件を確認。",
         "url": "https://www.iijmio.jp/gigaplan/",
         "verifiedAt": "2026-12-23"
       },
       {
         "name": "55ギガプラン（音声SIM）",
         "price": 3900,
-        "detail": "55GB・音声SIM／音声eSIMの通常月額料金。通話料別途",
+        "capacity": "55GB",
+        "detail": "55GB・音声SIM／音声eSIM。余ったデータは翌月繰越。",
+        "voice": "国内通話 11円／30秒（専用アプリ等の条件を公式確認）。",
+        "sim": "音声SIM／音声eSIM",
+        "conditions": "家族割・通話定額・期間限定キャンペーンは公式確認。",
+        "addons": "通話定額5分＋・10分＋・かけ放題＋等。",
+        "extra": "データシェア・繰越対応。",
+        "initial": "初期費用・SIM発行手数料等は申込条件を確認。",
         "url": "https://www.iijmio.jp/gigaplan/",
         "verifiedAt": "2026-12-23"
       }
-    ]
+    ],
+    "theme": "iijmio"
   },
   {
     "id": "bic-sim",
@@ -654,39 +937,101 @@ window.FOLIO_PROVIDERS = [
       {
         "name": "マイピタ 3GB（デュアルタイプ）",
         "price": 1298,
-        "detail": "3GB・音声通話＋データ通信（デュアルタイプ）",
+        "capacity": "3GB",
+        "detail": "3GB・音声通話＋データ通信。余ったデータは翌月繰越。",
+        "voice": "国内通話料別途。通話オプションあり。",
+        "sim": "デュアルタイプ（音声＋データ）",
+        "conditions": "家族割・複数回線割・キャンペーンは対象条件を公式確認。",
+        "addons": "パケット放題サービス、通話オプション等。",
+        "extra": "容量超過後最大200kbps。",
+        "initial": "契約事務手数料・SIM発行料等は公式確認。",
         "url": "https://mineo.jp/price/mypita/",
         "verifiedAt": "2026-12-23"
       },
       {
         "name": "マイピタ 7GB（デュアルタイプ）",
         "price": 1518,
-        "detail": "7GB・音声通話＋データ通信（デュアルタイプ）",
+        "capacity": "7GB",
+        "detail": "7GB・音声通話＋データ通信。余ったデータは翌月繰越。",
+        "voice": "国内通話料別途。通話オプションあり。",
+        "sim": "デュアルタイプ（音声＋データ）",
+        "conditions": "家族割・複数回線割・キャンペーンは対象条件を公式確認。",
+        "addons": "パケット放題サービス、通話オプション等。",
+        "extra": "容量超過後最大200kbps。",
+        "initial": "契約事務手数料・SIM発行料等は公式確認。",
         "url": "https://mineo.jp/price/mypita/",
         "verifiedAt": "2026-12-23"
       },
       {
         "name": "マイピタ 15GB（デュアルタイプ）",
         "price": 1958,
-        "detail": "15GB・音声通話＋データ通信（デュアルタイプ）",
+        "capacity": "15GB",
+        "detail": "15GB・音声通話＋データ通信。余ったデータは翌月繰越。",
+        "voice": "国内通話料別途。通話オプションあり。",
+        "sim": "デュアルタイプ（音声＋データ）",
+        "conditions": "家族割・複数回線割・キャンペーンは対象条件を公式確認。",
+        "addons": "パケット放題サービス、通話オプション等。",
+        "extra": "容量超過後最大200kbps。",
+        "initial": "契約事務手数料・SIM発行料等は公式確認。",
         "url": "https://mineo.jp/price/mypita/",
         "verifiedAt": "2026-12-23"
       },
       {
         "name": "マイピタ 30GB（デュアルタイプ）",
         "price": 2178,
-        "detail": "30GB・音声通話＋データ通信（デュアルタイプ）",
+        "capacity": "30GB",
+        "detail": "30GB・音声通話＋データ通信。余ったデータは翌月繰越。",
+        "voice": "国内通話料別途。通話オプションあり。",
+        "sim": "デュアルタイプ（音声＋データ）",
+        "conditions": "家族割・複数回線割・キャンペーンは対象条件を公式確認。",
+        "addons": "パケット放題サービス、通話オプション等。",
+        "extra": "容量超過後最大200kbps。",
+        "initial": "契約事務手数料・SIM発行料等は公式確認。",
         "url": "https://mineo.jp/price/mypita/",
         "verifiedAt": "2026-12-23"
       },
       {
         "name": "マイピタ 50GB（デュアルタイプ）",
         "price": 2948,
-        "detail": "50GB・音声通話＋データ通信（デュアルタイプ）",
+        "capacity": "50GB",
+        "detail": "50GB・音声通話＋データ通信。余ったデータは翌月繰越。",
+        "voice": "国内通話料別途。通話オプションあり。",
+        "sim": "デュアルタイプ（音声＋データ）",
+        "conditions": "家族割・複数回線割・キャンペーンは対象条件を公式確認。",
+        "addons": "パケット放題サービス、通話オプション等。",
+        "extra": "容量超過後最大200kbps。",
+        "initial": "契約事務手数料・SIM発行料等は公式確認。",
         "url": "https://mineo.jp/price/mypita/",
         "verifiedAt": "2026-12-23"
+      },
+      {
+        "name": "マイそく スタンダード",
+        "price": 990,
+        "capacity": "データ無制限（最大1.5Mbps）",
+        "detail": "通信速度で選ぶデータ無制限系プラン。平日12時台は最大32kbps。",
+        "voice": "音声通話付き。通話料別途。",
+        "sim": "デュアルタイプ／シングルタイプの区分を公式確認。",
+        "conditions": "3日間で10GB以上利用時など速度制限あり。",
+        "extra": "平日12〜13時は最大32kbps（プレミアムを除く）。",
+        "initial": "契約事務手数料等は公式確認。",
+        "url": "https://mineo.jp/price/mysoku/",
+        "verifiedAt": "2026-12-23"
+      },
+      {
+        "name": "マイそく プレミアム",
+        "price": 2200,
+        "capacity": "データ無制限（最大5Mbps）",
+        "detail": "通信速度で選ぶデータ無制限系プラン。平日12時台は最大200kbps。",
+        "voice": "音声通話付き。通話料別途。",
+        "sim": "デュアルタイプ／シングルタイプの区分を公式確認。",
+        "conditions": "3日間で10GB以上利用時など速度制限あり。",
+        "extra": "平日12〜13時は最大200kbps。",
+        "initial": "契約事務手数料等は公式確認。",
+        "url": "https://mineo.jp/price/mysoku/",
+        "verifiedAt": "2026-12-23"
       }
-    ]
+    ],
+    "theme": "mineo"
   },
   {
     "id": "aeon",
