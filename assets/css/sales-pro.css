@@ -97,3 +97,13 @@
 .sales-pro-plan-discounts strong{font-size:10px}
 .sales-pro-plan-discounts small{font-size:9px;line-height:1.6;color:#777}
 .sales-pro-plan-discounts a{font-size:9px;color:#333;text-decoration:underline;text-underline-offset:3px}
+
+/* Estimate workspace finishing */
+.sales-pro-line-card{min-width:0}
+.sales-pro-line-fields{align-items:start}
+.sales-pro-line-fields label,.sales-pro-line-fields .field-wide{min-width:0}
+.sales-pro-offer-source,.sales-pro-plan-discounts{min-width:0;overflow-wrap:anywhere}
+.sales-pro-estimate-breakdown>div{display:flex;justify-content:space-between;gap:14px;align-items:baseline}
+.sales-pro-estimate-breakdown b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.sales-pro-disclaimer{max-width:900px;line-height:1.9}
+@media(max-width:680px){.sales-pro-hero{grid-template-columns:1fr;gap:18px}.sales-pro-line-fields{grid-template-columns:1fr}.sales-pro-line-fields .field-wide{grid-column:1}.sales-pro-estimate-breakdown>div{font-size:11px}.sales-pro-estimate-breakdown b{font-size:12px}}
