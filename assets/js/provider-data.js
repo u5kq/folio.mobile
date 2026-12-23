@@ -581,6 +581,11 @@ window.FOLIO_PROVIDERS = [
         "url": "https://povo.jp/topping-simulator/",
         "toppings": [
           {
+            "name": "データ追加1GB（7日間）",
+            "price": 390,
+            "validity": "7日"
+          },
+          {
             "name": "データ追加3GB（30日間）",
             "price": 990,
             "validity": "30日"
@@ -594,6 +599,21 @@ window.FOLIO_PROVIDERS = [
             "name": "データ追加30GB（30日間）",
             "price": 2780,
             "validity": "30日"
+          },
+          {
+            "name": "データ追加60GB（90日間）",
+            "price": 6490,
+            "validity": "90日"
+          },
+          {
+            "name": "データ追加90GB（90日間）",
+            "price": 7980,
+            "validity": "90日"
+          },
+          {
+            "name": "データ追加300GB（90日間）",
+            "price": 9834,
+            "validity": "90日"
           },
           {
             "name": "データ追加60GB（365日間）",
@@ -611,22 +631,23 @@ window.FOLIO_PROVIDERS = [
             "validity": "365日"
           },
           {
+            "name": "データ追加1.32TB（365日間）",
+            "price": 39240,
+            "validity": "365日"
+          },
+          {
             "name": "データ使い放題（24時間）",
             "price": 330,
             "validity": "24時間"
           },
           {
-            "name": "5分以内通話かけ放題",
-            "price": 550,
-            "validity": "月額"
-          },
-          {
-            "name": "通話かけ放題",
-            "price": 1650,
-            "validity": "月額"
+            "name": "データ使い放題（6時間）",
+            "price": 250,
+            "validity": "6時間"
           }
         ],
-        "verifiedAt": "2026-12-23"
+        "verifiedAt": "2026-12-23",
+        "priceMode": "usage"
       }
     ],
     "theme": "povo"
