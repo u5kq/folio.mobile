@@ -41,7 +41,7 @@ window.FOLIO_OFFERS={
   {id:"au-family-3",carrier:"au",plans:["auバリューリンクプラン","使い放題MAX＋"],name:"家族割プラス（3回線以上）",amount:1210,group:"au-family",url:"https://www.au.com/mobile/charge/charge-discount/kazoku-wari-plus/",conditions:"対象プラン・家族グループ3回線以上。"},
   {id:"au-smartvalue",carrier:"au",plans:["auバリューリンクプラン","使い放題MAX＋"],name:"auスマートバリュー",amount:1100,url:"https://www.au.com/mobile/charge/charge-discount/smartvalue/",conditions:"対象固定回線等とセット。指定オプション・登録条件あり。"},
   {id:"au-card",carrier:"au",plans:["auバリューリンクプラン","使い放題MAX＋"],name:"au PAY カードお支払い割",amount:220,url:"https://www.au.com/mobile/charge/",conditions:"対象プラン・au PAYカード支払い条件あり。"},
-  {id:"uq-home",carrier:"uqmobile",plans:["トクトクプラン2","コミコミプランバリュー"],name:"自宅セット割",amount:1100,group:"uq-set",url:"https://www.uqwimax.jp/mobile/plan/tokutoku2/",conditions:"対象ネット・でんき等とのセット。コミコミプランバリューは対象外となるため、プランごとの条件確認必須。"},
+  {id:"uq-home",carrier:"uqmobile",plans:["トクトクプラン2"],name:"自宅セット割",amount:1100,group:"uq-set",url:"https://www.uqwimax.jp/mobile/plan/tokutoku2/",conditions:"対象ネット・でんき等とのセット。コミコミプランバリューは対象外となるため、プランごとの条件確認必須。"},
   {id:"uq-family",carrier:"uqmobile",plans:["トクトクプラン2"],name:"家族セット割",amount:550,group:"uq-set",url:"https://www.uqwimax.jp/mobile/plan/tokutoku2/",conditions:"家族グループ条件。自宅セット割とは併用不可。"},
   {id:"uq-card",carrier:"uqmobile",plans:["トクトクプラン2"],name:"au PAY カードお支払い割",amount:220,url:"https://www.uqwimax.jp/mobile/plan/tokutoku2/",conditions:"月末時点でau PAYカード支払い。"},
   {id:"docomo-family-2",carrier:"docomo",plans:["ドコモ MAX","ドコモ ポイ活 MAX","ドコモ ポイ活 20"],name:"みんなドコモ割（2回線）",amount:550,group:"docomo-family",url:"https://www.docomo.ne.jp/charge/minna_docomo/",conditions:"同一ファミリー割引グループの対象回線2回線。"},
