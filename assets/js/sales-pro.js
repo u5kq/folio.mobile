@@ -110,5 +110,25 @@ function createProposal(){
 
 $('create-proposal').addEventListener('click',createProposal);
 $('print-estimate').addEventListener('click',()=>window.print());
+
+const stepSections=[...document.querySelectorAll('.sales-pro-content>.sales-pro-section')];
+let activeStep=0;
+const stepButtons=[...document.querySelectorAll('.sales-stepper-items [data-step]')];
+const stepNames=['ご相談内容','回線・プラン設計','端末・購入方法','割引・初期費用','お見積もり'];
+function showStep(next){
+ activeStep=Math.max(0,Math.min(stepSections.length-1,next));
+ stepSections.forEach((section,i)=>{section.classList.toggle('is-step-active',i===activeStep);section.setAttribute('aria-hidden',i===activeStep?'false':'true');});
+ stepButtons.forEach((button,i)=>{button.classList.toggle('is-active',i===activeStep);button.classList.toggle('is-done',i<activeStep);button.setAttribute('aria-current',i===activeStep?'step':'false');});
+ const progress=$('step-progress');if(progress)progress.style.width=((activeStep+1)/stepSections.length*100)+'%';
+ let actions=document.querySelector('.sales-step-actions');
+ if(!actions){actions=document.createElement('div');actions.className='sales-step-actions';stepSections.forEach(s=>s.append(actions.cloneNode(true)));actions=document.querySelectorAll('.sales-step-actions')[0];}
+ stepSections.forEach((section,i)=>{let bar=section.querySelector('.sales-step-actions');if(!bar){bar=document.createElement('div');bar.className='sales-step-actions';section.append(bar);}bar.innerHTML='<button type="button" class="back" '+(i===0?'disabled':'')+'>戻る</button><span class="sales-step-counter">'+String(i+1).padStart(2,'0')+' / 05 ・ '+stepNames[i]+'</span><button type="button" class="next">'+(i===stepSections.length-1?'提案書を作成':'次へ進む')+' ↗</button>';bar.querySelector('.back').addEventListener('click',()=>showStep(activeStep-1));bar.querySelector('.next').addEventListener('click',()=>{if(activeStep<stepSections.length-1)showStep(activeStep+1);else createProposal();});});
+ const target=stepSections[activeStep];if(target)target.scrollIntoView({behavior:'smooth',block:'start'});
+ if(activeStep===4)updateEstimate();
+}
+stepButtons.forEach(button=>button.addEventListener('click',()=>showStep(Number(button.dataset.step))));
+document.querySelectorAll('.sales-pro-sidebar>a[href^="#"]').forEach((link,i)=>link.addEventListener('click',event=>{event.preventDefault();showStep(i);}));
+showStep(0);
+
 renderLines([]);
 })();
