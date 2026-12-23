@@ -65,3 +65,19 @@
 .provider-device-card>b{font-size:11px;line-height:1.5}.provider-device-card>small{font-size:7px;color:#999}
 .provider-showcase-empty{font-size:11px;color:#777;padding:16px;background:#fff;border-radius:8px}
 @media(max-width:760px){.provider-brand-softbank .brand-detail-hero,.provider-brand-ymobile .brand-detail-hero{padding:28px 18px}.provider-showcase-head{align-items:flex-start;flex-direction:column}.provider-device-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.provider-device-card>div{height:125px}.provider-device-showcase{padding:20px 14px}}
+
+/* Carrier identity palette system */
+.provider-brand-docomo{--provider-accent:#cc0033;--provider-soft:#fff1f4}
+.provider-brand-au{--provider-accent:#eb5500;--provider-soft:#fff3e9}
+.provider-brand-uqmobile{--provider-accent:#009fe8;--provider-soft:#edf8ff}
+.provider-brand-rakuten{--provider-accent:#bf0000;--provider-soft:#fff1f1}
+.provider-brand-ahamo{--provider-accent:#008bd2;--provider-soft:#edf8ff}
+.provider-brand-linemo{--provider-accent:#00a99d;--provider-soft:#eafffc}
+.provider-brand-povo{--provider-accent:#5b3cc4;--provider-soft:#f3efff}
+.provider-brand-iijmio{--provider-accent:#1c3865;--provider-soft:#eef3fa}
+.provider-brand-mineo{--provider-accent:#00a95f;--provider-soft:#eaf8f0}
+.provider-brand-docomo .brand-detail-hero,.provider-brand-au .brand-detail-hero,.provider-brand-rakuten .brand-detail-hero,.provider-brand-ahamo .brand-detail-hero,.provider-brand-linemo .brand-detail-hero,.provider-brand-povo .brand-detail-hero,.provider-brand-uqmobile .brand-detail-hero,.provider-brand-iijmio .brand-detail-hero,.provider-brand-mineo .brand-detail-hero{background:linear-gradient(120deg,var(--provider-soft),#fff 78%);border-radius:0 0 20px 20px}
+.provider-brand-docomo .status-label,.provider-brand-au .status-label,.provider-brand-rakuten .status-label,.provider-brand-ahamo .status-label,.provider-brand-linemo .status-label,.provider-brand-povo .status-label,.provider-brand-uqmobile .status-label,.provider-brand-iijmio .status-label,.provider-brand-mineo .status-label{background:var(--provider-accent);color:#fff;border:0}
+.provider-brand-docomo .brand-detail-mark-media,.provider-brand-au .brand-detail-mark-media,.provider-brand-rakuten .brand-detail-mark-media,.provider-brand-ahamo .brand-detail-mark-media,.provider-brand-linemo .brand-detail-mark-media,.provider-brand-povo .brand-detail-mark-media,.provider-brand-uqmobile .brand-detail-mark-media,.provider-brand-iijmio .brand-detail-mark-media,.provider-brand-mineo .brand-detail-mark-media{border-color:color-mix(in srgb,var(--provider-accent),white 78%);background:#fff}
+.provider-brand-docomo .brand-plan-card,.provider-brand-au .brand-plan-card,.provider-brand-rakuten .brand-plan-card,.provider-brand-ahamo .brand-plan-card,.provider-brand-linemo .brand-plan-card,.provider-brand-povo .brand-plan-card,.provider-brand-uqmobile .brand-plan-card,.provider-brand-iijmio .brand-plan-card,.provider-brand-mineo .brand-plan-card{border-top:3px solid var(--provider-accent)}
+.provider-device-showcase{border-top:3px solid var(--provider-accent)}
