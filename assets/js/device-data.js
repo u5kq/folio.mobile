@@ -135,6 +135,8 @@ const DEVICE_IMAGE_ASSETS={
 "uq-xperia-10-vii":{url:"https://shop.uqmobile.jp/system/images/audevices/au-xperia-10-vii.jpg",source:"UQ mobile オンラインショップ",sourceUrl:"https://shop.uqmobile.jp/shop/lineup/"},
 "xperia-10-vii":{url:"https://shop.uqmobile.jp/system/images/audevices/au-xperia-10-vii.jpg",source:"UQ mobile オンラインショップ",sourceUrl:"https://shop.uqmobile.jp/shop/lineup/"},
 "iij-oppo-find-x9":{url:"https://shop.uqmobile.jp/system/images/audevices/au-oppo-find-x9.jpg",source:"UQ mobile オンラインショップ",sourceUrl:"https://shop.uqmobile.jp/shop/lineup/"},
+"xperia-10-viii":{url:"https://www.sony.jp/xperia/products/xperia10m8/assets/overview/gray_s.webp",source:"Sony Xperia 10 VIII 公式製品ページ",sourceUrl:"https://www.sony.jp/xperia/products/xperia10m8/"},
+"ymobile-redmi-note-17-pro-max":{url:"https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-17-pro-max-5g/pc/icon-screen05-slider-3.png",source:"Xiaomi REDMI Note 17 Pro Max 公式製品ページ",sourceUrl:"https://www.mi.com/jp/product/redmi-note-17-pro-max-5g/"},
 };
 window.FOLIO_DEVICES=devices.map(d=>({...d,image:d.image||DEVICE_IMAGE_ASSETS[d.id]?.url||null,imageSource:d.imageSource||DEVICE_IMAGE_ASSETS[d.id]?.source||null,imageSourceUrl:d.imageSourceUrl||DEVICE_IMAGE_ASSETS[d.id]?.sourceUrl||null,verifiedAt:"2026-12-23",price:d.price??null,storage:d.storage||[],colors:d.colors||[],specs:d.specs||{},productUrl:d.productUrl||d.makerUrl,stockStatus:d.stockStatus||"在庫・カラー・容量は販売ページで要確認"}));
 window.FOLIO_DEVICE_SOURCES={docomo:DOCOMO,softbank:SOFTBANK,au:AU_PRODUCTS,uqmobile:UQ_PRODUCTS,ymobile:Y_PRODUCTS,rakuten:RAKUTEN,iijmio:IIJ_PRODUCTS,mineo:MINEO_PRODUCTS};
