@@ -82,8 +82,8 @@ function updateCardMeta(card){
  link.href=pl?planUrl(p,index):(p?.website||'#');link.textContent=pl?'公式プラン情報 ↗':'通信会社公式サイト ↗';
 }
 function updateDeviceNote(card){
- const d=devices.find(x=>x.id===card.querySelector('[data-key="device"]').value),note=card.querySelector('[data-role="device-note"]'),preview=card.querySelector('[data-role="device-preview"]');
- if(note)note.textContent=d?d.name+' / '+d.maker+'。メーカー仕様・販売価格・対象プラン・返却条件は各公式販売ページで確認してください。':'端末価格・分割条件・返却時負担は販売窓口・契約プラン・キャンペーンで異なります。公式見積もりの実額を入力してください。';
+ const carrier=card.querySelector('[data-key="carrier"]').value,d=devices.find(x=>x.id===card.querySelector('[data-key="device"]').value),note=card.querySelector('[data-role="device-note"]'),preview=card.querySelector('[data-role="device-preview"]'),program=(window.FOLIO_OFFERS?.programs||[]).find(x=>x.carrier===carrier);
+ if(note)note.innerHTML=(d?safe(d.name)+' / '+safe(d.maker)+'。':'')+(program?'<b>'+safe(program.name)+'</b>：'+safe(program.summary)+' <a href="'+safe(program.url)+'" target="_blank" rel="noopener">公式条件 ↗</a>':'返却プログラムは各社公式ページで確認してください。')+'<br>端末の実際の支払額は購入時期・容量・契約区分・査定条件で異なります。';
  if(preview){const url=d?.image&&d.image.startsWith('https://')?d.image:'';preview.innerHTML=d?'<div class="sales-pro-device-preview-inner"><div class="sales-device-visual">'+(url?'<img src="'+safe(url)+'" alt="'+safe(d.name)+' 製品画像" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="device-preview-placeholder" hidden><span>'+safe(d.maker)+'</span><b>'+safe(d.name)+'</b></div>':'<div class="device-preview-placeholder"><span>'+safe(d.maker)+'</span><b>'+safe(d.name)+'</b></div>')+'</div><div><b>'+safe(d.name)+'</b><small>'+safe(d.maker)+' ・ '+(url?'公式製品画像':'製品ビジュアル')+'</small><a href="'+safe(d.productUrl||d.makerUrl||'#')+'" target="_blank" rel="noopener">製品公式情報 ↗</a></div></div>':'<p class="sales-pro-empty">端末を選択すると製品画像と購入条件が表示されます。</p>';}
 }
 function calculateLine(card){
