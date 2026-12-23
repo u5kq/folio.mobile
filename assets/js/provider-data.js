@@ -165,16 +165,17 @@ window.FOLIO_PROVIDERS = [
       },
       {
         "name": "auバリューリンク マネ活2",
-        "detail": "データ使い放題と金融サービス連携特典を組み合わせたプラン。",
+        "detail": "データ使い放題。200GB／月超は最大5Mbpsの速度制御。テザリング等は合計60GBまで。金融サービス連携特典は後日還元のため基本料金と分離。",
         "capacity": "使い放題（利用条件・速度制御あり）",
         "voice": "国内通話 22円／30秒。",
         "sim": "音声SIM／eSIM",
-        "conditions": "au PAY・auじぶん銀行・au PAYカード等の金融サービス条件、還元上限を公式確認。",
+        "conditions": "基本料金9,328円。auスマートバリュー1,100円割引のほか、auじぶん銀行への還元・au PAY等のポイント特典あり。還元は条件・上限・後日付与で、月額請求額からの即時値引きではありません。",
         "addons": "マネ活特典・通話オプション等。",
         "extra": "テザリング等の上限・速度制御は公式確認。",
         "initial": "契約事務手数料等は手続き方法により異なる。",
-        "url": "https://www.au.com/mobile/charge/",
-        "verifiedAt": "2026-12-23"
+        "url": "https://www.au.com/mobile/charge/smartphone/plan/auvaluelink-moneyact2/",
+        "verifiedAt": "2026-12-23",
+        "price": 9328
       },
       {
         "name": "使い放題MAX＋ 5G／4G",
@@ -186,8 +187,9 @@ window.FOLIO_PROVIDERS = [
         "addons": "通話定額・各種コンテンツセットプランあり。",
         "extra": "1GB以下利用時の割引条件等は公式確認。",
         "initial": "契約事務手数料等は手続き方法により異なる。",
-        "url": "https://www.au.com/mobile/charge/",
-        "verifiedAt": "2026-12-23"
+        "url": "https://www.au.com/mobile/information/charge/plan/",
+        "verifiedAt": "2026-12-23",
+        "price": 8008
       },
       {
         "name": "スマホミニプラン＋",
@@ -220,15 +222,26 @@ window.FOLIO_PROVIDERS = [
       {
         "name": "U18バリュープラン",
         "detail": "5〜18歳対象の年齢条件付きプラン。申込時の年齢・家族条件等を要確認。",
-        "capacity": "利用量に応じたデータ容量・条件あり",
+        "capacity": "20GB（5～18歳で加入。22歳まで利用量に応じた段階制）",
         "voice": "国内通話 22円／30秒。",
         "sim": "音声SIM／eSIM",
-        "conditions": "対象年齢・利用者登録・家族条件・適用期間を公式確認。",
+        "conditions": "申込時5～18歳。3GB以下2,398円、3GB超～20GB 4,048円。auスマートバリュー・家族割プラス・au PAYカードお支払い割の適用例あり。23歳以降は料金段階条件が変わるため公式確認。",
         "addons": "対象通話オプション等。",
         "extra": "年齢・契約状況で料金条件が変わる。",
         "initial": "契約事務手数料等は手続き方法により異なる。",
-        "url": "https://www.au.com/mobile/charge/",
-        "verifiedAt": "2026-12-23"
+        "url": "https://www.au.com/mobile/charge/smartphone/plan/u18value/",
+        "verifiedAt": "2026-12-23",
+        "priceMode": "tiered",
+        "tiers": [
+          {
+            "maxGB": 3,
+            "price": 2398
+          },
+          {
+            "maxGB": 20,
+            "price": 4048
+          }
+        ]
       }
     ],
     "discounts": [
@@ -299,7 +312,7 @@ window.FOLIO_PROVIDERS = [
       },
       {
         "name": "ミニフィット2",
-        "detail": "月間データ利用量に応じた2段階制",
+        "detail": "2GBまで／2GB超～5GBの2段階制。基本料5,258円／6,358円。家族・固定回線・カード割引条件で支払額が変わります。",
         "capacity": "～2GB／～5GB",
         "price": null,
         "priceMode": "tiered",
@@ -320,11 +333,23 @@ window.FOLIO_PROVIDERS = [
       {
         "name": "スマホデビュープラン2",
         "detail": "初めてのスマホ等、対象条件を満たす方向け",
-        "capacity": "3GB～30GB・条件による",
+        "capacity": "3GB／30GB（2段階）",
         "price": null,
-        "url": "https://www.softbank.jp/mobile/price_plan/",
+        "url": "https://www.softbank.jp/mobile/price_plan/data/sumaho-debut-plan2/",
         "notes": "対象年齢・旧端末利用歴・申込区分・期間等で料金と容量が変わるため自動価格入力対象外。",
-        "verifiedAt": "2026-12-23"
+        "verifiedAt": "2026-12-23",
+        "priceMode": "tiered",
+        "tiers": [
+          {
+            "maxGB": 3,
+            "price": 1958
+          },
+          {
+            "maxGB": 30,
+            "price": 4246
+          }
+        ],
+        "conditions": "5～18歳の新規契約、または対象年齢・条件でのガラケーからのりかえ／機種変更、60歳以上の対象条件あり。家族回線数・PayPayカード種別等で割引が変わり、一部割引と併用不可。"
       }
     ],
     "discounts": [
@@ -403,20 +428,21 @@ window.FOLIO_PROVIDERS = [
         "addons": "15分かけ放題等。",
         "extra": "海外ローミング2GB／月等。通信エリア・公平利用条件を確認。",
         "initial": "契約事務手数料等は公式確認。",
-        "url": "https://network.mobile.rakuten.co.jp/fee/saikyo-plan/",
+        "url": "https://network.mobile.rakuten.co.jp/fee/saikyo-plan/detail/",
         "verifiedAt": "2026-12-23"
       },
       {
         "name": "Rakuten最強U-NEXT",
-        "detail": "楽天モバイルとU-NEXTを組み合わせたデータ無制限系プラン。料金・提供条件は公式ページで確認。",
-        "capacity": "データ無制限系",
+        "detail": "Rakuten最強プランのデータ無制限とU-NEXT見放題プランをセット。家族割適用時の料金・ポイント条件は公式で確認。",
+        "capacity": "ギガ無制限＋U-NEXT",
         "voice": "Rakuten Linkの国内通話条件等は公式確認。",
         "sim": "音声SIM／eSIM",
         "conditions": "U-NEXTサービス条件、セット特典・キャンペーンを公式確認。",
         "extra": "利用条件・速度制御等は公式確認。",
         "initial": "公式確認。",
-        "url": "https://network.mobile.rakuten.co.jp/fee/",
-        "verifiedAt": "2026-12-23"
+        "url": "https://network.mobile.rakuten.co.jp/fee/unext/",
+        "verifiedAt": "2026-12-23",
+        "price": 4378
       }
     ],
     "discounts": [
