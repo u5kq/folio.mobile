@@ -18,7 +18,7 @@ put('plan-voice',plan.voice||'公式情報で確認');
 put('plan-sim',plan.sim||'音声SIM／eSIM等、提供条件を公式確認');
 put('plan-initial',plan.initial||'公式確認待ち');
 put('plan-addons',plan.addons||'公式確認待ち');
-put('plan-extra',plan.extra||'公式確認待ち');
+put('plan-extra',plan.extra||'公式確認待ち');put('plan-data-policy',plan.extra||'公式確認待ち');
 put('plan-cancel',plan.cancel||'契約約款・解約条件を公式確認');
 put('plan-conditions',plan.conditions||'割引・キャンペーン・併用条件は公式情報の確認待ちです。');
 put('plan-features',plan.detail||'公式確認待ち');
@@ -34,7 +34,7 @@ put('plan-source-hero','確認日：'+(plan.verifiedAt||'未確認'));
 put('source-note',host(plan.url||p.website)+' の公式案内を参照。掲載情報は確認日時点の内容です。');
 const tier=$('plan-tier-table');
 if(tier){
- if(plan.tiers?.length)tier.innerHTML='<h3>データ使用量ごとの月額基本料金</h3><div class="plan-tier-grid">'+plan.tiers.map((t,i)=>'<div><span>'+esc(i===0?'〜'+t.maxGB+'GB':(plan.tiers[i-1].maxGB+0.1)+'〜'+t.maxGB+'GB')+'</span><b>'+money(t.price)+'</b><small>／月・割引前</small></div>').join('')+'</div><p class="plan-detail-caption">実際の料金判定単位・境界値・割引適用後の金額は公式料金表をご確認ください。</p>';
+ if(plan.tiers?.length)tier.innerHTML='<h3>データ使用量ごとの月額基本料金</h3><div class="plan-tier-grid">'+plan.tiers.map((t,i)=>'<div><span>'+esc(i===0?'〜'+t.maxGB+'GB':plan.tiers[i-1].maxGB+'GB超〜'+t.maxGB+'GB')+'</span><b>'+money(t.price)+'</b><small>／月・割引前</small></div>').join('')+'</div><p class="plan-detail-caption">実際の料金判定単位・境界値・割引適用後の金額は公式料金表をご確認ください。</p>';
  else if(plan.toppings?.length)tier.innerHTML='<h3>代表的なトッピング料金</h3><p>都度購入型のため固定月額ではありません。購入時点の販売内容が優先されます。</p>';
 }
 const discounts=$('plan-discount-list');
