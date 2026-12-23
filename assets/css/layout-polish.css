@@ -67,3 +67,34 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
  .sales-stepper-items button span{letter-spacing:-.03em}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+
+/* Provider directory: control long Japanese lines and align overview blocks */
+.directory-hero{display:flex;flex-direction:column;align-items:flex-start}
+.directory-hero h1{max-width:1000px;width:100%;line-height:1.28;letter-spacing:-.045em;text-wrap:balance}
+.directory-hero>p:not(.eyebrow){max-width:780px;width:100%;line-height:1.9}
+.directory-hero-meta{width:100%;max-width:780px;flex-wrap:wrap}
+.directory-wrap{display:block}
+.provider-overview{width:100%;grid-template-columns:repeat(4,minmax(0,1fr))}
+.provider-overview>div{min-width:0;gap:12px}
+.provider-overview span{line-height:1.55;overflow-wrap:anywhere}
+.provider-overview strong{flex:0 0 auto;text-align:right}
+.directory-intro{grid-template-columns:minmax(0,1.1fr) minmax(260px,.9fr);align-items:start;gap:clamp(22px,4vw,56px)}
+.directory-intro>div,.directory-intro>p{min-width:0}
+.directory-intro h2{line-height:1.45;text-wrap:balance}
+.directory-intro>p{max-width:560px;justify-self:end}
+.directory-toolbar,.provider-grid,.result-count,.data-note{width:100%}
+@media(max-width:900px){
+ .provider-overview{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .directory-intro{grid-template-columns:1fr;gap:12px}
+ .directory-intro>p{justify-self:start;max-width:720px}
+}
+@media(max-width:560px){
+ .directory-hero h1{font-size:clamp(27px,8vw,36px);line-height:1.35;letter-spacing:-.04em}
+ .directory-hero>p:not(.eyebrow){font-size:12px}
+ .directory-hero-meta{gap:9px 14px}
+ .provider-overview>div{padding:12px 11px;align-items:center}
+ .provider-overview span{font-size:9px}
+ .provider-overview strong{font-size:19px}
+ .directory-intro h2{font-size:21px}
+}
