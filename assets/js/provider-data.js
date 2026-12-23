@@ -362,7 +362,30 @@ window.FOLIO_PROVIDERS = [
     "channel": "オンライン中心",
     "summary": "ドコモが提供するオンライン中心の料金ブランド。データ容量・通話条件・サポート条件を確認します。",
     "status": "現行ブランド",
-    "website": "https://ahamo.com/"
+    "website": "https://ahamo.com/",
+    "plans": [
+      {
+        "name": "ahamo（40GB／60GB／120GB段階制）",
+        "detail": "40GBまで3,135円・60GBまで4,125円・120GBまで5,115円。5分以内の国内通話無料を含む",
+        "priceMode": "tiered",
+        "tiers": [
+          {
+            "maxGB": 40,
+            "price": 3135
+          },
+          {
+            "maxGB": 60,
+            "price": 4125
+          },
+          {
+            "maxGB": 120,
+            "price": 5115
+          }
+        ],
+        "url": "https://ahamo.com/plan/",
+        "verifiedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "linemo",
@@ -376,7 +399,33 @@ window.FOLIO_PROVIDERS = [
     "channel": "オンライン",
     "summary": "ソフトバンクが提供するオンライン専用ブランド。料金プランや通話オプションを確認します。",
     "status": "現行ブランド",
-    "website": "https://www.linemo.jp/"
+    "website": "https://www.linemo.jp/",
+    "plans": [
+      {
+        "name": "LINEMOベストプラン",
+        "detail": "3GBまで990円・3GB超～10GB 2,090円。LINEギガフリー。通話従量制",
+        "priceMode": "tiered",
+        "tiers": [
+          {
+            "maxGB": 3,
+            "price": 990
+          },
+          {
+            "maxGB": 10,
+            "price": 2090
+          }
+        ],
+        "url": "https://www.linemo.jp/plan/",
+        "verifiedAt": "2026-12-23"
+      },
+      {
+        "name": "LINEMOベストプランV",
+        "detail": "30GB・5分以内の国内通話定額付き",
+        "price": 2970,
+        "url": "https://www.linemo.jp/plan/",
+        "verifiedAt": "2026-12-23"
+      }
+    ]
   },
   {
     "id": "povo",
