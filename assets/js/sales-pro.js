@@ -70,37 +70,38 @@ function calculateLine(card){
 }
 function updateEstimate(){
  const cards=[...lineRoot.querySelectorAll('.sales-pro-line-card')],rows=cards.map(calculateLine);
- let base=0,voice=0,discount=0,device=0,currentTotal=0,currentCount=0,initial=(num($('global-initial').value)||0)+(num($('other-initial').value)||0),missing=0;
+ let base=0,voice=0,discount=0,device=0,currentTotal=0,currentCount=0,initial=(num($('global-initial').value)||0)+(num($('other-initial').value)||0)+(num($('home-net-initial')?.value)||0),missing=0;
  rows.forEach((r,i)=>{if(r.currentFee!==null){currentTotal+=r.currentFee;currentCount++;}base+=r.base;voice+=r.voice;discount+=r.discount;device+=r.deviceMonthly;initial+=r.initial;missing+=r.missing.length;cards[i].querySelector('[data-role="line-total"]').textContent=r.missing.includes('基本料金')?'金額確認待ち':money(r.total)+'/月';});
- const commNet=Math.max(0,base+voice-discount),grand=commNet+device,ready=missing===0&&rows.length>0;
+ const commNet=Math.max(0,base+voice-discount),netCurrent=num($('home-net-current')?.value),netNew=num($('home-net-new')?.value),powerCurrent=num($('home-power-current')?.value),powerNew=num($('home-power-new')?.value),bundleDiscount=Math.min((netNew||0)+(powerNew||0),num($('home-bundle-discount')?.value)||0),homeMonthly=(netNew||0)+(powerNew||0)-bundleDiscount,grand=commNet+device+homeMonthly,ready=missing===0&&rows.length>0;
  $('grand-monthly').textContent=money(grand);$('monthly-all').textContent=money(commNet);$('device-monthly').textContent=money(device);$('initial-total').textContent=money(initial);$('summary-line-count').textContent=rows.length+'回線';$('first-month-total').textContent=money(grand+initial);$('annual-total').textContent=money(grand*12);
- $('estimate-before').textContent=currentCount===rows.length&&rows.length?money(currentTotal):'未入力';
- $('estimate-difference').textContent=currentCount===rows.length&&rows.length?((currentTotal-grand)>=0?money(currentTotal-grand)+' 安くなる目安':money(grand-currentTotal)+' 高くなる目安'):'比較未入力';
+ const currentReady=currentCount===rows.length&&rows.length&&(netCurrent===null||netNew!==null)&&(powerCurrent===null||powerNew!==null),beforeTotal=currentTotal+(netCurrent||0)+(powerCurrent||0);
+ $('estimate-before').textContent=currentReady?money(beforeTotal):'未入力';
+ $('estimate-difference').textContent=currentReady?((beforeTotal-grand)>=0?money(beforeTotal-grand)+' 安くなる目安':money(grand-beforeTotal)+' 高くなる目安'):'比較未入力';
  $('breakdown-base').textContent=money(base+voice);$('breakdown-discount').textContent='− '+money(discount);$('breakdown-device').textContent='＋ '+money(device);$('breakdown-total').textContent=money(grand);
  $('hero-estimate-monthly').textContent=money(grand);$('hero-line-count').textContent=rows.length+'回線';$('hero-initial').textContent=money(initial);
  $('estimate-readiness').textContent=missing?'確認待ち '+missing+'項目':'入力項目を確認';$('estimate-readiness').classList.toggle('is-incomplete',missing>0);
  const status=missing?'未入力・未確認の金額があります。表示額は確定見積もりではありません。':'入力された金額を集計しています。適用条件は公式確認が必要です。';
  $('hero-estimate-status').textContent=status;$('estimate-status').textContent=status;
  $('hearing-tip').textContent=$('scenario').selectedOptions[0].text+' ／ '+$('usage').value+' ／ 重視：'+$('priority').value+'。回線ごとの利用量・通話・端末残債も確認しましょう。';
- $('global-estimate-note').textContent=$('discount-name').value?'共通メモ：'+$('discount-name').value:'';
+ $('global-estimate-note').textContent=[$('discount-name').value,$('home-bundle-note')?.value].filter(Boolean).join(' ／ ')?'確認メモ：'+[$('discount-name').value,$('home-bundle-note')?.value].filter(Boolean).join(' ／ '):'';
  $('estimate-line-summary').innerHTML=rows.map(r=>'<article class="sales-pro-summary-row"><div><b>'+safe(r.role)+' ・ '+safe(r.provider)+' ／ '+safe(r.plan)+'</b><small>'+safe(r.device)+' / '+safe(r.method)+' / '+safe(r.usage)+'</small><div class="sales-pro-summary-tags">'+(r.missing.length?'<span>確認待ち：'+safe(r.missing.join('・'))+'</span>':'<span>入力金額集計済み</span>')+(r.discountName?'<span>'+safe(r.discountName)+'</span>':'')+'</div></div><div><small>通信 '+money(r.base+r.voice)+' − 割引 '+money(r.discount)+'<br>端末 '+money(r.deviceMonthly)+'/月</small></div><strong>'+money(r.total)+'/月</strong></article>').join('')||'<p class="sales-pro-empty">回線カードを作成すると、ここに内訳が表示されます。</p>';
 }
 lineRoot.addEventListener('input',onLineChange);lineRoot.addEventListener('change',onLineChange);
 lineRoot.addEventListener('click',e=>{const b=e.target.closest('[data-action]');if(!b)return;const card=b.closest('.sales-pro-line-card'),saved=snapshot(),index=Number(card.dataset.line);if(b.dataset.action==='remove'){if(saved.length<=1)return;saved.splice(index,1);}else if(b.dataset.action==='duplicate'){if(saved.length>=6)return;saved.splice(index+1,0,{...saved[index]});} $('line-count').value=String(saved.length);renderLines(saved);});
 $('build-lines').addEventListener('click',()=>renderLines(snapshot()));
 $('line-count').addEventListener('change',()=>renderLines(snapshot()));
-['scenario','usage','priority','global-initial','other-initial'].forEach(id=>$(id).addEventListener('input',updateEstimate));
+['scenario','usage','priority','global-initial','other-initial','home-net-current','home-net-new','home-net-initial','home-power-current','home-power-new','home-bundle-discount'].forEach(id=>$(id)?.addEventListener('input',updateEstimate));
 $('reset-sales-side').addEventListener('click',reset);$('reset-sales').addEventListener('click',reset);
-function reset(){$('scenario').value='mnp';$('line-count').value='1';$('usage').value='10〜30GB';$('priority').selectedIndex=0;$('global-initial').value='';$('other-initial').value='';$('discount-name').value='';params.delete('provider');params.delete('plan');params.delete('device');history.replaceState({},'',location.pathname);renderLines([]);}
+function reset(){$('scenario').value='mnp';$('line-count').value='1';$('usage').value='10〜30GB';$('priority').selectedIndex=0;$('global-initial').value='';$('other-initial').value='';$('discount-name').value='';params.delete('provider');params.delete('plan');params.delete('device');['home-net-current','home-net-new','home-net-initial','home-net-name','home-power-current','home-power-new','home-power-name','home-bundle-discount','home-bundle-note'].forEach(id=>{const el=$(id);if(el)el.value='';});history.replaceState({},'',location.pathname);renderLines([]);}
 
 function createProposal(){
  const cards=[...lineRoot.querySelectorAll('.sales-pro-line-card')],rows=cards.map(calculateLine),base=new URL('./',location.href).href;
  const colors={docomo:'#cc0033',au:'#eb5500',softbank:'#e60012',rakuten:'#bf0000',ahamo:'#008bd2',povo:'#5b3cc4',linemo:'#00a99d',ymobile:'#e5007e',uqmobile:'#009fe8',iijmio:'#1c3865',mineo:'#00a95f'};
  const date=new Date(),dateText=date.toLocaleDateString('ja-JP',{year:'numeric',month:'long',day:'numeric'}),id='FM-'+date.getFullYear()+String(date.getMonth()+1).padStart(2,'0')+String(date.getDate()).padStart(2,'0')+'-'+String(date.getHours()).padStart(2,'0')+String(date.getMinutes()).padStart(2,'0');
- const initial=(num($('global-initial').value)||0)+(num($('other-initial').value)||0)+rows.reduce((s,r)=>s+r.initial,0),monthly=rows.reduce((s,r)=>s+r.total,0),missing=rows.reduce((s,r)=>s+r.missing.length,0);
+ const initial=(num($('global-initial').value)||0)+(num($('other-initial').value)||0)+(num($('home-net-initial')?.value)||0)+rows.reduce((s,r)=>s+r.initial,0),homeMonthly=(num($('home-net-new')?.value)||0)+(num($('home-power-new')?.value)||0)-(num($('home-bundle-discount')?.value)||0),monthly=rows.reduce((s,r)=>s+r.total,0)+homeMonthly,missing=rows.reduce((s,r)=>s+r.missing.length,0);
  const detail=rows.map((r,i)=>{const card=cards[i],deviceId=card.querySelector('[data-key="device"]').value,d=devices.find(x=>x.id===deviceId),imageUrl=d?.image?(new URL(d.image,base).href):'',discount=card.querySelector('[data-key="discountName"]').value,p=providerById(card.querySelector('[data-key="carrier"]').value),plan=p?.plans?.[Number(card.querySelector('[data-key="plan"]').value)],planSource=plan?.url||p?.website||'',deviceSource=d?.productUrl||d?.makerUrl||'';
  return '<tr><td><b>回線 '+(i+1)+' / '+safe(r.role)+'</b><small>'+safe(r.provider)+'</small></td><td><b>'+safe(r.plan)+'</b><small>'+safe(r.usage)+' ・ '+safe(r.method)+'</small></td><td>'+(d?'<div class="proposal-device">'+(imageUrl?'<img src="'+safe(imageUrl)+'" alt="'+safe(d.name)+'">':'')+'<span>'+safe(d.name)+'</span></div>':'端末継続利用')+'</td><td>'+money(r.base+r.voice)+'<small>割引 −'+money(r.discount)+'</small>'+(discount?'<small>'+safe(discount)+'</small>':'')+'</td><td>'+money(r.deviceMonthly)+'/月<small>初期 '+money(r.initial)+'</small></td><td><b>'+money(r.total)+'/月</b>'+(r.missing.length?'<small class="warn">確認：'+safe(r.missing.join('・'))+'</small>':'')+'</td></tr>';
- }).join('');
+ }).join('')+'<tr><td colspan="3"><b>自宅の固定費</b><small>'+safe($('home-net-name')?.value||'インターネット')+' ／ '+safe($('home-power-name')?.value||'電気')+'</small></td><td colspan="2">ネット '+money(num($('home-net-new')?.value)||0)+'<small>電気 '+money(num($('home-power-new')?.value)||0)+' ／ セット割 −'+money(num($('home-bundle-discount')?.value)||0)+'</small></td><td><b>'+money(homeMonthly)+'/月</b></td></tr>';
  const popup=window.open('','_blank');if(!popup){alert('提案書ウィンドウを開けませんでした。ブラウザのポップアップ設定をご確認ください。');return;}
  const title='ご提案書 | folio.mobile';
  const html='<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+title+'</title><base href="'+safe(base)+'"><style>'+
