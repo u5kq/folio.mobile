@@ -1,0 +1,24 @@
+/* Plan detail premium system */
+.plan-brand-hero{background:var(--plan-soft,#f4f4f1);border-top:4px solid var(--plan-accent,#333);padding:clamp(28px,5vw,58px)}
+.plan-brand-head{display:flex;align-items:center;gap:12px;justify-content:space-between;margin:10px 0 18px}
+#plan-brand-mark{display:inline-flex;align-items:center;justify-content:center;min-width:48px;height:34px;padding:0 12px;border-radius:4px;background:var(--plan-accent,#333);color:#fff;font-size:12px;font-weight:800;letter-spacing:.04em}
+.plan-brand-hero h1{max-width:900px;line-height:1.18;letter-spacing:-.045em}
+.plan-hero-meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+.plan-hero-meta span{background:#fff;border:1px solid color-mix(in srgb,var(--plan-accent) 18%,white);color:#333;border-radius:3px;padding:8px 11px;font-size:10px}
+.plan-price-panel{border-top:2px solid var(--plan-accent,#333)}
+.plan-tier-table{margin-top:18px}
+.plan-tier-table h3{font-size:12px;margin:0 0 10px}
+.plan-tier-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:8px}
+.plan-tier-grid>div{background:var(--plan-soft,#f5f5f2);border:1px solid color-mix(in srgb,var(--plan-accent) 15%,white);padding:13px;border-radius:5px;display:grid;gap:5px}
+.plan-tier-grid span,.plan-tier-grid small{font-size:9px;color:#777}
+.plan-tier-grid b{font-size:19px;letter-spacing:-.04em;color:var(--plan-accent,#222);font-variant-numeric:tabular-nums}
+.plan-detail-list{display:grid;gap:7px;margin-top:13px}
+.plan-detail-row{display:grid;grid-template-columns:minmax(100px,.7fr) minmax(0,1.8fr) auto;gap:12px;align-items:center;padding:12px;border:1px solid #e8e7e1;border-radius:5px;background:#fff;color:#222;text-decoration:none}
+.plan-detail-row b{font-size:11px}
+.plan-detail-row span{font-size:10px;color:#777;line-height:1.6}
+.plan-detail-row i,.plan-detail-row strong{font-style:normal;font-size:10px;color:var(--plan-accent,#333);white-space:nowrap}
+.plan-detail-caption{font-size:10px;color:#85857f;line-height:1.8;margin:12px 0 0}
+.plan-estimate-cta{display:block;margin:0 0 12px;padding:13px 15px;background:var(--plan-accent,#222);color:#fff;text-align:center;text-decoration:none;border-radius:4px;font-size:11px;font-weight:700}
+.plan-estimate-cta:hover{filter:brightness(.94)}
+.plan-brand-docomo #plan-brand-mark{background:#cc0033}.plan-brand-au #plan-brand-mark{background:#eb5500}.plan-brand-softbank #plan-brand-mark{background:#e60012}.plan-brand-rakuten #plan-brand-mark{background:#bf0000}.plan-brand-ahamo #plan-brand-mark{background:#008bd2}.plan-brand-povo #plan-brand-mark{background:#5b3cc4}.plan-brand-linemo #plan-brand-mark{background:#00a99d}.plan-brand-ymobile #plan-brand-mark{background:#e5007e}.plan-brand-uqmobile #plan-brand-mark{background:#009fe8}.plan-brand-iijmio #plan-brand-mark{background:#1c3865}.plan-brand-mineo #plan-brand-mark{background:#00a95f}
+@media(max-width:640px){.plan-brand-head{align-items:flex-start;flex-direction:column}.plan-detail-row{grid-template-columns:1fr;gap:5px}.plan-detail-row i,.plan-detail-row strong{justify-self:start}.plan-hero-meta{display:grid;grid-template-columns:1fr}.plan-tier-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
