@@ -172,3 +172,11 @@
 .maker-product-visual.no-real-photo .maker-no-photo b{font-size:12px;max-width:100%;overflow-wrap:anywhere}
 .maker-product-visual.no-real-photo .maker-no-photo small{font-size:8px}
 @media(max-width:680px){.maker-product-visual.no-real-photo{height:clamp(145px,42vw,210px)!important;min-height:145px!important}.maker-product-visual.no-real-photo .maker-no-photo:before{height:88px;width:44px}}
+
+/* Official image cards use a fixed frame; logos have a dependable typographic fallback. */
+.maker-product-visual{height:clamp(185px,23vw,260px);min-height:185px;background:#f5f5f2;display:grid;place-items:center;overflow:hidden}
+.maker-product-visual .real-device-photo{width:100%;height:100%;object-fit:contain;padding:16px;box-sizing:border-box}
+.maker-product-visual.photo-failed:after,.carrier-product-thumb.photo-failed:after{content:"公式画像を読み込めません";font-size:8px;color:#777}
+.maker-index-mark img,.carrier-index-mark img{object-fit:contain;max-width:100%;max-height:100%}
+#maker-logo,#carrier-logo{object-fit:contain;max-width:150px;max-height:75px}
+@media(max-width:680px){.maker-product-visual{height:clamp(150px,42vw,205px);min-height:150px}.maker-product-visual .real-device-photo{padding:12px}}
