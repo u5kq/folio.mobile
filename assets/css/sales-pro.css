@@ -79,3 +79,11 @@
 .sales-pro-proposal{border:0;background:#dce36b;color:#171717;padding:13px 19px;border-radius:3px;font:inherit;font-size:10px;font-weight:800;cursor:pointer}
 .sales-pro-proposal:hover{background:#cbd45c}
 @media(max-width:520px){.sales-pro-proposal{width:100%}}
+
+
+.sales-pro-offer-source{grid-column:1/-1;font-size:9px;color:#777;margin-top:-8px;padding:8px 10px;background:#f7f7f5;border-radius:4px}
+.sales-pro-offer-source a{color:#333;text-decoration:underline;text-underline-offset:3px}
+.sales-pro-line-fields .field-wide>small{display:block;font-size:9px;line-height:1.7;color:#777;margin-top:6px}
+.sales-pro-campaign-confirm{display:flex;align-items:center;gap:7px;margin-top:9px;font-size:10px;color:#333}
+.sales-pro-campaign-confirm input{width:16px;height:16px;accent-color:#222}
+@media(max-width:640px){.sales-pro-offer-source{grid-column:1/-1}}
