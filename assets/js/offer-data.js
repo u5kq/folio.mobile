@@ -5,6 +5,12 @@
 window.FOLIO_OFFERS={
  verifiedAt:"2026-12-23",
  devicePrices:[
+  {carrier:"rakuten",device:"iphone-17e",price:133400,url:"https://network.mobile.rakuten.co.jp/product/iphone/",label:"iPhone 17e・楽天モバイル"},
+  {carrier:"rakuten",device:"iphone-17-pro-max",price:234800,url:"https://network.mobile.rakuten.co.jp/product/iphone/",label:"iPhone 17 Pro Max・楽天モバイル"},
+  {carrier:"rakuten",device:"iphone-17-pro",price:222900,url:"https://network.mobile.rakuten.co.jp/product/iphone/",label:"iPhone 17 Pro・楽天モバイル"},
+  {carrier:"rakuten",device:"iphone-air",price:185900,url:"https://network.mobile.rakuten.co.jp/product/iphone/",label:"iPhone Air・楽天モバイル"},
+  {carrier:"rakuten",device:"iphone-16e",price:104800,url:"https://network.mobile.rakuten.co.jp/product/iphone/",label:"iPhone 16e・楽天モバイル"},
+  {carrier:"rakuten",device:"iphone-16",price:156700,url:"https://network.mobile.rakuten.co.jp/product/iphone/",label:"iPhone 16・楽天モバイル"},
   {carrier:"rakuten",device:"nubia-s3",price:25990,url:"https://network.mobile.rakuten.co.jp/product/smartphone/",label:"nubia S3・楽天モバイル"},
   {carrier:"rakuten",device:"aquos-sense11",price:91920,url:"https://network.mobile.rakuten.co.jp/product/smartphone/",label:"AQUOS sense11・楽天モバイル"},
   {carrier:"rakuten",device:"arrows-alpha2",price:79900,url:"https://network.mobile.rakuten.co.jp/product/smartphone/",label:"arrows Alpha2・楽天モバイル"},
@@ -21,9 +27,7 @@ window.FOLIO_OFFERS={
   {carrier:"softbank",device:"pixel-11",price:164880,url:"https://www.softbank.jp/mobile/products/google-pixel/",label:"Google Pixel 11・SoftBank"},
   {carrier:"softbank",device:"pixel-10a",price:108720,url:"https://www.softbank.jp/mobile/products/google-pixel/google-pixel-10a/",label:"Google Pixel 10a・SoftBank"},
   {carrier:"rakuten",device:"iphone-17",price:176800,url:"https://network.mobile.rakuten.co.jp/product/iphone/iphone-17/",label:"iPhone 17・楽天モバイル"},
-  {carrier:"rakuten",device:"pixel-11",price:139900,url:"https://network.mobile.rakuten.co.jp/product/smartphone/google-pixel-11/",label:"Google Pixel 11 256GB・楽天モバイル"},
   {carrier:"rakuten",device:"pixel-10a",price:99840,url:"https://network.mobile.rakuten.co.jp/product/smartphone/google-pixel-10a/",label:"Google Pixel 10a・楽天モバイル"},
-  {carrier:"rakuten",device:"galaxy-s26",price:136800,url:"https://network.mobile.rakuten.co.jp/product/smartphone/samsung-galaxy-s26/",label:"Samsung Galaxy S26・楽天モバイル"},
   {carrier:"uqmobile",device:"iphone-17e",price:132800,url:"https://shop.uqmobile.jp/shop/pricelist/",label:"iPhone 17e 256GB・UQ mobileオンラインショップ"}
  ],
  campaigns:[
