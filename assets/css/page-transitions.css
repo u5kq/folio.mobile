@@ -1,12 +1,18 @@
-/* folio.mobile — restrained page and component transitions */
-:root{--fm-motion:180ms;--fm-ease:cubic-bezier(.22,.7,.25,1)}
+/* Smooth, restrained cross-page motion; keep in-page anchors immediate */
+:root{--fm-motion:190ms;--fm-ease:cubic-bezier(.22,.7,.25,1)}
 html{scroll-behavior:smooth}
 body{opacity:1;transform:none;transition:opacity var(--fm-motion) var(--fm-ease),transform var(--fm-motion) var(--fm-ease)}
-body.fm-page-enter{animation:fmPageEnter 260ms var(--fm-ease) both}
-body.fm-page-leave{opacity:0;transform:translateY(5px)}
+body.fm-page-enter{animation:fmPageEnter 280ms var(--fm-ease) both}
+body.fm-page-leave{opacity:0;transform:translateY(4px);pointer-events:none}
 a,button,.home-card,.device-directory-card,.provider-card,.brand-index-card,.sales-pro-line-card{transition:color var(--fm-motion) var(--fm-ease),background-color var(--fm-motion) var(--fm-ease),border-color var(--fm-motion) var(--fm-ease),box-shadow var(--fm-motion) var(--fm-ease),transform var(--fm-motion) var(--fm-ease)}
 button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #b8a000;outline-offset:3px}
-@keyframes fmPageEnter{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
-/* mobile navigation must remain collapsed until explicitly opened */
-@media(max-width:760px){.topbar{position:sticky}.main-nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:8px 16px 14px;background:#fff;border-bottom:1px solid #ecece8;box-shadow:0 12px 22px #0000000b}.main-nav.is-open{display:flex}.main-nav a{padding:14px 8px;border-bottom:1px solid #f1f1ed}.menu-toggle{display:grid;place-items:center}}
+@keyframes fmPageEnter{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;transform:none!important}}
+/* Mobile menu opens and closes without an abrupt layout jump */
+@media(max-width:760px){
+ .topbar{position:sticky}
+ .topbar .main-nav{display:flex!important;position:absolute;top:100%;left:0;right:0;z-index:60;flex-direction:column;align-items:stretch;gap:0;padding:8px 16px 14px;background:#fff;border-bottom:1px solid #ecece8;box-shadow:0 12px 22px #0000000b;opacity:0;visibility:hidden;pointer-events:none;transform:translateY(-6px);transition:opacity 180ms var(--fm-ease),transform 180ms var(--fm-ease),visibility 180ms}
+ .topbar .main-nav.is-open{display:flex!important;opacity:1;visibility:visible;pointer-events:auto;transform:translateY(0)}
+ .topbar .main-nav a{padding:14px 8px;border-bottom:1px solid #f1f1ed}
+ .menu-toggle{display:grid;place-items:center}
+}
