@@ -34,8 +34,9 @@ window.FOLIO_OFFERS={
   {carrier:"softbank",device:"pixel-10a",price:108720,url:"https://www.softbank.jp/mobile/products/google-pixel/google-pixel-10a/",label:"Google Pixel 10a・SoftBank"},
   {carrier:"rakuten",device:"iphone-17",price:176800,url:"https://network.mobile.rakuten.co.jp/product/iphone/iphone-17/",label:"iPhone 17・楽天モバイル"},
   {carrier:"rakuten",device:"pixel-10a",price:99840,url:"https://network.mobile.rakuten.co.jp/product/smartphone/google-pixel-10a/",label:"Google Pixel 10a・楽天モバイル"},
-  {carrier:"uqmobile",device:"iphone-17e",price:132800,url:"https://shop.uqmobile.jp/shop/pricelist/",label:"iPhone 17e 256GB・UQ mobileオンラインショップ"}
- ],
+  {carrier:"uqmobile",device:"iphone-17e",price:132800,url:"https://shop.uqmobile.jp/shop/pricelist/",label:"iPhone 17e 256GB・UQ mobileオンラインショップ"},
+  {carrier:"rakuten",device:"pixel-11",price:139900,url:"https://network.mobile.rakuten.co.jp/product/smartphone/",label:"Google Pixel 11・楽天モバイル"}
+],
  campaigns:[
   {id:"au-iphone17e-mnp",carrier:"au",device:"iphone-17e",name:"MNPおトク割（iPhone 17e 256GB）",kind:"device_discount",amount:44000,scenario:["mnp"],from:"2026-12-04",to:null,url:"https://www.au.com/mobile/campaign/mnpotoku2612/",conditions:"他社からMNP。UQ mobile・povo1.0利用者等は対象外条件あり。対象プラン・購入経路・年齢条件を公式ページで確認。"},
   {id:"au-iphone17-mnp",carrier:"au",device:"iphone-17",name:"MNPおトク割（iPhone 17 256GB）",kind:"device_discount",amount:39600,scenario:["mnp"],from:"2026-12-04",to:null,url:"https://www.au.com/mobile/campaign/mnpotoku2612/",conditions:"他社からMNP。UQ mobile・povo1.0利用者等は対象外条件あり。対象プラン・購入経路・年齢条件を公式ページで確認。"},
