@@ -10,3 +10,14 @@
 .sales-layout{padding-top:18px!important}.sales-sidebar{background:#222!important;border-color:#222!important;color:#fff}.workspace-label{color:#aaa!important}.sales-sidebar>a{color:#ddd!important}.sales-sidebar>a span{color:#999!important}.sales-sidebar>a.active{background:#3a3a35!important;color:#fff!important;border-left:2px solid #c3c700}.sales-sidebar>a:hover{background:#333!important}
 .sales-section{background:#fff;border:1px solid #e9e8e2;border-radius:7px;padding:20px 21px!important;margin:0 0 13px!important}.sales-section-head{align-items:center}.sales-section-head .eyebrow{color:#a1a100!important}.section-index{font-size:22px!important;color:#d2d0c7!important}.sales-fields label{color:#555!important}.sales-fields input:focus,.sales-fields select:focus{outline:2px solid #d9dc73;outline-offset:1px;border-color:#a5a900}.line-workspace{background:#f8f8f5!important;border:1px solid #e8e8df}.line-workspace-head b{font-size:12px}.mini-action{background:#252525!important;color:#fff!important;border-radius:4px!important}.estimate-section{background:#f8f8f5!important}.estimate-total{background:#252525!important;color:#fff}.estimate-total small,.estimate-total p{color:#ccc!important}.estimate-total strong{color:#fff!important}.estimate-total strong span{font-size:12px}.estimate-actions .button-dark{background:#252525!important}.estimate-actions .button-light{border:1px solid #bbb!important;background:#fff!important;color:#222!important}
 @media(max-width:760px){.store-statusbar{height:25px;padding:0 14px;gap:9px;font-size:8px}.store-statusbar span:nth-child(2){display:none}.store-hero{display:block!important}.store-counter-card{margin-top:18px;max-width:none}.store-hero-meta{gap:5px}.store-hero-meta span{font-size:8px}.sales-section{padding:17px 13px!important}.sales-layout{padding-top:10px!important}}
+
+/* Retail catalog presentation */
+.directory-hero,.catalog-hero{background:#f4f3ee!important;border-bottom:1px solid #e5e2d8}
+.directory-hero h1,.catalog-hero h1{font-weight:650}
+.directory-intro h2{font-size:17px!important}
+.provider-card,.device-directory-card{background:#fff;border-radius:6px!important;border-color:#e4e2da!important;transition:border-color .16s,box-shadow .16s,transform .16s}
+.provider-card:hover,.device-directory-card:hover{border-color:#b8b58c!important;box-shadow:0 5px 16px #2424140a!important}
+.provider-logo{background:#252525!important;color:#fff!important;border-radius:5px!important}
+.device-directory-art{background:linear-gradient(145deg,#f5f4ef,#e9e8e1)!important;border-bottom:1px solid #e5e2d8}
+.result-count{padding:8px 0;border-bottom:1px solid #eceae2}
+@media(max-width:760px){.store-statusbar span:nth-child(2){display:none}}
