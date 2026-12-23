@@ -5,6 +5,12 @@
 window.FOLIO_OFFERS={
  verifiedAt:"2026-12-23",
  devicePrices:[
+  {carrier:"rakuten",device:"pixel-11-pro",price:189900,url:"https://network.mobile.rakuten.co.jp/product/smartphone/",label:"Google Pixel 11 Pro・楽天モバイル"},
+  {carrier:"rakuten",device:"galaxy-s26",price:136800,url:"https://network.mobile.rakuten.co.jp/product/smartphone/",label:"Samsung Galaxy S26・楽天モバイル"},
+  {carrier:"rakuten",device:"galaxy-s26-plus",price:169920,url:"https://network.mobile.rakuten.co.jp/product/smartphone/",label:"Samsung Galaxy S26+・楽天モバイル"},
+  {carrier:"rakuten",device:"galaxy-z-flip8",price:199900,url:"https://network.mobile.rakuten.co.jp/product/smartphone/",label:"Samsung Galaxy Z Flip8・楽天モバイル"},
+  {carrier:"rakuten",device:"aquos-r10",price:109990,url:"https://network.mobile.rakuten.co.jp/product/smartphone/",label:"AQUOS R10・楽天モバイル"},
+  {carrier:"rakuten",device:"nothing-phone-4a-pro",price:78900,url:"https://network.mobile.rakuten.co.jp/product/smartphone/",label:"Nothing Phone (4a) Pro・楽天モバイル"},
   {carrier:"rakuten",device:"iphone-17e",price:133400,url:"https://network.mobile.rakuten.co.jp/product/iphone/",label:"iPhone 17e・楽天モバイル"},
   {carrier:"rakuten",device:"iphone-17-pro-max",price:234800,url:"https://network.mobile.rakuten.co.jp/product/iphone/",label:"iPhone 17 Pro Max・楽天モバイル"},
   {carrier:"rakuten",device:"iphone-17-pro",price:222900,url:"https://network.mobile.rakuten.co.jp/product/iphone/",label:"iPhone 17 Pro・楽天モバイル"},
