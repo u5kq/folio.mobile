@@ -81,3 +81,15 @@
 .provider-brand-docomo .brand-detail-mark-media,.provider-brand-au .brand-detail-mark-media,.provider-brand-rakuten .brand-detail-mark-media,.provider-brand-ahamo .brand-detail-mark-media,.provider-brand-linemo .brand-detail-mark-media,.provider-brand-povo .brand-detail-mark-media,.provider-brand-uqmobile .brand-detail-mark-media,.provider-brand-iijmio .brand-detail-mark-media,.provider-brand-mineo .brand-detail-mark-media{border-color:color-mix(in srgb,var(--provider-accent),white 78%);background:#fff}
 .provider-brand-docomo .brand-plan-card,.provider-brand-au .brand-plan-card,.provider-brand-rakuten .brand-plan-card,.provider-brand-ahamo .brand-plan-card,.provider-brand-linemo .brand-plan-card,.provider-brand-povo .brand-plan-card,.provider-brand-uqmobile .brand-plan-card,.provider-brand-iijmio .brand-plan-card,.provider-brand-mineo .brand-plan-card{border-top:3px solid var(--provider-accent)}
 .provider-device-showcase{border-top:3px solid var(--provider-accent)}
+
+/* Plan cards now separate the detail route from quote action */
+.brand-plan-grid{align-items:stretch}
+.brand-plan-card{display:flex;flex-direction:column;gap:0;min-width:0;overflow:hidden}
+.brand-plan-card-main{display:flex;flex:1;flex-direction:column;gap:8px;color:inherit;text-decoration:none;min-width:0}
+.brand-plan-card-main>span{font-size:9px;color:#888}
+.brand-plan-card-main>strong{font-size:15px;line-height:1.5}
+.brand-plan-card-main>small{font-size:10px;line-height:1.65;color:#777}
+.brand-plan-card-main>em{font-size:10px;font-style:normal;color:var(--provider-accent,#222);font-weight:700;margin-top:5px}
+.brand-plan-quote{display:block;margin-top:12px;padding:9px 10px;background:var(--provider-accent,#222);color:#fff!important;text-align:center;text-decoration:none;border-radius:4px;font-size:10px;font-weight:700}
+.brand-plan-card-main:hover>strong{text-decoration:underline;text-underline-offset:3px}
+.brand-plan-quote:hover{filter:brightness(.92)}
