@@ -180,3 +180,11 @@
 .maker-index-mark img,.carrier-index-mark img{object-fit:contain;max-width:100%;max-height:100%}
 #maker-logo,#carrier-logo{object-fit:contain;max-width:150px;max-height:75px}
 @media(max-width:680px){.maker-product-visual{height:clamp(150px,42vw,205px);min-height:150px}.maker-product-visual .real-device-photo{padding:12px}}
+
+
+/* Color-specific product image controls */
+.device-color-image-picker{display:grid;gap:7px;width:min(100%,240px);margin:14px auto 0;text-align:left;position:relative;z-index:2;color:inherit}
+.device-color-image-picker span{font-size:11px;font-weight:700;letter-spacing:.06em}
+.device-color-image-picker select{width:100%;min-height:40px;border:1px solid var(--line,#d9d9d9);border-radius:8px;background:#fff;color:#171717;padding:8px 10px;font:inherit;font-size:13px}
+.device-color-image-picker small{font-size:10px;opacity:.65}
+.sales-pro-device-preview .sales-device-visual img{object-fit:contain;max-width:100%;max-height:180px}
