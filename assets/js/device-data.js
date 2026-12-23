@@ -105,5 +105,18 @@ const devices=[
 {id:"iij-oppo-find-x9",name:"OPPO Find X9",maker:"OPPO",group:"other",series:"OPPO",kind:"スマートフォン",source:[IIJ_PRODUCTS],carriers:[{id:"iijmio",name:"IIJmio",status:"端末ラインアップ掲載・在庫確認待ち",finance:"24回払いの掲載あり",program:"返却プログラムの対象可否は要確認"}],makerUrl:OPPO},
 {id:"iij-aterm-mp02ln-sa",name:"Aterm MP02LN SA",maker:"NEC",group:"other",series:"Aterm",kind:"モバイルルーター",source:[IIJ_PRODUCTS],carriers:[{id:"iijmio",name:"IIJmio",status:"端末ラインアップ掲載・在庫確認待ち",finance:"24回払いの掲載あり",program:"返却プログラムの対象可否は要確認"}],makerUrl:IIJ_PRODUCTS},
 {id:"mineo-arrows-alpha",name:"arrows Alpha（mineo取扱）",maker:"FCNT",group:"japan",series:"arrows Alpha",kind:"スマートフォン",source:[MINEO_PRODUCTS],carriers:[{id:"mineo",name:"mineo",status:"製品ページ掲載・在庫確認待ち",finance:"購入条件を公式ページで確認",program:"返却プログラムの対象可否は要確認"}],makerUrl:FCNT}];
-window.FOLIO_DEVICES=devices.map(d=>({...d,verifiedAt:"2026-12-23",price:null,storage:[],colors:[],specs:{},image:null,stockStatus:"在庫・カラー・容量は販売ページで要確認"}));
+
+const deviceOverrides={
+"arrows-alpha2":{productUrl:"https://www.fcnt.com/product/arrows/alpha2/detail/",storage:["256GB（RAM 8GB）","512GB（RAM 12GB）"],colors:["インディゴ","ホワイト","レッド","ブルーグリーン"],specs:{display:"約6.4インチ 有機EL / 1200×2670 / 120Hz",camera:"約5030万画素（広角）＋約4990万画素（超広角）＋約4990万画素（前面）",battery:"5,370mAh",durability:"IPX6/IPX8/IPX9・IP6X・MIL-STD-810H準拠"}},
+"pixel-10a":{productUrl:"https://store.google.com/jp/product/pixel_10a?hl=ja",price:92800,colors:["Lavender","Berry","Fog","Obsidian"],specs:{display:"6.3インチ Actua ディスプレイ",battery:"スーパー バッテリー セーバーで最長120時間（メーカー公表条件）",durability:"耐久設計・7年間のアップデート提供"}},
+"oppo-find-x10":{productUrl:"https://www.oppo.com/jp/smartphones/"},
+"motorola-signature":{productUrl:"https://www.motorola.co.jp/phones/"},
+"iphone-18-pro":{productUrl:"https://www.apple.com/jp/iphone/"},
+"galaxy-s26":{productUrl:"https://www.samsung.com/jp/smartphones/"},
+"xperia-1-viii":{productUrl:"https://www.sony.jp/xperia/xperia/"},
+"aquos-sense11":{productUrl:"https://jp.sharp/k-tai/"},
+"ymobile-redmi-note-17-pro-max":{productUrl:"https://www.mi.com/jp/product-list/phone/redmi/",price:79980,storage:["8GB + 256GB","8GB + 512GB"]}
+};
+devices.forEach(d=>{const v=deviceOverrides[d.id];if(v)Object.assign(d,v);});
+window.FOLIO_DEVICES=devices.map(d=>({...d,verifiedAt:"2026-12-23",price:d.price??null,storage:d.storage||[],colors:d.colors||[],specs:d.specs||{},productUrl:d.productUrl||d.makerUrl,image:d.image||null,stockStatus:d.stockStatus||"在庫・カラー・容量は販売ページで要確認"}));
 window.FOLIO_DEVICE_SOURCES={docomo:DOCOMO,softbank:SOFTBANK,au:AU_PRODUCTS,uqmobile:UQ_PRODUCTS,ymobile:Y_PRODUCTS,rakuten:RAKUTEN,iijmio:IIJ_PRODUCTS,mineo:MINEO_PRODUCTS};
