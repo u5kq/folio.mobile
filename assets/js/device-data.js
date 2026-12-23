@@ -7,6 +7,8 @@ const AU="https://www.au.com/mobile/tokusuru-program-plus/";
 const AU_PRODUCTS="https://www.au.com/mobile/";
 const UQ_PRODUCTS="https://www.uqwimax.jp/mobile/products/";
 const Y_PRODUCTS="https://www.ymobile.jp/lineup/";
+const IIJ_PRODUCTS="https://www.iijmio.jp/device/";
+const MINEO_PRODUCTS="https://mineo.jp/device/";
 const APPLE="https://www.apple.com/jp/iphone/";
 const GOOGLE="https://store.google.com/jp/category/phones";
 const SAMSUNG="https://www.samsung.com/jp/smartphones/";
@@ -87,6 +89,21 @@ const devices=[
 {id:"uq-aquos-sense10",name:"AQUOS sense10（UQ mobile取扱）",maker:"SHARP",group:"japan",series:"AQUOS sense",kind:"スマートフォン",source:[UQ_PRODUCTS],carriers:[{id:"uqmobile",name:"UQ mobile",status:"製品一覧掲載（2026-12-04基準）",finance:"購入条件を確認",program:"契約区分・在庫を確認"}],makerUrl:SHARP},
 {id:"ymobile-iphone-16",name:"iPhone 16（Y!mobile取扱）",maker:"Apple",group:"apple",series:"iPhone 16",kind:"スマートフォン",source:[Y_PRODUCTS],carriers:[{id:"ymobile",name:"Y!mobile",status:"製品一覧掲載",finance:"48回払い・一括等",program:"25カ月目以降の端末回収特典は条件確認"}],makerUrl:APPLE},
 {id:"ymobile-redmi-note-17-pro-max",name:"REDMI Note 17 Pro Max 5G",maker:"Xiaomi",group:"other",series:"REDMI Note",kind:"スマートフォン",source:[Y_PRODUCTS],carriers:[{id:"ymobile",name:"Y!mobile",status:"SIMフリー製品一覧掲載",finance:"購入方法は販売ページで確認",program:"返却プログラム対象外/要確認"}],makerUrl:XIAOMI}
-];
+{id:"iij-moto-g06",name:"moto g06",maker:"Motorola",group:"other",series:"moto",kind:"スマートフォン",source:[IIJ_PRODUCTS],carriers:[{id:"iijmio",name:"IIJmio",status:"端末ラインアップ掲載・在庫確認待ち",finance:"24回払いの掲載あり",program:"返却プログラムの対象可否は要確認"}],makerUrl:MOTOROLA},
+{id:"iij-oppo-a5-5g",name:"OPPO A5 5G",maker:"OPPO",group:"other",series:"OPPO",kind:"スマートフォン",source:[IIJ_PRODUCTS],carriers:[{id:"iijmio",name:"IIJmio",status:"端末ラインアップ掲載・在庫確認待ち",finance:"24回払いの掲載あり",program:"返却プログラムの対象可否は要確認"}],makerUrl:OPPO},
+{id:"iij-oppo-reno11-a",name:"OPPO Reno11 A",maker:"OPPO",group:"other",series:"OPPO",kind:"スマートフォン",source:[IIJ_PRODUCTS],carriers:[{id:"iijmio",name:"IIJmio",status:"端末ラインアップ掲載・在庫確認待ち",finance:"24回払いの掲載あり",program:"返却プログラムの対象可否は要確認"}],makerUrl:OPPO},
+{id:"iij-moto-g66j-5g",name:"moto g66j 5G",maker:"Motorola",group:"other",series:"moto",kind:"スマートフォン",source:[IIJ_PRODUCTS],carriers:[{id:"iijmio",name:"IIJmio",status:"端末ラインアップ掲載・在庫確認待ち",finance:"24回払いの掲載あり",program:"返却プログラムの対象可否は要確認"}],makerUrl:MOTOROLA},
+{id:"iij-nubia-s2-lite",name:"nubia S2 Lite",maker:"ZTE",group:"other",series:"nubia",kind:"スマートフォン",source:[IIJ_PRODUCTS],carriers:[{id:"iijmio",name:"IIJmio",status:"端末ラインアップ掲載・在庫確認待ち",finance:"24回払いの掲載あり",program:"返却プログラムの対象可否は要確認"}],makerUrl:ZTE},
+{id:"iij-samsung-galaxy-a25-5g",name:"Samsung Galaxy A25 5G",maker:"Samsung",group:"samsung",series:"Samsung",kind:"スマートフォン",source:[IIJ_PRODUCTS],carriers:[{id:"iijmio",name:"IIJmio",status:"端末ラインアップ掲載・在庫確認待ち",finance:"24回払いの掲載あり",program:"返却プログラムの対象可否は要確認"}],makerUrl:SAMSUNG},
+{id:"iij-mive-alt",name:"MIVE ケースマ ALT",maker:"MIVE",group:"other",series:"MIVE",kind:"フィーチャーフォン",source:[IIJ_PRODUCTS],carriers:[{id:"iijmio",name:"IIJmio",status:"端末ラインアップ掲載・在庫確認待ち",finance:"24回払いの掲載あり",program:"返却プログラムの対象可否は要確認"}],makerUrl:FCNT},
+{id:"iij-aquos-wish6",name:"AQUOS wish6",maker:"SHARP",group:"japan",series:"AQUOS",kind:"スマートフォン",source:[IIJ_PRODUCTS],carriers:[{id:"iijmio",name:"IIJmio",status:"端末ラインアップ掲載・在庫確認待ち",finance:"24回払いの掲載あり",program:"返却プログラムの対象可否は要確認"}],makerUrl:SHARP},
+{id:"iij-samsung-galaxy-a36-5g",name:"Samsung Galaxy A36 5G",maker:"Samsung",group:"samsung",series:"Samsung",kind:"スマートフォン",source:[IIJ_PRODUCTS],carriers:[{id:"iijmio",name:"IIJmio",status:"端末ラインアップ掲載・在庫確認待ち",finance:"24回払いの掲載あり",program:"返却プログラムの対象可否は要確認"}],makerUrl:SAMSUNG},
+{id:"iij-nubia-neo-5-gt-5g",name:"nubia Neo 5 GT 5G",maker:"ZTE",group:"other",series:"nubia",kind:"スマートフォン",source:[IIJ_PRODUCTS],carriers:[{id:"iijmio",name:"IIJmio",status:"端末ラインアップ掲載・在庫確認待ち",finance:"24回払いの掲載あり",program:"返却プログラムの対象可否は要確認"}],makerUrl:ZTE},
+{id:"iij-motorola-edge-60",name:"motorola edge 60",maker:"Motorola",group:"other",series:"motorola",kind:"スマートフォン",source:[IIJ_PRODUCTS],carriers:[{id:"iijmio",name:"IIJmio",status:"端末ラインアップ掲載・在庫確認待ち",finance:"24回払いの掲載あり",program:"返却プログラムの対象可否は要確認"}],makerUrl:MOTOROLA},
+{id:"iij-aquos-r9",name:"AQUOS R9",maker:"SHARP",group:"japan",series:"AQUOS",kind:"スマートフォン",source:[IIJ_PRODUCTS],carriers:[{id:"iijmio",name:"IIJmio",status:"端末ラインアップ掲載・在庫確認待ち",finance:"24回払いの掲載あり",program:"返却プログラムの対象可否は要確認"}],makerUrl:SHARP},
+{id:"iij-aquos-r8",name:"AQUOS R8",maker:"SHARP",group:"japan",series:"AQUOS",kind:"スマートフォン",source:[IIJ_PRODUCTS],carriers:[{id:"iijmio",name:"IIJmio",status:"端末ラインアップ掲載・在庫確認待ち",finance:"24回払いの掲載あり",program:"返却プログラムの対象可否は要確認"}],makerUrl:SHARP},
+{id:"iij-oppo-find-x9",name:"OPPO Find X9",maker:"OPPO",group:"other",series:"OPPO",kind:"スマートフォン",source:[IIJ_PRODUCTS],carriers:[{id:"iijmio",name:"IIJmio",status:"端末ラインアップ掲載・在庫確認待ち",finance:"24回払いの掲載あり",program:"返却プログラムの対象可否は要確認"}],makerUrl:OPPO},
+{id:"iij-aterm-mp02ln-sa",name:"Aterm MP02LN SA",maker:"NEC",group:"other",series:"Aterm",kind:"モバイルルーター",source:[IIJ_PRODUCTS],carriers:[{id:"iijmio",name:"IIJmio",status:"端末ラインアップ掲載・在庫確認待ち",finance:"24回払いの掲載あり",program:"返却プログラムの対象可否は要確認"}],makerUrl:IIJ_PRODUCTS},
+{id:"mineo-arrows-alpha",name:"arrows Alpha（mineo取扱）",maker:"FCNT",group:"japan",series:"arrows Alpha",kind:"スマートフォン",source:[MINEO_PRODUCTS],carriers:[{id:"mineo",name:"mineo",status:"製品ページ掲載・在庫確認待ち",finance:"購入条件を公式ページで確認",program:"返却プログラムの対象可否は要確認"}],makerUrl:FCNT}];
 window.FOLIO_DEVICES=devices.map(d=>({...d,verifiedAt:"2026-12-23",price:null,storage:[],colors:[],specs:{},image:null,stockStatus:"在庫・カラー・容量は販売ページで要確認"}));
-window.FOLIO_DEVICE_SOURCES={docomo:DOCOMO,softbank:SOFTBANK,au:AU_PRODUCTS,uqmobile:UQ_PRODUCTS,ymobile:Y_PRODUCTS,rakuten:RAKUTEN};
+window.FOLIO_DEVICE_SOURCES={docomo:DOCOMO,softbank:SOFTBANK,au:AU_PRODUCTS,uqmobile:UQ_PRODUCTS,ymobile:Y_PRODUCTS,rakuten:RAKUTEN,iijmio:IIJ_PRODUCTS,mineo:MINEO_PRODUCTS};
