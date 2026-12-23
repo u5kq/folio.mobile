@@ -1,0 +1,8 @@
+/* Sales counter workflow refinements */
+.sales-progress{display:flex;align-items:center;justify-content:center;gap:clamp(7px,2vw,22px);padding:14px 18px;margin:15px auto 0;border:1px solid #e9e8e2;border-radius:7px;background:#fff;max-width:1180px}
+.sales-progress a{display:flex;align-items:center;gap:7px;white-space:nowrap;color:#555;text-decoration:none}.sales-progress a span{display:grid;place-items:center;width:23px;height:23px;border-radius:50%;background:#242424;color:#fff;font-size:8px}.sales-progress a b{font-size:9px;font-weight:600}.sales-progress>i{width:clamp(8px,3vw,42px);height:1px;background:#deddd6}
+.estimate-live-card strong{font-size:25px!important;font-variant-numeric:tabular-nums;letter-spacing:-.7px}.estimate-live-card p{line-height:1.7}
+.estimate-readiness{display:inline-block;margin:0 0 8px 10px;padding:5px 8px;border-radius:3px;background:#eceee0;color:#565900;font-size:8px;vertical-align:middle}.estimate-readiness.is-incomplete{background:#f4ece4;color:#89521c}
+.sales-section-head{position:relative}.sales-section:target{border-color:#b7b98a;box-shadow:0 0 0 2px #b7b98a18}
+@media(max-width:760px){.sales-progress{justify-content:flex-start;overflow-x:auto;gap:10px;margin:10px 0 0;padding:10px}.sales-progress a{gap:5px}.sales-progress a b{font-size:8px}.sales-progress>i{flex:0 0 12px}.estimate-live-card{margin-top:12px}}
+@media print{.sales-progress,.store-counter-card{display:none!important}}
