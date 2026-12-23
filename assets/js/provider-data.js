@@ -31,13 +31,15 @@ window.FOLIO_PROVIDERS = [
             "price": 8448
           }
         ],
-        "url": "https://www.docomo.ne.jp/charge/"
+        "url": "https://www.docomo.ne.jp/charge/",
+        "verifiedAt": "2026-12-23"
       },
       {
         "name": "ドコモ ポイ活 MAX",
         "detail": "データ無制限・ポイント還元型",
         "price": 11748,
-        "url": "https://www.docomo.ne.jp/charge/"
+        "url": "https://www.docomo.ne.jp/charge/",
+        "verifiedAt": "2026-12-23"
       },
       {
         "name": "ドコモ ポイ活 20",
@@ -53,7 +55,8 @@ window.FOLIO_PROVIDERS = [
             "price": 9570
           }
         ],
-        "url": "https://www.docomo.ne.jp/charge/"
+        "url": "https://www.docomo.ne.jp/charge/",
+        "verifiedAt": "2026-12-23"
       },
       {
         "name": "ドコモ mini2",
@@ -69,7 +72,8 @@ window.FOLIO_PROVIDERS = [
             "price": 4598
           }
         ],
-        "url": "https://www.docomo.ne.jp/charge/docomo_mini2/"
+        "url": "https://www.docomo.ne.jp/charge/docomo_mini2/",
+        "verifiedAt": "2026-12-23"
       },
       {
         "name": "ドコモ mini",
@@ -85,7 +89,8 @@ window.FOLIO_PROVIDERS = [
             "price": 3850
           }
         ],
-        "url": "https://www.docomo.ne.jp/charge/docomo_mini/"
+        "url": "https://www.docomo.ne.jp/charge/docomo_mini/",
+        "verifiedAt": "2026-12-23"
       }
     ]
   },
@@ -107,7 +112,8 @@ window.FOLIO_PROVIDERS = [
         "name": "auバリューリンクプラン",
         "detail": "データ使い放題・割引前基本料金",
         "price": 8008,
-        "url": "https://www.au.com/mobile/charge/smartphone/plan/auvaluelink/"
+        "url": "https://www.au.com/mobile/charge/smartphone/plan/auvaluelink/",
+        "verifiedAt": "2026-12-23"
       },
       {
         "name": "auバリューリンク マネ活2",
@@ -137,7 +143,8 @@ window.FOLIO_PROVIDERS = [
             "price": 8228
           }
         ],
-        "url": "https://www.au.com/mobile/information/charge/plan/"
+        "url": "https://www.au.com/mobile/information/charge/plan/",
+        "verifiedAt": "2026-12-23"
       },
       {
         "name": "U18／U12バリュープラン",
@@ -198,7 +205,8 @@ window.FOLIO_PROVIDERS = [
         "capacity": "無制限※",
         "price": 10538,
         "url": "https://www.softbank.jp/mobile/price_plan/",
-        "notes": "時間帯等の速度制御あり。直近30日300GB超は最大4.5Mbpsに制御される場合あり。PayPay特典は対象決済・連携・上限等の条件あり。"
+        "notes": "時間帯等の速度制御あり。直近30日300GB超は最大4.5Mbpsに制御される場合あり。PayPay特典は対象決済・連携・上限等の条件あり。",
+        "verifiedAt": "2026-12-23"
       },
       {
         "name": "テイガク無制限",
@@ -206,7 +214,8 @@ window.FOLIO_PROVIDERS = [
         "capacity": "無制限※",
         "price": 8008,
         "url": "https://www.softbank.jp/mobile/price_plan/data/teigaku-museigen/",
-        "notes": "時間帯等の速度制御あり。直近30日300GB超は最大4.5Mbpsに制御される場合あり。"
+        "notes": "時間帯等の速度制御あり。直近30日300GB超は最大4.5Mbpsに制御される場合あり。",
+        "verifiedAt": "2026-12-23"
       },
       {
         "name": "ミニフィット2",
@@ -225,7 +234,8 @@ window.FOLIO_PROVIDERS = [
           }
         ],
         "url": "https://www.softbank.jp/mobile/price_plan/",
-        "notes": "実際の月間データ使用量（GB）により2段階で料金が変わります。2GBまで5,258円、2GB超～5GBは6,358円。"
+        "notes": "実際の月間データ使用量（GB）により2段階で料金が変わります。2GBまで5,258円、2GB超～5GBは6,358円。",
+        "verifiedAt": "2026-12-23"
       },
       {
         "name": "スマホデビュープラン2",
@@ -305,7 +315,8 @@ window.FOLIO_PROVIDERS = [
             "price": 3278
           }
         ],
-        "url": "https://network.mobile.rakuten.co.jp/fee/saikyo-plan/"
+        "url": "https://network.mobile.rakuten.co.jp/fee/saikyo-plan/",
+        "verifiedAt": "2026-12-23"
       },
       {
         "name": "Rakuten最強U-NEXT",
@@ -462,7 +473,8 @@ window.FOLIO_PROVIDERS = [
         "capacity": "5GB",
         "price": 3278,
         "url": "https://www.ymobile.jp/plan/",
-        "notes": "データ増量オプション加入時は最大7GB。"
+        "notes": "データ増量オプション加入時は最大7GB。",
+        "verifiedAt": "2026-12-23"
       },
       {
         "name": "シンプル3 M",
@@ -470,7 +482,8 @@ window.FOLIO_PROVIDERS = [
         "capacity": "30GB",
         "price": 4378,
         "url": "https://www.ymobile.jp/plan/",
-        "notes": "データ増量オプション加入時は最大35GB。"
+        "notes": "データ増量オプション加入時は最大35GB。",
+        "verifiedAt": "2026-12-23"
       },
       {
         "name": "シンプル3 L",
@@ -478,7 +491,8 @@ window.FOLIO_PROVIDERS = [
         "capacity": "35GB",
         "price": 5478,
         "url": "https://www.ymobile.jp/plan/",
-        "notes": "データ増量オプション加入時は最大40GB。1回10分を超える通話等は別料金。"
+        "notes": "データ増量オプション加入時は最大40GB。1回10分を超える通話等は別料金。",
+        "verifiedAt": "2026-12-23"
       }
     ],
     "discounts": [
