@@ -85,9 +85,9 @@ window.FOLIO_OFFERS={
   {carrier:"uqmobile",name:"スマホトクするプログラム＋ for UQ mobile",url:"https://shop.uqmobile.jp/shop/pricelist/",summary:"対象機種を13～25か月目に回収。査定・特典利用料等の条件あり。"},
   {carrier:"rakuten",name:"楽天モバイル買い替え超トクプログラム",url:"https://network.mobile.rakuten.co.jp/service/replacement-program/",summary:"楽天カード48回払い。25か月目以降の回収で残額支払い不要となる条件あり。回収事務手数料・査定条件を確認。"}
  ]
+};
 
 /* Normalize provenance metadata for the current official-source snapshot. */
 for(const item of window.FOLIO_OFFERS.devicePrices||[]){item.verifiedAt=item.verifiedAt||window.FOLIO_OFFERS.verifiedAt;item.storage=item.storage||(/(128|256|512|1024|2048)\s*GB/i.exec(item.label||'')||[])[0]||null;item.priceBasis=item.priceBasis||'通信会社公式掲載価格・税込（容量・購入経路は要確認）';}
 for(const item of window.FOLIO_OFFERS.planDiscounts||[]){item.verifiedAt=item.verifiedAt||window.FOLIO_OFFERS.verifiedAt;item.verificationRequired=true;}
 for(const item of window.FOLIO_OFFERS.campaigns||[]){item.verifiedAt=item.verifiedAt||window.FOLIO_OFFERS.verifiedAt;item.verificationRequired=true;}
-};
