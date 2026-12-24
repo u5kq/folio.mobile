@@ -142,7 +142,8 @@ window.FOLIO_PROVIDERS = [
         "cancel": "既存契約の変更・解約条件を公式確認。",
         "url": "https://www.docomo.ne.jp/charge/docomo_mini/",
         "verifiedAt": "2026-12-23",
-        "simCategory": "voice"
+        "simCategory": "voice",
+        "availability": "verify"
       }
     ],
     "theme": "docomo"
