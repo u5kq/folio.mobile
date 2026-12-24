@@ -108,7 +108,7 @@ const devices=[
 
 const deviceOverrides={
 "arrows-alpha2":{productUrl:"https://www.fcnt.com/product/arrows/alpha2/detail/",storage:["256GB（RAM 8GB）","512GB（RAM 12GB）"],colors:["インディゴ","ホワイト","レッド","ブルーグリーン"],specs:{display:"約6.4インチ 有機EL / 1200×2670 / 120Hz",camera:"約5030万画素（広角）＋約4990万画素（超広角）＋約4990万画素（前面）",battery:"5,370mAh",durability:"IPX6/IPX8/IPX9・IP6X・MIL-STD-810H準拠"}},
-"pixel-10a":{productUrl:"https://store.google.com/jp/product/pixel_10a?hl=ja",price:92800,priceStorage:"128GB",storageOptions:["128GB","256GB"],colorStorageOptions:{"Lavender":["128GB","256GB"],"Berry":["128GB","256GB"],"Fog":["128GB","256GB"],"Obsidian":["128GB","256GB"],"Isai Blue":["256GB"]},colors:["Lavender","Berry","Fog","Obsidian","Isai Blue"],specs:{display:"6.3インチ Actua ディスプレイ",battery:"スーパー バッテリー セーバーで最長120時間（メーカー公表条件）",durability:"耐久設計・7年間のアップデート提供"}},
+"pixel-10a":{productUrl:"https://store.google.com/jp/product/pixel_10a?hl=ja",price:92800,priceStorage:"128GB",storagePrices:{"128GB":92800,"256GB":107800},storageOptions:["128GB","256GB"],colorStorageOptions:{"Lavender":["128GB","256GB"],"Berry":["128GB","256GB"],"Fog":["128GB","256GB"],"Obsidian":["128GB","256GB"],"Isai Blue":["256GB"]},colors:["Lavender","Berry","Fog","Obsidian","Isai Blue"],specs:{display:"6.3インチ Actua ディスプレイ",battery:"スーパー バッテリー セーバーで最長120時間（メーカー公表条件）",durability:"耐久設計・7年間のアップデート提供"}},
 "oppo-find-x10":{productUrl:"https://www.oppo.com/jp/smartphones/"},
 "motorola-signature":{productUrl:"https://www.motorola.co.jp/phones/"},
 "iphone-18-pro":{productUrl:"https://www.apple.com/jp/iphone/"},
