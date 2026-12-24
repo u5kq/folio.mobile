@@ -6,3 +6,12 @@
 .device-directory-photo{object-fit:contain;padding:16px;box-sizing:border-box}
 .device-directory-art.photo-failed:after{content:"公式画像を読み込めません";position:absolute;bottom:9px;left:50%;transform:translateX(-50%);font-size:8px;color:#777;white-space:nowrap;background:#ffffffdc;padding:3px 7px;border-radius:3px;z-index:3}
 @media(max-width:560px){.device-directory-art{height:clamp(135px,40vw,175px)}}
+
+
+/* Apple color selector and official finish reference */
+.device-color-image-picker{display:flex;flex-direction:column;align-items:flex-start;gap:8px;width:100%;max-width:100%;margin-top:14px}
+.device-color-image-picker>span{font-size:12px;font-weight:650;color:#282622}
+.device-color-image-picker select{width:min(100%,320px);max-width:100%;min-height:42px;padding:9px 36px 9px 12px;border:1px solid #d8d5ce;border-radius:8px;background:#fff;color:#242321;font:inherit}
+.device-color-swatch-image{display:block;width:auto;max-width:min(100%,280px);height:36px;object-fit:contain;object-position:left center;margin-top:2px}
+.device-color-photo-note{display:block;max-width:38rem;color:#777;font-size:11px;line-height:1.65}
+@media(max-width:640px){.device-color-image-picker select{width:100%}.device-color-swatch-image{max-width:100%}}
