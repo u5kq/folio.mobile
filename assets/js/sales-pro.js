@@ -15,14 +15,15 @@ function offerPrice(carrier,device){return (window.FOLIO_OFFERS?.devicePrices||[
 function campaignList(carrier,device){const now=new Date(),today=now.getFullYear()+"-"+String(now.getMonth()+1).padStart(2,"0")+"-"+String(now.getDate()).padStart(2,"0"),scenario=$('scenario')?.value||'mnp';return (window.FOLIO_OFFERS?.campaigns||[]).filter(x=>x.carrier===carrier&&x.device===device&&(!x.from||x.from<=today)&&(!x.to||x.to>=today)&&x.scenario.includes(scenario));}
 function campaignOptions(carrier,device,selected){const items=campaignList(carrier,device);return '<option value="">該当する登録キャンペーンなし／公式確認</option>'+items.map(x=>'<option value="'+safe(x.id)+'" '+(x.id===selected?'selected':'')+'>'+safe(x.name)+'（'+(x.kind==='points'?'最大'+Number(x.amount).toLocaleString('ja-JP')+'pt還元':money(x.amount)+'引き')+'）</option>').join('');}
 function updateDevicePrice(card){
- const carrier=card.querySelector('[data-key="carrier"]').value,device=card.querySelector('[data-key="device"]').value,carrierPrice=offerPrice(carrier,device),record=devices.find(d=>d.id===device),field=card.querySelector('[data-key="deviceTotal"]'),source=card.querySelector('[data-role="device-price-source"]');
+ const carrier=card.querySelector('[data-key="carrier"]').value,device=card.querySelector('[data-key="device"]').value,carrierPrice=offerPrice(carrier,device),record=devices.find(d=>d.id===device),field=card.querySelector('[data-key="deviceTotal"]'),source=card.querySelector('[data-role="device-price-source"]'),selectedStorage=card.querySelector('[data-key="deviceStorage"]')?.value||'';
  if(!field)return;
- const referencePrice=!carrierPrice&&Number.isFinite(record?.price)?{price:record.price,url:record.productUrl||record.makerUrl,label:record.name+'・メーカー公式参考価格',kind:'maker'}:null,price=carrierPrice||referencePrice;
+ const referencePrice=!carrierPrice&&Number.isFinite(record?.price)?{price:record.price,url:record.productUrl||record.makerUrl,label:record.name+'・メーカー公式参考価格',kind:'maker',storage:record.priceStorage||null}:null,candidate=carrierPrice||referencePrice,hasStorageOptions=!!record?.storageOptions?.length,storageCompatible=!hasStorageOptions||(!!selectedStorage&&!!candidate?.storage&&selectedStorage===candidate.storage),price=storageCompatible?candidate:null;
  if(price&&(!field.value||field.dataset.autoPrice==="true")){field.value=String(price.price);field.dataset.autoPrice="true";field.dataset.priceSource=price.kind||'carrier';}
  else if(!price&&field.dataset.autoPrice==="true"){field.value="";delete field.dataset.autoPrice;delete field.dataset.priceSource;}
  if(source){
-  if(carrierPrice)source.innerHTML='<a href="'+safe(price.url)+'" target="_blank" rel="noopener">'+safe(price.label)+'・価格確認 '+safe(window.FOLIO_OFFERS.verifiedAt)+' ↗</a><small>選択中の通信会社の登録済み販売価格（税込）</small>';
-  else if(referencePrice)source.innerHTML='<a href="'+safe(price.url)+'" target="_blank" rel="noopener">'+safe(price.label)+' ↗</a><small>通信会社の販売価格ではなく、メーカー参考価格です。実売価格・容量・割引は販売ページで確認してください。</small>';
+  if(candidate&&!storageCompatible)source.innerHTML='選択した容量に一致する登録済み価格がありません。容量別の公式販売価格を確認して入力してください。'+(candidate.url?' <a href="'+safe(candidate.url)+'" target="_blank" rel="noopener">公式価格を確認 ↗</a>':'');
+  else if(carrierPrice)source.innerHTML='<a href="'+safe(price.url)+'" target="_blank" rel="noopener">'+safe(price.label)+'・価格確認 '+safe(price.verifiedAt||window.FOLIO_OFFERS.verifiedAt)+' ↗</a><small>選択容量：'+safe(price.storage||'容量基準未登録')+'／税込。販売経路・在庫・割引条件は公式ページで再確認してください。</small>';
+  else if(referencePrice)source.innerHTML='<a href="'+safe(price.url)+'" target="_blank" rel="noopener">'+safe(price.label)+' ↗</a><small>メーカー参考価格。価格基準容量：'+safe(price.storage||'未登録')+'。通信会社の販売価格ではありません。</small>';
   else source.innerHTML='この通信会社・端末の販売価格は未登録です。公式販売ページで確認して入力してください。';
  }
 }
