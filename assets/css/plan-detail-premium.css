@@ -22,3 +22,5 @@
 .plan-estimate-cta:hover{filter:brightness(.94)}
 .plan-brand-docomo #plan-brand-mark{background:#cc0033}.plan-brand-au #plan-brand-mark{background:#eb5500}.plan-brand-softbank #plan-brand-mark{background:#e60012}.plan-brand-rakuten #plan-brand-mark{background:#bf0000}.plan-brand-ahamo #plan-brand-mark{background:#008bd2}.plan-brand-povo #plan-brand-mark{background:#5b3cc4}.plan-brand-linemo #plan-brand-mark{background:#00a99d}.plan-brand-ymobile #plan-brand-mark{background:#e5007e}.plan-brand-uqmobile #plan-brand-mark{background:#009fe8}.plan-brand-iijmio #plan-brand-mark{background:#1c3865}.plan-brand-mineo #plan-brand-mark{background:#00a95f}
 @media(max-width:640px){.plan-brand-head{align-items:flex-start;flex-direction:column}.plan-detail-row{grid-template-columns:1fr;gap:5px}.plan-detail-row i,.plan-detail-row strong{justify-self:start}.plan-hero-meta{display:grid;grid-template-columns:1fr}.plan-tier-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.plan-tier-grid b{font-variant-numeric:tabular-nums}.plan-detail-row span{overflow-wrap:anywhere}.plan-detail-row b{line-height:1.55}.plan-detail-caption{max-width:900px}
