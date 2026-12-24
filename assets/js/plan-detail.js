@@ -27,6 +27,7 @@ let priceText='条件を入力して算出／公式確認';
 if(plan.priceMode==='tiered'&&Array.isArray(plan.tiers))priceText=plan.tiers.map(t=>money(t.price)).join('〜')+'／月（段階制）';
 else if(Number.isFinite(plan.price))priceText=money(plan.price)+'／月';
 else if(plan.priceMode==='usage')priceText='利用量・購入内容により変動';
+else if(plan.priceMode==='capacity'&&plan.capacityOptions?.length){const vals=plan.capacityOptions.map(x=>x.price);priceText='容量別 '+money(Math.min(...vals))+'〜'+money(Math.max(...vals))+'／月（割引前）';}
 put('plan-price',priceText);put('plan-price-hero',priceText);
 put('plan-capacity-hero',plan.capacity||'容量は公式確認');put('plan-status',plan.status||'現行プラン・公式情報掲載');
 put('plan-source-date','最終確認日：'+(plan.verifiedAt||'未確認'));
@@ -34,7 +35,8 @@ put('plan-source-hero','確認日：'+(plan.verifiedAt||'未確認'));
 put('source-note',host(plan.url||p.website)+' の公式案内を参照。掲載情報は確認日時点の内容です。');
 const tier=$('plan-tier-table');
 if(tier){
- if(plan.tiers?.length)tier.innerHTML='<h3>データ使用量ごとの月額基本料金</h3><div class="plan-tier-grid">'+plan.tiers.map((t,i)=>'<div><span>'+esc(i===0?'〜'+t.maxGB+'GB':plan.tiers[i-1].maxGB+'GB超〜'+t.maxGB+'GB')+'</span><b>'+money(t.price)+'</b><small>／月・割引前</small></div>').join('')+'</div><p class="plan-detail-caption">実際の料金判定単位・境界値・割引適用後の金額は公式料金表をご確認ください。</p>';
+ if(plan.capacityOptions?.length)tier.innerHTML='<h3>データ容量別の月額基本料金</h3><div class="plan-capacity-grid">'+plan.capacityOptions.map(t=>'<div><span>'+esc(t.capacity)+'</span><b>'+money(t.price)+'</b><small>／月・割引前</small></div>').join('')+'</div><p class="plan-detail-caption">容量ごとの基本料金です。家族シェア・容量増量・カード特典・キャンペーンなどの適用後金額は、対象条件を公式料金表で確認してください。</p>';
+ else if(plan.tiers?.length)tier.innerHTML='<h3>データ使用量ごとの月額基本料金</h3><div class="plan-tier-grid">'+plan.tiers.map((t,i)=>'<div><span>'+esc(i===0?'〜'+t.maxGB+'GB':plan.tiers[i-1].maxGB+'GB超〜'+t.maxGB+'GB')+'</span><b>'+money(t.price)+'</b><small>／月・割引前</small></div>').join('')+'</div><p class="plan-detail-caption">実際の料金判定単位・境界値・割引適用後の金額は公式料金表をご確認ください。</p>';
  else if(plan.toppings?.length)tier.innerHTML='<h3>代表的なトッピング料金</h3><p>都度購入型のため固定月額ではありません。購入時点の販売内容が優先されます。</p>';
 }
 const discounts=$('plan-discount-list');
