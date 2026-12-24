@@ -1507,7 +1507,271 @@ window.FOLIO_PROVIDERS = [
     "channel": "オンライン",
     "summary": "複数回線タイプのプランを提供するMVNO。容量・NEOプラン・回線タイプを確認します。",
     "status": "現行ブランド",
-    "website": "https://mobile.nuro.jp/"
+    "website": "https://mobile.nuro.jp/",
+    "plans": [
+      {
+        "name": "バリュープラス VS（音声通話SIM）",
+        "detail": "小容量の音声通話付きSIM。",
+        "price": 792,
+        "capacity": "3GB",
+        "sim": "音声通話付きSIM",
+        "simCategory": "voice",
+        "voice": "国内通話11円／30秒（NUROモバイルでんわ）。",
+        "conditions": "ドコモ・au・ソフトバンク回線。",
+        "extra": "データ繰越対応。",
+        "initial": "登録事務手数料3,300円＋SIMカード準備料440円（SIMカードの場合）。",
+        "status": "現行・新規受付中",
+        "availability": "new",
+        "url": "https://mobile.nuro.jp/plan/",
+        "verifiedAt": "2026-12-24"
+      },
+      {
+        "name": "バリュープラス VM（音声通話SIM）",
+        "detail": "5GBの音声通話付きSIM。LINE対象機能のデータフリーとGigaプラス対象。",
+        "price": 990,
+        "capacity": "5GB",
+        "sim": "音声通話付きSIM",
+        "simCategory": "voice",
+        "voice": "国内通話11円／30秒。",
+        "addons": "5分490円／月、10分880円／月、かけ放題1,430円／月。",
+        "conditions": "ドコモ・au・ソフトバンク回線。Gigaプラスは3か月ごとに3GB付与（手続き必要）。",
+        "extra": "データ繰越、バリューデータフリー。",
+        "initial": "登録事務手数料3,300円＋SIMカード準備料440円。",
+        "status": "現行・新規受付中",
+        "availability": "new",
+        "url": "https://mobile.nuro.jp/plan/",
+        "verifiedAt": "2026-12-24"
+      },
+      {
+        "name": "バリュープラス VL（音声通話SIM）",
+        "detail": "10GBの音声通話付きSIM。LINE対象機能のデータフリーとGigaプラス対象。",
+        "price": 1485,
+        "capacity": "10GB",
+        "sim": "音声通話付きSIM",
+        "simCategory": "voice",
+        "voice": "国内通話11円／30秒。",
+        "addons": "5分490円／月、10分880円／月、かけ放題1,430円／月。",
+        "conditions": "ドコモ・au・ソフトバンク回線。Gigaプラスは3か月ごとに6GB付与（手続き必要）。",
+        "extra": "データ繰越、バリューデータフリー。",
+        "initial": "登録事務手数料3,300円＋SIMカード準備料440円。",
+        "status": "現行・新規受付中",
+        "availability": "new",
+        "url": "https://mobile.nuro.jp/plan/",
+        "verifiedAt": "2026-12-24"
+      },
+      {
+        "name": "バリュープラス VLL（音声通話SIM）",
+        "detail": "15GBの音声通話付きSIM。LINE対象機能のデータフリーとGigaプラス対象。",
+        "price": 1790,
+        "capacity": "15GB",
+        "sim": "音声通話付きSIM",
+        "simCategory": "voice",
+        "voice": "国内通話11円／30秒。",
+        "addons": "5分490円／月、10分880円／月、かけ放題1,430円／月。",
+        "conditions": "ドコモ・au・ソフトバンク回線。Gigaプラスは3か月ごとに9GB付与（手続き必要）。",
+        "extra": "データ繰越、バリューデータフリー。",
+        "initial": "登録事務手数料3,300円＋SIMカード準備料440円。",
+        "status": "現行・新規受付中",
+        "availability": "new",
+        "url": "https://mobile.nuro.jp/plan/",
+        "verifiedAt": "2026-12-24"
+      },
+      {
+        "name": "バリュープラス（データ＋SMS SIM）",
+        "detail": "音声通話を使わずSMSとデータ通信を利用。",
+        "priceMode": "capacity",
+        "capacity": "3GB／5GB／10GB／15GB",
+        "capacityOptions": [
+          {
+            "capacity": "3GB",
+            "price": 792
+          },
+          {
+            "capacity": "5GB",
+            "price": 990
+          },
+          {
+            "capacity": "10GB",
+            "price": 1485
+          },
+          {
+            "capacity": "15GB",
+            "price": 1790
+          }
+        ],
+        "sim": "データ通信＋SMS SIM",
+        "simCategory": "sms-data",
+        "voice": "音声通話なし。SMS送信料別途。",
+        "conditions": "ドコモ・au回線。",
+        "extra": "VM/VL/VLLはGigaプラス対象。データ繰越対応。",
+        "initial": "登録事務手数料3,300円＋SIMカード準備料440円。",
+        "status": "現行・新規受付中",
+        "availability": "new",
+        "url": "https://mobile.nuro.jp/plan/",
+        "verifiedAt": "2026-12-24"
+      },
+      {
+        "name": "バリュープラス（データ専用SIM）",
+        "detail": "音声通話・SMSを使わないデータ専用SIM。",
+        "priceMode": "capacity",
+        "capacity": "3GB／5GB／10GB／15GB",
+        "capacityOptions": [
+          {
+            "capacity": "3GB",
+            "price": 627
+          },
+          {
+            "capacity": "5GB",
+            "price": 825
+          },
+          {
+            "capacity": "10GB",
+            "price": 1320
+          },
+          {
+            "capacity": "15GB",
+            "price": 1625
+          }
+        ],
+        "sim": "データ通信専用SIM",
+        "simCategory": "data",
+        "voice": "音声通話なし。",
+        "conditions": "ドコモ・au・ソフトバンク回線。",
+        "extra": "VM/VL/VLLはGigaプラス対象。データ繰越対応。",
+        "initial": "登録事務手数料3,300円＋SIMカード準備料440円。",
+        "status": "現行・新規受付中",
+        "availability": "new",
+        "url": "https://mobile.nuro.jp/plan/",
+        "verifiedAt": "2026-12-24"
+      },
+      {
+        "name": "バリュープラス お試し（データ＋SMS）",
+        "detail": "0.2GBの小容量お試しSIM。",
+        "price": 495,
+        "capacity": "0.2GB",
+        "sim": "データ通信＋SMS SIM",
+        "simCategory": "sms-data",
+        "voice": "音声通話なし。",
+        "conditions": "ドコモ・au回線。",
+        "extra": "データ繰越・Gigaプラス対象外。",
+        "status": "現行・新規受付中",
+        "availability": "new",
+        "url": "https://mobile.nuro.jp/plan/",
+        "verifiedAt": "2026-12-24"
+      },
+      {
+        "name": "バリュープラス お試し（データ専用）",
+        "detail": "0.2GBの小容量お試しデータSIM。",
+        "price": 330,
+        "capacity": "0.2GB",
+        "sim": "データ通信専用SIM",
+        "simCategory": "data",
+        "voice": "音声通話なし。",
+        "conditions": "ドコモ・au・ソフトバンク回線。",
+        "extra": "データ繰越・Gigaプラス対象外。",
+        "status": "現行・新規受付中",
+        "availability": "new",
+        "url": "https://mobile.nuro.jp/plan/",
+        "verifiedAt": "2026-12-24"
+      },
+      {
+        "name": "NEOプラン",
+        "detail": "35GBの音声通話付き上位プラン。NEOデータフリー・アップロード使い放題・Gigaプラス15GB対象。",
+        "price": 2699,
+        "capacity": "35GB",
+        "sim": "音声通話付きSIM",
+        "simCategory": "voice",
+        "voice": "国内通話11円／30秒。",
+        "addons": "5分490円／月、10分880円／月、かけ放題1,430円／月。",
+        "conditions": "ドコモ・au・ソフトバンク回線。Gigaプラスは3か月ごとに15GB付与。",
+        "extra": "NEOデータフリー、あげ放題、データ繰越。容量超過後最大1Mbps。",
+        "initial": "登録事務手数料3,300円＋SIMカード準備料440円。",
+        "status": "現行・新規受付中",
+        "availability": "new",
+        "url": "https://mobile.nuro.jp/plan/neoplan/",
+        "verifiedAt": "2026-12-24"
+      },
+      {
+        "name": "NEOプランW",
+        "detail": "55GBの音声通話付き大容量プラン。NEOデータフリー・アップロード使い放題・Gigaプラス15GB対象。",
+        "price": 3980,
+        "capacity": "55GB",
+        "sim": "音声通話付きSIM",
+        "simCategory": "voice",
+        "voice": "国内通話11円／30秒。",
+        "addons": "5分490円／月、10分880円／月、かけ放題1,430円／月。",
+        "conditions": "ドコモ・au・ソフトバンク回線。Gigaプラスは3か月ごとに15GB付与。",
+        "extra": "NEOデータフリー、あげ放題、データ繰越。容量超過後最大1Mbps。",
+        "initial": "登録事務手数料3,300円＋SIMカード準備料440円。",
+        "status": "現行・新規受付中",
+        "availability": "new",
+        "url": "https://mobile.nuro.jp/plan/neoplan/",
+        "verifiedAt": "2026-12-24"
+      },
+      {
+        "name": "かけ放題ジャスト（5分）",
+        "detail": "1GBと5分以内国内通話定額をセットにした音声プラン。",
+        "price": 930,
+        "capacity": "1GB",
+        "sim": "音声通話付きSIM",
+        "simCategory": "voice",
+        "voice": "1回5分以内の国内通話が回数無制限。超過後11円／30秒。",
+        "conditions": "ドコモ・au回線のみ。",
+        "extra": "バリューデータフリー対象。",
+        "status": "現行・新規受付中",
+        "availability": "new",
+        "url": "https://mobile.nuro.jp/plan/kakeho/",
+        "verifiedAt": "2026-12-24"
+      },
+      {
+        "name": "かけ放題ジャスト（10分）",
+        "detail": "1GBと10分以内国内通話定額をセットにした音声プラン。",
+        "price": 1320,
+        "capacity": "1GB",
+        "sim": "音声通話付きSIM",
+        "simCategory": "voice",
+        "voice": "1回10分以内の国内通話が回数無制限。超過後11円／30秒。",
+        "conditions": "ドコモ・au回線のみ。",
+        "extra": "バリューデータフリー対象。",
+        "status": "現行・新規受付中",
+        "availability": "new",
+        "url": "https://mobile.nuro.jp/plan/kakeho/",
+        "verifiedAt": "2026-12-24"
+      },
+      {
+        "name": "かけ放題ジャスト（完全かけ放題）",
+        "detail": "1GBと国内通話かけ放題をセットにした音声プラン。",
+        "price": 1870,
+        "capacity": "1GB",
+        "sim": "音声通話付きSIM",
+        "simCategory": "voice",
+        "voice": "国内通話かけ放題。1回120分超は切断。対象外通話あり。",
+        "conditions": "ドコモ・au回線のみ。",
+        "extra": "バリューデータフリー対象外。",
+        "status": "現行・新規受付中",
+        "availability": "new",
+        "url": "https://mobile.nuro.jp/plan/kakeho/",
+        "verifiedAt": "2026-12-24"
+      }
+    ],
+    "discounts": [
+      {
+        "name": "Gigaプラス",
+        "detail": "対象プランで3か月ごとに追加データを受け取り。VM 3GB、VL 6GB、VLL 9GB、NEO 15GB。受取手続きが必要。",
+        "url": "https://mobile.nuro.jp/option/giga-plus/"
+      },
+      {
+        "name": "バリューデータフリー",
+        "detail": "対象プランでLINEの対象機能の通信量をカウントしない。対象機能・プラン条件あり。",
+        "url": "https://mobile.nuro.jp/option/"
+      },
+      {
+        "name": "NEOデータフリー",
+        "detail": "NEOプラン対象SNSの通信量をカウントしない。対象SNS・機能条件あり。",
+        "url": "https://mobile.nuro.jp/plan/neoplan/"
+      }
+    ],
+    "planNotes": "NUROモバイルは同一月額容量を家族で共有するファミリーシェアプランではなく、ユーザー間のパケットギフト機能。容量チャージは1GB 550円。通話定額オプションは5分490円・10分880円・かけ放題1,430円。"
   },
   {
     "id": "libmo",
@@ -1521,7 +1785,168 @@ window.FOLIO_PROVIDERS = [
     "channel": "オンライン・一部店頭",
     "summary": "TOKAIグループのMVNO。料金プラン・端末セット・光回線との関係を確認します。",
     "status": "現行ブランド",
-    "website": "https://www.libmo.jp/"
+    "website": "https://www.libmo.jp/",
+    "plans": [
+      {
+        "name": "超なっとくプラン（音声通話SIM）",
+        "detail": "音声通話・SMS・データ通信に対応。5GB〜60GBから選択。余ったデータは翌月繰越。",
+        "priceMode": "capacity",
+        "capacity": "5GB／10GB／20GB／40GB／60GB",
+        "capacityOptions": [
+          {
+            "capacity": "5GB",
+            "price": 990
+          },
+          {
+            "capacity": "10GB",
+            "price": 1540
+          },
+          {
+            "capacity": "20GB",
+            "price": 1980
+          },
+          {
+            "capacity": "40GB",
+            "price": 2970
+          },
+          {
+            "capacity": "60GB",
+            "price": 3960
+          }
+        ],
+        "sim": "音声通話機能付きSIM（音声＋SMS＋データ）",
+        "simCategory": "voice",
+        "voice": "国内通話22円／30秒。",
+        "addons": "5分かけ放題550円／月、10分かけ放題770円／月、かけ放題マックス1,430円／月。",
+        "conditions": "LIBMO×光セット割／CATVセット割あり。容量別割引額と対象サービスを確認。",
+        "extra": "データ繰越対応。データシェアオプションは対象外。",
+        "initial": "契約事務手数料3,300円＋SIM発行手数料433円。",
+        "cancel": "音声SIMを利用開始から1年以内に解約した場合、契約プラン月額料金1か月分相当。",
+        "status": "現行・新規受付中",
+        "availability": "new",
+        "url": "https://www.libmo.jp/plan/",
+        "verifiedAt": "2026-12-24"
+      },
+      {
+        "name": "超なっとくプラン（データ専用SIM）",
+        "detail": "音声通話を使わず、データ通信のみを利用するSIM。ライトプランは最大300kbps。",
+        "priceMode": "capacity",
+        "capacity": "ライト（最大300kbps）／5GB／10GB／20GB／40GB／60GB",
+        "capacityOptions": [
+          {
+            "capacity": "ライト（最大300kbps）",
+            "price": 660
+          },
+          {
+            "capacity": "5GB",
+            "price": 880
+          },
+          {
+            "capacity": "10GB",
+            "price": 1430
+          },
+          {
+            "capacity": "20GB",
+            "price": 1870
+          },
+          {
+            "capacity": "40GB",
+            "price": 2860
+          },
+          {
+            "capacity": "60GB",
+            "price": 3850
+          }
+        ],
+        "sim": "データ通信専用SIM",
+        "simCategory": "data",
+        "voice": "音声通話なし。",
+        "conditions": "LIBMO×光セット割／CATVセット割の対象可否は公式条件を確認。",
+        "extra": "データ繰越対応（ライトを除く）。データシェアオプションは対象外。",
+        "initial": "契約事務手数料3,300円＋SIM発行手数料433円。",
+        "status": "現行・新規受付中",
+        "availability": "new",
+        "url": "https://www.libmo.jp/plan/",
+        "verifiedAt": "2026-12-24"
+      },
+      {
+        "name": "超ゴーゴープラン（5分かけ放題）",
+        "detail": "500MBと5分以内の国内通話定額を組み合わせた音声通話向けセットプラン。",
+        "price": 1100,
+        "capacity": "500MB",
+        "sim": "音声通話機能付きSIM",
+        "simCategory": "voice",
+        "voice": "1回5分以内の国内通話が回数無制限。対象外通話あり。",
+        "addons": "5分かけ放題を含む。",
+        "conditions": "かけ放題サービス込みのセット料金。",
+        "extra": "データ容量500MB。",
+        "initial": "契約事務手数料3,300円＋SIM発行手数料433円。",
+        "status": "現行・新規受付中",
+        "availability": "new",
+        "url": "https://www.libmo.jp/plan/",
+        "verifiedAt": "2026-12-24"
+      },
+      {
+        "name": "超ゴーゴープラン（10分かけ放題）",
+        "detail": "500MBと10分以内の国内通話定額を組み合わせた音声通話向けセットプラン。",
+        "price": 1320,
+        "capacity": "500MB",
+        "sim": "音声通話機能付きSIM",
+        "simCategory": "voice",
+        "voice": "1回10分以内の国内通話が回数無制限。対象外通話あり。",
+        "addons": "10分かけ放題を含む。",
+        "conditions": "かけ放題サービス込みのセット料金。",
+        "extra": "データ容量500MB。",
+        "initial": "契約事務手数料3,300円＋SIM発行手数料433円。",
+        "status": "現行・新規受付中",
+        "availability": "new",
+        "url": "https://www.libmo.jp/plan/",
+        "verifiedAt": "2026-12-24"
+      },
+      {
+        "name": "超ゴーゴープラン（かけ放題マックス）",
+        "detail": "500MBと国内通話かけ放題を組み合わせた音声通話向けセットプラン。",
+        "price": 1980,
+        "capacity": "500MB",
+        "sim": "音声通話機能付きSIM",
+        "simCategory": "voice",
+        "voice": "国内通話かけ放題。対象外通話あり。",
+        "addons": "かけ放題マックスを含む。",
+        "conditions": "かけ放題サービス込みのセット料金。",
+        "extra": "データ容量500MB。",
+        "initial": "契約事務手数料3,300円＋SIM発行手数料433円。",
+        "status": "現行・新規受付中",
+        "availability": "new",
+        "url": "https://www.libmo.jp/plan/",
+        "verifiedAt": "2026-12-24"
+      },
+      {
+        "name": "SMS機能付きSIM（旧プラン）",
+        "detail": "SMS機能付きデータSIM。現在は新規受付を終了しており、対象時期に契約した既存利用者向け。",
+        "capacity": "契約時期・旧プランにより異なる",
+        "sim": "SMS機能付きデータSIM",
+        "simCategory": "sms-data",
+        "voice": "音声通話なし。",
+        "conditions": "2021年3月14日に新規受付終了。既存契約者のみ継続利用可能。",
+        "status": "新規受付終了・既存契約者向け",
+        "availability": "closed",
+        "url": "https://www.libmo.jp/plan_renewal/",
+        "verifiedAt": "2026-12-24"
+      }
+    ],
+    "discounts": [
+      {
+        "name": "LIBMO×光セット割",
+        "detail": "対象のTOKAIグループ光回線サービスとのセット割。容量・プラン別の割引額と対象サービス、適用条件を確認。",
+        "url": "https://www.libmo.jp/"
+      },
+      {
+        "name": "LIBMO×CATVセット割",
+        "detail": "対象ケーブルテレビサービスとのセット割。プラン別割引額と対象条件を確認。",
+        "url": "https://www.libmo.jp/"
+      }
+    ],
+    "planNotes": "現行プランは2026年10月20日開始の超なっとくプラン／超ゴーゴープラン。旧なっとくプラン等は既存契約者向け。SMS機能付きSIMは2021年3月14日新規受付終了。現行プランはデータシェアオプション対象外。"
   },
   {
     "id": "his",
