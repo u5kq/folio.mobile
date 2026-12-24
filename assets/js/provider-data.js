@@ -1671,7 +1671,9 @@ window.FOLIO_PROVIDERS = [
         "status": "現行・新規受付中",
         "availability": "new",
         "url": "https://mobile.nuro.jp/plan/",
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-24",
+        "sharing": "容量の家族共通プールではなく、NUROモバイル利用者間のパケットギフトに対応。",
+        "dataAddons": "容量チャージ：1GB 550円。"
       },
       {
         "name": "バリュープラス VM（音声通話SIM）",
@@ -1688,7 +1690,9 @@ window.FOLIO_PROVIDERS = [
         "status": "現行・新規受付中",
         "availability": "new",
         "url": "https://mobile.nuro.jp/plan/",
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-24",
+        "sharing": "容量の家族共通プールではなく、NUROモバイル利用者間のパケットギフトに対応。",
+        "dataAddons": "容量チャージ：1GB 550円。"
       },
       {
         "name": "バリュープラス VL（音声通話SIM）",
@@ -1705,7 +1709,9 @@ window.FOLIO_PROVIDERS = [
         "status": "現行・新規受付中",
         "availability": "new",
         "url": "https://mobile.nuro.jp/plan/",
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-24",
+        "sharing": "容量の家族共通プールではなく、NUROモバイル利用者間のパケットギフトに対応。",
+        "dataAddons": "容量チャージ：1GB 550円。"
       },
       {
         "name": "バリュープラス VLL（音声通話SIM）",
@@ -1722,7 +1728,9 @@ window.FOLIO_PROVIDERS = [
         "status": "現行・新規受付中",
         "availability": "new",
         "url": "https://mobile.nuro.jp/plan/",
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-24",
+        "sharing": "容量の家族共通プールではなく、NUROモバイル利用者間のパケットギフトに対応。",
+        "dataAddons": "容量チャージ：1GB 550円。"
       },
       {
         "name": "バリュープラス（データ＋SMS SIM）",
@@ -1756,7 +1764,9 @@ window.FOLIO_PROVIDERS = [
         "status": "現行・新規受付中",
         "availability": "new",
         "url": "https://mobile.nuro.jp/plan/",
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-24",
+        "sharing": "容量の家族共通プールではなく、NUROモバイル利用者間のパケットギフトに対応。",
+        "dataAddons": "容量チャージ：1GB 550円。"
       },
       {
         "name": "バリュープラス（データ専用SIM）",
@@ -1790,7 +1800,9 @@ window.FOLIO_PROVIDERS = [
         "status": "現行・新規受付中",
         "availability": "new",
         "url": "https://mobile.nuro.jp/plan/",
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-24",
+        "sharing": "容量の家族共通プールではなく、NUROモバイル利用者間のパケットギフトに対応。",
+        "dataAddons": "容量チャージ：1GB 550円。"
       },
       {
         "name": "バリュープラス お試し（データ＋SMS）",
@@ -1805,7 +1817,9 @@ window.FOLIO_PROVIDERS = [
         "status": "現行・新規受付中",
         "availability": "new",
         "url": "https://mobile.nuro.jp/plan/",
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-24",
+        "sharing": "容量の家族共通プールではなく、NUROモバイル利用者間のパケットギフトに対応。",
+        "dataAddons": "容量チャージ：1GB 550円。"
       },
       {
         "name": "バリュープラス お試し（データ専用）",
@@ -1820,7 +1834,9 @@ window.FOLIO_PROVIDERS = [
         "status": "現行・新規受付中",
         "availability": "new",
         "url": "https://mobile.nuro.jp/plan/",
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-24",
+        "sharing": "容量の家族共通プールではなく、NUROモバイル利用者間のパケットギフトに対応。",
+        "dataAddons": "容量チャージ：1GB 550円。"
       },
       {
         "name": "NEOプラン",
@@ -1837,7 +1853,9 @@ window.FOLIO_PROVIDERS = [
         "status": "現行・新規受付中",
         "availability": "new",
         "url": "https://mobile.nuro.jp/plan/neoplan/",
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-24",
+        "sharing": "容量の家族共通プールではなく、NUROモバイル利用者間のパケットギフトに対応。",
+        "dataAddons": "容量チャージ：1GB 550円。"
       },
       {
         "name": "NEOプランW",
@@ -1854,7 +1872,9 @@ window.FOLIO_PROVIDERS = [
         "status": "現行・新規受付中",
         "availability": "new",
         "url": "https://mobile.nuro.jp/plan/neoplan/",
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-24",
+        "sharing": "容量の家族共通プールではなく、NUROモバイル利用者間のパケットギフトに対応。",
+        "dataAddons": "容量チャージ：1GB 550円。"
       },
       {
         "name": "かけ放題ジャスト（5分）",
@@ -1869,7 +1889,9 @@ window.FOLIO_PROVIDERS = [
         "status": "現行・新規受付中",
         "availability": "new",
         "url": "https://mobile.nuro.jp/plan/kakeho/",
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-24",
+        "sharing": "容量の家族共通プールではなく、NUROモバイル利用者間のパケットギフトに対応。",
+        "dataAddons": "容量チャージ：1GB 550円。"
       },
       {
         "name": "かけ放題ジャスト（10分）",
@@ -1884,7 +1906,9 @@ window.FOLIO_PROVIDERS = [
         "status": "現行・新規受付中",
         "availability": "new",
         "url": "https://mobile.nuro.jp/plan/kakeho/",
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-24",
+        "sharing": "容量の家族共通プールではなく、NUROモバイル利用者間のパケットギフトに対応。",
+        "dataAddons": "容量チャージ：1GB 550円。"
       },
       {
         "name": "かけ放題ジャスト（完全かけ放題）",
@@ -1899,7 +1923,9 @@ window.FOLIO_PROVIDERS = [
         "status": "現行・新規受付中",
         "availability": "new",
         "url": "https://mobile.nuro.jp/plan/kakeho/",
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-24",
+        "sharing": "容量の家族共通プールではなく、NUROモバイル利用者間のパケットギフトに対応。",
+        "dataAddons": "容量チャージ：1GB 550円。"
       }
     ],
     "discounts": [
@@ -1973,7 +1999,8 @@ window.FOLIO_PROVIDERS = [
         "status": "現行・新規受付中",
         "availability": "new",
         "url": "https://www.libmo.jp/plan/",
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-24",
+        "sharing": "データシェアオプション対象外（公式案内）"
       },
       {
         "name": "超なっとくプラン（データ専用SIM）",
@@ -2015,7 +2042,8 @@ window.FOLIO_PROVIDERS = [
         "status": "現行・新規受付中",
         "availability": "new",
         "url": "https://www.libmo.jp/plan/",
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-24",
+        "sharing": "データシェアオプション対象外（公式案内）"
       },
       {
         "name": "超ゴーゴープラン（5分かけ放題）",
@@ -2032,7 +2060,8 @@ window.FOLIO_PROVIDERS = [
         "status": "現行・新規受付中",
         "availability": "new",
         "url": "https://www.libmo.jp/plan/",
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-24",
+        "sharing": "データシェアオプション対象外（公式案内）"
       },
       {
         "name": "超ゴーゴープラン（10分かけ放題）",
@@ -2049,7 +2078,8 @@ window.FOLIO_PROVIDERS = [
         "status": "現行・新規受付中",
         "availability": "new",
         "url": "https://www.libmo.jp/plan/",
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-24",
+        "sharing": "データシェアオプション対象外（公式案内）"
       },
       {
         "name": "超ゴーゴープラン（かけ放題マックス）",
@@ -2066,7 +2096,8 @@ window.FOLIO_PROVIDERS = [
         "status": "現行・新規受付中",
         "availability": "new",
         "url": "https://www.libmo.jp/plan/",
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-24",
+        "sharing": "データシェアオプション対象外（公式案内）"
       },
       {
         "name": "SMS機能付きSIM（旧プラン）",
@@ -2079,7 +2110,8 @@ window.FOLIO_PROVIDERS = [
         "status": "新規受付終了・既存契約者向け",
         "availability": "closed",
         "url": "https://www.libmo.jp/plan_renewal/",
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-24",
+        "sharing": "データシェアオプション対象外（公式案内）"
       }
     ],
     "discounts": [
