@@ -127,7 +127,7 @@ const DEVICE_IMAGE_ASSETS={
 "iphone-air":{url:"https://shop.uqmobile.jp/system/images/audevices/au-iphone-air.jpg",source:"UQ mobile オンラインショップ",sourceUrl:"https://shop.uqmobile.jp/shop/lineup/"},
 "iphone-17-pro":{url:"https://shop.uqmobile.jp/system/images/audevices/au-iphone-17-pro.jpg",source:"UQ mobile オンラインショップ",sourceUrl:"https://shop.uqmobile.jp/shop/lineup/"},
 "iphone-17e":{url:"https://shop.uqmobile.jp/system/images/audevices/au-iphone-17-e.jpg",source:"UQ mobile オンラインショップ",sourceUrl:"https://shop.uqmobile.jp/shop/lineup/"},
-"pixel-10a":{url:"https://shop.uqmobile.jp/system/images/audevices/au-google-pixel-10-a.jpg",source:"UQ mobile オンラインショップ",sourceUrl:"https://shop.uqmobile.jp/shop/lineup/"},
+"pixel-10a":{url:"https://shop.uqmobile.jp/system/images/audevices/au-google-pixel-10-a.jpg",source:"UQ mobile オンラインショップ",sourceUrl:"https://shop.uqmobile.jp/shop/lineup/",colors:{"Lavender":"https://lh3.googleusercontent.com/w5sc3iXBwMhjbYaYCLs_OWcZ9Y27r9eNgXsM94Ix94QmWrPwTEtDEMZJMe11lRuL0Vr5vq5Tz3dxPyuqIAmC5QKnuyG2_UtKGv0=w1132-h1132-rw-nu"}},
 "galaxy-s26":{url:"https://shop.uqmobile.jp/system/images/audevices/au-galaxy-s-26.jpg",source:"UQ mobile オンラインショップ",sourceUrl:"https://shop.uqmobile.jp/shop/lineup/"},
 "xperia-1-viii":{url:"https://shop.uqmobile.jp/system/images/audevices/au-xperia-1-viii.jpg",source:"UQ mobile オンラインショップ",sourceUrl:"https://shop.uqmobile.jp/shop/lineup/"},
 "aquos-sense10":{url:"https://shop.uqmobile.jp/system/images/audevices/au-aquos-sense-10.jpg",source:"UQ mobile オンラインショップ",sourceUrl:"https://shop.uqmobile.jp/shop/lineup/"},
