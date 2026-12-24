@@ -30,3 +30,5 @@
 .device-color-photo-note{font-size:10px!important;line-height:1.7!important;color:#777!important}
 .sales-color-swatches{grid-column:1/-1;margin-top:-5px;padding:4px 0 10px}
 @media(max-width:640px){.device-color-options,.sales-color-swatches{gap:8px}.device-color-chip,.sales-color-chip{min-width:48px}.device-color-chip>span,.sales-color-chip>span{width:27px;height:27px}}
+
+.device-color-official-swatches{display:block;max-width:min(100%,300px);width:auto;height:auto;max-height:46px;object-fit:contain;object-position:left center;margin-top:2px}
