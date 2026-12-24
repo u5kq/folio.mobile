@@ -14,3 +14,19 @@
 .device-detail-head .device-placeholder span,.device-detail-head .device-placeholder strong,.device-detail-head .device-placeholder small{font-size:8px;letter-spacing:.08em;color:#666}
 @media(max-width:760px){.device-directory-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.device-catalog-meta{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.device-directory-art{height:145px;padding:12px}.device-directory-art:before{width:88px;height:118px;right:12px;top:15px}.device-directory-art:after{right:41px;top:21px}.device-directory-art b{font-size:12px}.device-directory-copy{padding:10px}.device-directory-copy h2{font-size:12px}.device-carrier-row{grid-template-columns:1fr;gap:5px}}
+
+
+/* Device detail: carrier availability matrix */
+.device-carrier-matrix{display:grid;grid-template-columns:1fr;gap:10px;margin:18px 0 14px;min-width:0}
+.device-carrier-matrix-row{display:grid;grid-template-columns:minmax(145px,.85fr) minmax(0,2fr) auto;align-items:center;gap:16px;padding:17px 18px;border:1px solid #e8e7e1;border-radius:10px;background:#fff;min-width:0}
+.device-carrier-brand{display:grid;gap:6px;min-width:0}
+.device-carrier-brand>b{font-size:15px;line-height:1.4;color:#242321}
+.device-carrier-brand>small{font-size:10px;line-height:1.6;color:#777}
+.device-carrier-brand>a,.device-carrier-official{font-size:10px;color:#555;text-decoration:underline;text-underline-offset:3px}
+.device-carrier-terms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;min-width:0}
+.device-carrier-terms>span{display:grid;gap:5px;min-width:0}
+.device-carrier-terms small{font-size:9px;color:#888}
+.device-carrier-terms b{font-size:11px;line-height:1.65;overflow-wrap:anywhere;font-weight:600;color:#333}
+.device-carrier-official{white-space:nowrap}
+@media(max-width:760px){.device-carrier-matrix-row{grid-template-columns:1fr;gap:12px;padding:15px}.device-carrier-terms{grid-template-columns:repeat(2,minmax(0,1fr))}.device-carrier-official{justify-self:start}}
+@media(max-width:420px){.device-carrier-terms{grid-template-columns:1fr}}
