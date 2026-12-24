@@ -95,3 +95,24 @@
 .brand-plan-quote:hover{filter:brightness(.92)}
 
 .provider-plan-verified{display:block;font-size:8px;color:#999;line-height:1.5;margin-top:5px}.provider-plan-card{min-width:0}.provider-plan-card-main{min-width:0}.provider-plan-card-main>small{overflow-wrap:anywhere}
+
+
+/* Plan status and SIM type labels */
+.plan-status-tag{
+  display:inline-flex;
+  align-items:center;
+  width:max-content;
+  max-width:100%;
+  margin:6px 0 2px;
+  padding:4px 8px;
+  border:1px solid rgba(35,35,35,.14);
+  border-radius:999px;
+  color:#555;
+  background:#f7f7f4;
+  font-size:11px;
+  line-height:1.4;
+  font-style:normal;
+  font-weight:600;
+  overflow-wrap:anywhere;
+}
+.plan-sim-type{display:block;color:#666;font-size:12px;line-height:1.6}
