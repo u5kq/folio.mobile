@@ -284,3 +284,25 @@ main>section{scroll-margin-top:84px}
     width:calc(100% - 24px);
   }
 }
+
+
+/* Responsive QA pass: stable centered frames and predictable catalogue grids */
+.home-workspace,.catalog-body,.compare-main,.contract-content{max-width:1320px;margin-inline:auto}
+.sales-pro-hero{max-width:1320px}
+.sales-pro-shell{max-width:1180px}
+.device-directory-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.provider-options{grid-template-columns:repeat(3,minmax(0,1fr))}
+.maker-products{grid-template-columns:repeat(3,minmax(0,1fr))}
+.sales-pro-line-card,.sales-pro-device-fields,.sales-pro-estimate-panel{min-width:0}
+@media(max-width:900px){
+ .device-directory-grid,.provider-options,.maker-products{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .sales-pro-hero{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:600px){
+ .device-directory-grid,.provider-options,.maker-products{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .sales-pro-hero{padding:34px 18px}
+ .sales-pro-shell{width:calc(100% - 24px)}
+}
+@media(max-width:380px){
+ .device-directory-grid,.provider-options,.maker-products{grid-template-columns:minmax(0,1fr)}
+}
