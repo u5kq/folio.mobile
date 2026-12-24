@@ -1317,7 +1317,81 @@ window.FOLIO_PROVIDERS = [
     "channel": "オンライン・一部店頭",
     "summary": "音声SIMなどを提供するMVNO。エンタメ系オプションや回線タイプを確認します。",
     "status": "現行ブランド",
-    "website": "https://join.biglobe.ne.jp/mobile/"
+    "website": "https://join.biglobe.ne.jp/mobile/",
+    "plans": [
+      {
+        "name": "音声通話SIM（ベーシック）",
+        "detail": "電話番号付きの音声通話SIM。タイプA（au回線）・タイプD（ドコモ回線）。",
+        "priceMode": "capacity",
+        "capacity": "1GB／3GB／6GB",
+        "capacityOptions": [
+          {
+            "capacity": "1GB",
+            "price": 1078
+          },
+          {
+            "capacity": "3GB",
+            "price": 1320
+          },
+          {
+            "capacity": "6GB",
+            "price": 1870
+          }
+        ],
+        "sim": "音声SIM／音声eSIM（対応条件は公式確認）",
+        "voice": "国内通話料・通話オプションは別途。",
+        "conditions": "初月無料。2回線目以降のモバイル複数回線割等は対象条件を確認。",
+        "extra": "余ったデータ容量は翌月繰越。エンタメフリー・オプション等は別料金。",
+        "url": "https://join.biglobe.ne.jp/mobile/plan/",
+        "verifiedAt": "2026-12-24"
+      },
+      {
+        "name": "データSIM（ベーシック）",
+        "detail": "音声通話を使わないデータ通信専用SIM。",
+        "priceMode": "capacity",
+        "capacity": "3GB／6GB（公開料金表で確認できる容量）",
+        "capacityOptions": [
+          {
+            "capacity": "3GB",
+            "price": 990
+          },
+          {
+            "capacity": "6GB",
+            "price": 1595
+          }
+        ],
+        "sim": "データSIM／SMS付きデータSIM（タイプ・回線により異なる）",
+        "voice": "音声通話なし。SMS機能の有無・料金はSIMタイプ別に公式確認。",
+        "conditions": "データSIMはタイプD等、利用可能な回線・容量に制限あり。",
+        "extra": "シェアSIMの追加料金は別プラン項目を参照。",
+        "url": "https://join.biglobe.ne.jp/mobile/plan/",
+        "verifiedAt": "2026-12-24"
+      },
+      {
+        "name": "シェアSIM追加（音声）",
+        "detail": "3GB以上のシェア可能プランに追加する音声SIM。主回線のデータ容量を複数SIMで共有。",
+        "price": 990,
+        "capacity": "主回線のデータ容量を共有",
+        "sim": "音声シェアSIM",
+        "voice": "音声通話料・SMS送信料は別途。",
+        "conditions": "音声通話SIMのシェア可能プランに最大4枚追加。",
+        "extra": "追加手数料3,300円／枚、SIMカード準備料433円／枚。",
+        "url": "https://join.biglobe.ne.jp/mobile/plan/share-sim/",
+        "verifiedAt": "2026-12-24"
+      },
+      {
+        "name": "シェアSIM追加（データ）",
+        "detail": "主回線のデータ容量を共有するデータ専用SIM。",
+        "price": 220,
+        "capacity": "主回線のデータ容量を共有",
+        "sim": "データシェアSIM",
+        "voice": "音声通話なし。SMS機能なし。",
+        "conditions": "3GB以上のシェア可能プラン。タイプDのみ。最大4枚。",
+        "extra": "追加手数料3,300円／枚、SIMカード準備料433円／枚。",
+        "url": "https://join.biglobe.ne.jp/mobile/plan/share-sim/",
+        "verifiedAt": "2026-12-24"
+      }
+    ]
   },
   {
     "id": "nihon-tsushin",
@@ -1605,7 +1679,93 @@ window.FOLIO_PROVIDERS = [
     "channel": "店舗・オンライン",
     "summary": "九州を中心に店舗展開するMVNO。回線タイプ・九電やBBIQとのセット条件を確認します。",
     "status": "現行ブランド",
-    "website": "https://www.qtmobile.jp/"
+    "website": "https://www.qtmobile.jp/",
+    "plans": [
+      {
+        "name": "データ＋通話コース",
+        "detail": "ドコモ・au・ソフトバンクの3回線から選べる音声通話SIM。",
+        "priceMode": "capacity",
+        "capacity": "2GB／4GB／6GB／10GB／20GB／30GB／50GB",
+        "capacityOptions": [
+          {
+            "capacity": "2GB",
+            "price": 1100
+          },
+          {
+            "capacity": "4GB",
+            "price": 1540
+          },
+          {
+            "capacity": "6GB",
+            "price": 1760
+          },
+          {
+            "capacity": "10GB",
+            "price": 1980
+          },
+          {
+            "capacity": "20GB",
+            "price": 2200
+          },
+          {
+            "capacity": "30GB",
+            "price": 2860
+          },
+          {
+            "capacity": "50GB",
+            "price": 3630
+          }
+        ],
+        "sim": "音声SIM",
+        "voice": "国内通話11円／30秒。通話オプション別途。",
+        "conditions": "九電・BBIQとのセット割で料金が変わる。上記は通常料金。",
+        "extra": "回線タイプ別にSMS料金・機能が異なる。",
+        "url": "https://www.qtmobile.jp/price/",
+        "verifiedAt": "2026-12-24"
+      },
+      {
+        "name": "データコース",
+        "detail": "音声通話を使わないデータ通信専用コース。",
+        "priceMode": "capacity",
+        "capacity": "2GB／4GB／6GB／10GB／20GB／30GB／50GB",
+        "capacityOptions": [
+          {
+            "capacity": "2GB",
+            "price": 770
+          },
+          {
+            "capacity": "4GB",
+            "price": 990
+          },
+          {
+            "capacity": "6GB",
+            "price": 1430
+          },
+          {
+            "capacity": "10GB",
+            "price": 1650
+          },
+          {
+            "capacity": "20GB",
+            "price": 1870
+          },
+          {
+            "capacity": "30GB",
+            "price": 2530
+          },
+          {
+            "capacity": "50GB",
+            "price": 3300
+          }
+        ],
+        "sim": "データSIM",
+        "voice": "音声通話なし。SMS月額料金は回線タイプにより異なる。",
+        "conditions": "ドコモ・au・ソフトバンク回線。上記は基本料金。",
+        "extra": "データ容量追加50円／100MB。",
+        "url": "https://www.qtmobile.jp/price/",
+        "verifiedAt": "2026-12-24"
+      }
+    ]
   },
   {
     "id": "links",
@@ -1619,7 +1779,252 @@ window.FOLIO_PROVIDERS = [
     "channel": "オンライン",
     "summary": "ゲーム連携やカウントフリーオプションを特徴とするMVNO。対象サービス条件を確認します。",
     "status": "現行ブランド",
-    "website": "https://linksMate.jp/"
+    "website": "https://linksMate.jp/",
+    "plans": [
+      {
+        "name": "LinksMate（音声通話＋SMS＋データ）",
+        "detail": "100MB〜1.5TBから容量を選択。音声通話・SMS・データ通信のセット。",
+        "priceMode": "capacity",
+        "capacity": "100MB〜1.5TB（容量選択制）",
+        "capacityOptions": [
+          {
+            "capacity": "100MB",
+            "price": 517
+          },
+          {
+            "capacity": "200MB",
+            "price": 627
+          },
+          {
+            "capacity": "300MB",
+            "price": 660
+          },
+          {
+            "capacity": "400MB",
+            "price": 682
+          },
+          {
+            "capacity": "500MB",
+            "price": 715
+          },
+          {
+            "capacity": "1GB",
+            "price": 737
+          },
+          {
+            "capacity": "2GB",
+            "price": 770
+          },
+          {
+            "capacity": "3GB",
+            "price": 902
+          },
+          {
+            "capacity": "4GB",
+            "price": 1078
+          },
+          {
+            "capacity": "5GB",
+            "price": 1210
+          },
+          {
+            "capacity": "6GB",
+            "price": 1342
+          },
+          {
+            "capacity": "7GB",
+            "price": 1463
+          },
+          {
+            "capacity": "8GB",
+            "price": 1606
+          },
+          {
+            "capacity": "9GB",
+            "price": 1705
+          },
+          {
+            "capacity": "15GB",
+            "price": 1870
+          },
+          {
+            "capacity": "18GB",
+            "price": 2090
+          }
+        ],
+        "sim": "音声SIM＋SMS＋データ",
+        "voice": "通常22円／30秒。MatePhone利用時11円／30秒。10分かけ放題935円／月。",
+        "conditions": "全プランで容量シェア機能・カウントフリーオプション利用可能。",
+        "extra": "5Gオプション無料。100MB〜1.5TBの全38容量。",
+        "url": "https://www.linksmate.jp/plan/",
+        "verifiedAt": "2026-12-24"
+      },
+      {
+        "name": "LinksMate（SMS＋データ）",
+        "detail": "SMS機能付きデータSIM。",
+        "priceMode": "capacity",
+        "capacity": "100MB〜1.5TB（容量選択制）",
+        "capacityOptions": [
+          {
+            "capacity": "100MB",
+            "price": 297
+          },
+          {
+            "capacity": "200MB",
+            "price": 407
+          },
+          {
+            "capacity": "300MB",
+            "price": 440
+          },
+          {
+            "capacity": "400MB",
+            "price": 462
+          },
+          {
+            "capacity": "500MB",
+            "price": 495
+          },
+          {
+            "capacity": "1GB",
+            "price": 517
+          },
+          {
+            "capacity": "2GB",
+            "price": 550
+          },
+          {
+            "capacity": "3GB",
+            "price": 682
+          },
+          {
+            "capacity": "4GB",
+            "price": 858
+          },
+          {
+            "capacity": "5GB",
+            "price": 990
+          },
+          {
+            "capacity": "6GB",
+            "price": 1122
+          },
+          {
+            "capacity": "7GB",
+            "price": 1243
+          },
+          {
+            "capacity": "8GB",
+            "price": 1386
+          },
+          {
+            "capacity": "9GB",
+            "price": 1485
+          },
+          {
+            "capacity": "15GB",
+            "price": 1650
+          },
+          {
+            "capacity": "18GB",
+            "price": 1870
+          }
+        ],
+        "sim": "SMS＋データSIM",
+        "voice": "音声通話なし。SMS送信料別途。",
+        "conditions": "容量シェア機能利用可能。",
+        "url": "https://www.linksmate.jp/plan/",
+        "verifiedAt": "2026-12-24"
+      },
+      {
+        "name": "LinksMate（データ通信のみ）",
+        "detail": "データ通信専用SIM。",
+        "priceMode": "capacity",
+        "capacity": "100MB〜1.5TB（容量選択制）",
+        "capacityOptions": [
+          {
+            "capacity": "100MB",
+            "price": 165
+          },
+          {
+            "capacity": "200MB",
+            "price": 275
+          },
+          {
+            "capacity": "300MB",
+            "price": 308
+          },
+          {
+            "capacity": "400MB",
+            "price": 330
+          },
+          {
+            "capacity": "500MB",
+            "price": 363
+          },
+          {
+            "capacity": "1GB",
+            "price": 385
+          },
+          {
+            "capacity": "2GB",
+            "price": 418
+          },
+          {
+            "capacity": "3GB",
+            "price": 550
+          },
+          {
+            "capacity": "4GB",
+            "price": 726
+          },
+          {
+            "capacity": "5GB",
+            "price": 858
+          },
+          {
+            "capacity": "6GB",
+            "price": 990
+          },
+          {
+            "capacity": "7GB",
+            "price": 1111
+          },
+          {
+            "capacity": "8GB",
+            "price": 1254
+          },
+          {
+            "capacity": "9GB",
+            "price": 1353
+          },
+          {
+            "capacity": "15GB",
+            "price": 1518
+          },
+          {
+            "capacity": "18GB",
+            "price": 1738
+          }
+        ],
+        "sim": "データSIM",
+        "voice": "音声通話なし。",
+        "conditions": "容量シェア機能利用可能。",
+        "url": "https://www.linksmate.jp/plan/",
+        "verifiedAt": "2026-12-24"
+      },
+      {
+        "name": "LinksMate SIM追加（容量シェア）",
+        "detail": "1契約内で複数SIMを利用し、契約データ容量をシェア。",
+        "price": 462,
+        "capacity": "契約内のデータ容量を共有",
+        "sim": "追加SIM（音声＋SMS＋データ）",
+        "voice": "SIMタイプ別に通話機能・SMS機能が異なる。",
+        "conditions": "追加SIM月額料金は音声462円、SMS242円、データ110円。最大5回線まで。",
+        "url": "https://www.linksmate.jp/plan/",
+        "verifiedAt": "2026-12-24"
+      }
+    ]
   },
   {
     "id": "excite",
@@ -1633,7 +2038,197 @@ window.FOLIO_PROVIDERS = [
     "channel": "オンライン",
     "summary": "段階制・定額制などのプランを提供するMVNO。現行プランと回線タイプを確認します。",
     "status": "現行ブランド",
-    "website": "https://bb.excite.co.jp/exmb/"
+    "website": "https://bb.excite.co.jp/exmb/",
+    "plans": [
+      {
+        "name": "Fitプラン（音声SIM）",
+        "detail": "毎月の高速データ使用量に応じて料金が決まる段階制。",
+        "priceMode": "capacity",
+        "capacity": "低速のみ〜25GB",
+        "capacityOptions": [
+          {
+            "capacity": "低速のみ",
+            "price": 495
+          },
+          {
+            "capacity": "3GBまで",
+            "price": 690
+          },
+          {
+            "capacity": "7GBまで",
+            "price": 1190
+          },
+          {
+            "capacity": "12GBまで",
+            "price": 1890
+          },
+          {
+            "capacity": "17GBまで",
+            "price": 2750
+          },
+          {
+            "capacity": "25GBまで",
+            "price": 2990
+          }
+        ],
+        "sim": "音声SIM",
+        "voice": "国内通話11円／30秒（エキモバでんわ）。未使用時22円／30秒。",
+        "extra": "追加容量チャージ220円／1GB。",
+        "url": "https://bb.excite.co.jp/exmb/sim/fit/",
+        "verifiedAt": "2026-12-24"
+      },
+      {
+        "name": "Fitプラン（データSIM）",
+        "detail": "データ通信専用。月間利用量に応じた段階制。",
+        "priceMode": "capacity",
+        "capacity": "低速のみ〜25GB",
+        "capacityOptions": [
+          {
+            "capacity": "低速のみ",
+            "price": 385
+          },
+          {
+            "capacity": "3GBまで",
+            "price": 690
+          },
+          {
+            "capacity": "7GBまで",
+            "price": 1080
+          },
+          {
+            "capacity": "12GBまで",
+            "price": 1780
+          },
+          {
+            "capacity": "17GBまで",
+            "price": 2640
+          },
+          {
+            "capacity": "25GBまで",
+            "price": 2880
+          }
+        ],
+        "sim": "データSIM",
+        "voice": "音声通話なし。",
+        "extra": "追加容量チャージ220円／1GB。",
+        "url": "https://bb.excite.co.jp/exmb/sim/fit/",
+        "verifiedAt": "2026-12-24"
+      },
+      {
+        "name": "Fitプラン（SMS SIM）",
+        "detail": "SMS機能付きデータSIM。月間利用量に応じた段階制。",
+        "priceMode": "capacity",
+        "capacity": "低速のみ〜25GB",
+        "capacityOptions": [
+          {
+            "capacity": "低速のみ",
+            "price": 462
+          },
+          {
+            "capacity": "3GBまで",
+            "price": 690
+          },
+          {
+            "capacity": "7GBまで",
+            "price": 1157
+          },
+          {
+            "capacity": "12GBまで",
+            "price": 1857
+          },
+          {
+            "capacity": "17GBまで",
+            "price": 2717
+          },
+          {
+            "capacity": "25GBまで",
+            "price": 2957
+          }
+        ],
+        "sim": "SMS付きデータSIM",
+        "voice": "音声通話なし。SMS送信料別途。",
+        "url": "https://bb.excite.co.jp/exmb/sim/fit/",
+        "verifiedAt": "2026-12-24"
+      },
+      {
+        "name": "Flatプラン（音声SIM）",
+        "detail": "5GB〜50GBから選べる定額制。余った容量は翌月繰越。",
+        "priceMode": "capacity",
+        "capacity": "5GB／14GB／30GB／40GB／50GB",
+        "capacityOptions": [
+          {
+            "capacity": "5GB",
+            "price": 1210
+          },
+          {
+            "capacity": "14GB",
+            "price": 1650
+          },
+          {
+            "capacity": "30GB",
+            "price": 1980
+          },
+          {
+            "capacity": "40GB",
+            "price": 2970
+          },
+          {
+            "capacity": "50GB",
+            "price": 4400
+          }
+        ],
+        "sim": "音声SIM",
+        "voice": "国内通話11円／30秒（エキモバでんわ）。未使用時22円／30秒。",
+        "extra": "最大4枚の追加SIMでデータシェア可能。追加音声SIM528円／枚。",
+        "url": "https://bb.excite.co.jp/exmb/sim/flat/",
+        "verifiedAt": "2026-12-24"
+      },
+      {
+        "name": "Flatプラン（データSIM）",
+        "detail": "5GB〜50GBから選べるデータ通信専用の定額制。",
+        "priceMode": "capacity",
+        "capacity": "5GB／14GB／30GB／40GB／50GB",
+        "capacityOptions": [
+          {
+            "capacity": "5GB",
+            "price": 1100
+          },
+          {
+            "capacity": "14GB",
+            "price": 1540
+          },
+          {
+            "capacity": "30GB",
+            "price": 1870
+          },
+          {
+            "capacity": "40GB",
+            "price": 2860
+          },
+          {
+            "capacity": "50GB",
+            "price": 4290
+          }
+        ],
+        "sim": "データSIM（ドコモ回線）",
+        "voice": "音声通話なし。",
+        "extra": "データシェアの追加SIM料金はタイプ別に公式確認。",
+        "url": "https://bb.excite.co.jp/exmb/sim/flat/",
+        "verifiedAt": "2026-12-24"
+      },
+      {
+        "name": "Flatプラン（データシェア追加SIM）",
+        "detail": "Flatプランの容量を複数SIMで分け合う追加SIM。",
+        "price": 220,
+        "capacity": "主回線の契約容量を共有",
+        "sim": "データSIM追加",
+        "voice": "音声通話なし。",
+        "conditions": "最大4枚まで追加可能。追加SIM種別ごとに月額料金が異なる。",
+        "extra": "音声SIM追加528円／枚、SMS SIM追加462円／枚、データSIM追加220円／枚。",
+        "url": "https://bb.excite.co.jp/exmb/sim/flat/",
+        "verifiedAt": "2026-12-24"
+      }
+    ]
   },
   {
     "id": "dti",
