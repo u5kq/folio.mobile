@@ -297,9 +297,12 @@ window.FOLIO_PROVIDERS = [
         "detail": "データ無制限・PayPayポイント特典型／通話従量制",
         "capacity": "無制限※",
         "price": 10538,
-        "url": "https://www.softbank.jp/mobile/price_plan/",
+        "url": "https://www.softbank.jp/mobile/price_plan/data/paytoku2/",
         "notes": "時間帯等の速度制御あり。直近30日300GB超は最大4.5Mbpsに制御される場合あり。PayPay特典は対象決済・連携・上限等の条件あり。",
-        "verifiedAt": "2026-12-23"
+        "verifiedAt": "2026-12-23",
+        "voice": "国内通話22円／30秒（家族割引グループ内は条件付き無料）。",
+        "addons": "準定額オプション＋：880円／月（1回5分以内の国内通話無料）、定額オプション＋：1,980円／月（国内通話無料）。無料通話対象外あり。",
+        "callSource": "https://www.softbank.jp/mobile/price_plan/"
       },
       {
         "name": "テイガク無制限",
@@ -308,7 +311,10 @@ window.FOLIO_PROVIDERS = [
         "price": 8008,
         "url": "https://www.softbank.jp/mobile/price_plan/data/teigaku-museigen/",
         "notes": "時間帯等の速度制御あり。直近30日300GB超は最大4.5Mbpsに制御される場合あり。",
-        "verifiedAt": "2026-12-23"
+        "verifiedAt": "2026-12-23",
+        "voice": "国内通話22円／30秒（家族割引グループ内は条件付き無料）。",
+        "addons": "準定額オプション＋：880円／月（1回5分以内の国内通話無料）、定額オプション＋：1,980円／月（国内通話無料）。無料通話対象外あり。",
+        "callSource": "https://www.softbank.jp/mobile/price_plan/"
       },
       {
         "name": "ミニフィット2",
@@ -326,9 +332,12 @@ window.FOLIO_PROVIDERS = [
             "price": 6358
           }
         ],
-        "url": "https://www.softbank.jp/mobile/price_plan/",
+        "url": "https://www.softbank.jp/mobile/price_plan/data/minifit2/",
         "notes": "実際の月間データ使用量（GB）により2段階で料金が変わります。2GBまで5,258円、2GB超～5GBは6,358円。",
-        "verifiedAt": "2026-12-23"
+        "verifiedAt": "2026-12-23",
+        "voice": "国内通話22円／30秒（家族割引グループ内は条件付き無料）。",
+        "addons": "準定額オプション＋：880円／月（1回5分以内の国内通話無料）、定額オプション＋：1,980円／月（国内通話無料）。無料通話対象外あり。",
+        "callSource": "https://www.softbank.jp/mobile/price_plan/"
       },
       {
         "name": "スマホデビュープラン2",
