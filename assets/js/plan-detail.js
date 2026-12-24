@@ -28,7 +28,7 @@ if(plan.priceMode==='tiered'&&Array.isArray(plan.tiers))priceText=plan.tiers.map
 else if(Number.isFinite(plan.price))priceText=money(plan.price)+'／月';
 else if(plan.priceMode==='usage')priceText='利用量・購入内容により変動';
 put('plan-price',priceText);put('plan-price-hero',priceText);
-put('plan-capacity-hero',plan.capacity||'容量は公式確認');
+put('plan-capacity-hero',plan.capacity||'容量は公式確認');put('plan-status',plan.status||'現行プラン・公式情報掲載');
 put('plan-source-date','最終確認日：'+(plan.verifiedAt||'未確認'));
 put('plan-source-hero','確認日：'+(plan.verifiedAt||'未確認'));
 put('source-note',host(plan.url||p.website)+' の公式案内を参照。掲載情報は確認日時点の内容です。');
