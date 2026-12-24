@@ -40,7 +40,10 @@ window.FOLIO_PROVIDERS = [
         "conditions": "みんなドコモ割、ドコモ光セット割／home 5Gセット割、dカードお支払割など。併用・対象条件は公式確認。",
         "cancel": "契約期間・解約金・短期解約時条件は申込内容と約款を確認。",
         "url": "https://www.docomo.ne.jp/charge/",
-        "verifiedAt": "2026-12-23"
+        "verifiedAt": "2026-12-23",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       },
       {
         "name": "ドコモ ポイ活 MAX",
@@ -55,7 +58,10 @@ window.FOLIO_PROVIDERS = [
         "initial": "契約事務手数料等は手続き方法により異なるため公式確認。",
         "cancel": "契約約款・解約条件を公式確認。",
         "url": "https://www.docomo.ne.jp/charge/",
-        "verifiedAt": "2026-12-23"
+        "verifiedAt": "2026-12-23",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       },
       {
         "name": "ドコモ ポイ活 20",
@@ -80,7 +86,10 @@ window.FOLIO_PROVIDERS = [
         "initial": "契約事務手数料等は手続き方法により異なるため公式確認。",
         "cancel": "契約約款・解約条件を公式確認。",
         "url": "https://www.docomo.ne.jp/charge/",
-        "verifiedAt": "2026-12-23"
+        "verifiedAt": "2026-12-23",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       },
       {
         "name": "ドコモ mini2",
@@ -105,7 +114,10 @@ window.FOLIO_PROVIDERS = [
         "initial": "契約事務手数料等は手続き方法により異なるため公式確認。",
         "cancel": "契約約款・解約条件を公式確認。",
         "url": "https://www.docomo.ne.jp/charge/docomo_mini2/",
-        "verifiedAt": "2026-12-23"
+        "verifiedAt": "2026-12-23",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       },
       {
         "name": "ドコモ mini",
@@ -129,7 +141,8 @@ window.FOLIO_PROVIDERS = [
         "initial": "新規受付終了。",
         "cancel": "既存契約の変更・解約条件を公式確認。",
         "url": "https://www.docomo.ne.jp/charge/docomo_mini/",
-        "verifiedAt": "2026-12-23"
+        "verifiedAt": "2026-12-23",
+        "simCategory": "voice"
       }
     ],
     "theme": "docomo"
@@ -161,7 +174,10 @@ window.FOLIO_PROVIDERS = [
         "initial": "契約事務手数料等は手続き方法により異なる。",
         "cancel": "契約約款・解約条件を公式確認。",
         "url": "https://www.au.com/mobile/charge/smartphone/plan/auvaluelink/",
-        "verifiedAt": "2026-12-23"
+        "verifiedAt": "2026-12-23",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       },
       {
         "name": "auバリューリンク マネ活2",
@@ -175,7 +191,10 @@ window.FOLIO_PROVIDERS = [
         "initial": "契約事務手数料等は手続き方法により異なる。",
         "url": "https://www.au.com/mobile/charge/smartphone/plan/auvaluelink-moneyact2/",
         "verifiedAt": "2026-12-23",
-        "price": 9328
+        "price": 9328,
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       },
       {
         "name": "使い放題MAX＋ 5G／4G",
@@ -189,7 +208,10 @@ window.FOLIO_PROVIDERS = [
         "initial": "契約事務手数料等は手続き方法により異なる。",
         "url": "https://www.au.com/mobile/information/charge/plan/",
         "verifiedAt": "2026-12-23",
-        "price": 8008
+        "price": 8008,
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       },
       {
         "name": "スマホミニプラン＋",
@@ -217,7 +239,10 @@ window.FOLIO_PROVIDERS = [
         "extra": "5GB超過時の速度・料金条件を確認。",
         "initial": "契約事務手数料等は手続き方法により異なる。",
         "url": "https://www.au.com/mobile/information/charge/plan/",
-        "verifiedAt": "2026-12-23"
+        "verifiedAt": "2026-12-23",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       },
       {
         "name": "U18バリュープラン",
@@ -241,7 +266,10 @@ window.FOLIO_PROVIDERS = [
             "maxGB": 20,
             "price": 4048
           }
-        ]
+        ],
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       }
     ],
     "discounts": [
@@ -302,7 +330,10 @@ window.FOLIO_PROVIDERS = [
         "verifiedAt": "2026-12-23",
         "voice": "国内通話22円／30秒（家族割引グループ内は条件付き無料）。",
         "addons": "準定額オプション＋：880円／月（1回5分以内の国内通話無料）、定額オプション＋：1,980円／月（国内通話無料）。無料通話対象外あり。",
-        "callSource": "https://www.softbank.jp/mobile/price_plan/"
+        "callSource": "https://www.softbank.jp/mobile/price_plan/",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "verify"
       },
       {
         "name": "テイガク無制限",
@@ -314,7 +345,10 @@ window.FOLIO_PROVIDERS = [
         "verifiedAt": "2026-12-23",
         "voice": "国内通話22円／30秒（家族割引グループ内は条件付き無料）。",
         "addons": "準定額オプション＋：880円／月（1回5分以内の国内通話無料）、定額オプション＋：1,980円／月（国内通話無料）。無料通話対象外あり。",
-        "callSource": "https://www.softbank.jp/mobile/price_plan/"
+        "callSource": "https://www.softbank.jp/mobile/price_plan/",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "verify"
       },
       {
         "name": "ミニフィット2",
@@ -337,7 +371,10 @@ window.FOLIO_PROVIDERS = [
         "verifiedAt": "2026-12-23",
         "voice": "国内通話22円／30秒（家族割引グループ内は条件付き無料）。",
         "addons": "準定額オプション＋：880円／月（1回5分以内の国内通話無料）、定額オプション＋：1,980円／月（国内通話無料）。無料通話対象外あり。",
-        "callSource": "https://www.softbank.jp/mobile/price_plan/"
+        "callSource": "https://www.softbank.jp/mobile/price_plan/",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "verify"
       },
       {
         "name": "スマホデビュープラン2",
@@ -359,7 +396,10 @@ window.FOLIO_PROVIDERS = [
           }
         ],
         "conditions": "5～18歳の新規契約、または対象年齢・条件でのガラケーからのりかえ／機種変更、60歳以上の対象条件あり。家族回線数・PayPayカード種別等で割引が変わり、一部割引と併用不可。",
-        "voice": "国内通話 22円／30秒（無料通話・通話オプションの対象条件は公式確認）。"
+        "voice": "国内通話 22円／30秒（無料通話・通話オプションの対象条件は公式確認）。",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "verify"
       }
     ],
     "discounts": [
@@ -439,7 +479,10 @@ window.FOLIO_PROVIDERS = [
         "extra": "海外ローミング2GB／月等。通信エリア・公平利用条件を確認。",
         "initial": "契約事務手数料等は公式確認。",
         "url": "https://network.mobile.rakuten.co.jp/fee/saikyo-plan/detail/",
-        "verifiedAt": "2026-12-23"
+        "verifiedAt": "2026-12-23",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       },
       {
         "name": "Rakuten最強U-NEXT",
@@ -452,7 +495,10 @@ window.FOLIO_PROVIDERS = [
         "initial": "公式確認。",
         "url": "https://network.mobile.rakuten.co.jp/fee/unext/",
         "verifiedAt": "2026-12-23",
-        "price": 4378
+        "price": 4378,
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       }
     ],
     "discounts": [
@@ -529,7 +575,10 @@ window.FOLIO_PROVIDERS = [
         "initial": "事務手数料0円。端末代金等別途。",
         "cancel": "契約約款・解約条件を公式確認。",
         "url": "https://ahamo.com/plan/index.html",
-        "verifiedAt": "2026-12-23"
+        "verifiedAt": "2026-12-23",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       }
     ],
     "theme": "ahamo"
@@ -571,7 +620,10 @@ window.FOLIO_PROVIDERS = [
         "initial": "オンライン申込の手数料・条件は公式確認。",
         "cancel": "契約約款・解約条件を公式確認。",
         "url": "https://www.linemo.jp/plan/index.html",
-        "verifiedAt": "2026-12-23"
+        "verifiedAt": "2026-12-23",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       },
       {
         "name": "LINEMOベストプランV",
@@ -585,7 +637,10 @@ window.FOLIO_PROVIDERS = [
         "extra": "LINEギガフリー対象外通信・速度制御条件あり。",
         "initial": "オンライン申込の手数料・条件は公式確認。",
         "url": "https://www.linemo.jp/plan/index.html",
-        "verifiedAt": "2026-12-23"
+        "verifiedAt": "2026-12-23",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       }
     ],
     "theme": "linemo"
@@ -684,7 +739,10 @@ window.FOLIO_PROVIDERS = [
           }
         ],
         "verifiedAt": "2026-12-23",
-        "priceMode": "usage"
+        "priceMode": "usage",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       }
     ],
     "theme": "povo"
@@ -716,7 +774,10 @@ window.FOLIO_PROVIDERS = [
         "extra": "データ増量オプション等あり。",
         "initial": "契約事務手数料等は手続き方法により異なる。",
         "url": "https://www.ymobile.jp/plan/",
-        "verifiedAt": "2026-12-23"
+        "verifiedAt": "2026-12-23",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       },
       {
         "name": "シンプル3 M",
@@ -730,7 +791,10 @@ window.FOLIO_PROVIDERS = [
         "extra": "データ増量オプション等あり。",
         "initial": "契約事務手数料等は手続き方法により異なる。",
         "url": "https://www.ymobile.jp/plan/",
-        "verifiedAt": "2026-12-23"
+        "verifiedAt": "2026-12-23",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       },
       {
         "name": "シンプル3 L",
@@ -744,7 +808,10 @@ window.FOLIO_PROVIDERS = [
         "extra": "データ増量オプション等あり。",
         "initial": "契約事務手数料等は手続き方法により異なる。",
         "url": "https://www.ymobile.jp/plan/",
-        "verifiedAt": "2026-12-23"
+        "verifiedAt": "2026-12-23",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       }
     ],
     "discounts": [
@@ -816,7 +883,10 @@ window.FOLIO_PROVIDERS = [
         "initial": "契約事務手数料等は手続き方法により異なる。",
         "cancel": "契約約款・解約条件を公式確認。",
         "url": "https://www.uqwimax.jp/mobile/plan/tokutoku2/",
-        "verifiedAt": "2026-12-23"
+        "verifiedAt": "2026-12-23",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       },
       {
         "name": "コミコミプランバリュー",
@@ -830,7 +900,10 @@ window.FOLIO_PROVIDERS = [
         "extra": "容量超過後最大1Mbps、50GB超で最大128kbpsの条件あり。",
         "initial": "契約事務手数料等は手続き方法により異なる。",
         "url": "https://www.uqwimax.jp/mobile/plan/komikomi-pv/",
-        "verifiedAt": "2026-12-23"
+        "verifiedAt": "2026-12-23",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       }
     ],
     "theme": "uqmobile"
@@ -861,7 +934,10 @@ window.FOLIO_PROVIDERS = [
         "extra": "データシェア・繰越対応。",
         "initial": "初期費用・SIM発行手数料等は申込条件を確認。",
         "url": "https://www.iijmio.jp/gigaplan/",
-        "verifiedAt": "2026-12-23"
+        "verifiedAt": "2026-12-23",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       },
       {
         "name": "5ギガプラン（音声SIM）",
@@ -875,7 +951,10 @@ window.FOLIO_PROVIDERS = [
         "extra": "データシェア・繰越対応。",
         "initial": "初期費用・SIM発行手数料等は申込条件を確認。",
         "url": "https://www.iijmio.jp/gigaplan/",
-        "verifiedAt": "2026-12-23"
+        "verifiedAt": "2026-12-23",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       },
       {
         "name": "10ギガプラン（音声SIM）",
@@ -889,7 +968,10 @@ window.FOLIO_PROVIDERS = [
         "extra": "データシェア・繰越対応。",
         "initial": "初期費用・SIM発行手数料等は申込条件を確認。",
         "url": "https://www.iijmio.jp/gigaplan/",
-        "verifiedAt": "2026-12-23"
+        "verifiedAt": "2026-12-23",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       },
       {
         "name": "15ギガプラン（音声SIM）",
@@ -903,7 +985,10 @@ window.FOLIO_PROVIDERS = [
         "extra": "データシェア・繰越対応。",
         "initial": "初期費用・SIM発行手数料等は申込条件を確認。",
         "url": "https://www.iijmio.jp/gigaplan/",
-        "verifiedAt": "2026-12-23"
+        "verifiedAt": "2026-12-23",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       },
       {
         "name": "25ギガプラン（音声SIM）",
@@ -917,7 +1002,10 @@ window.FOLIO_PROVIDERS = [
         "extra": "データシェア・繰越対応。",
         "initial": "初期費用・SIM発行手数料等は申込条件を確認。",
         "url": "https://www.iijmio.jp/gigaplan/",
-        "verifiedAt": "2026-12-23"
+        "verifiedAt": "2026-12-23",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       },
       {
         "name": "35ギガプラン（音声SIM）",
@@ -931,7 +1019,10 @@ window.FOLIO_PROVIDERS = [
         "extra": "データシェア・繰越対応。",
         "initial": "初期費用・SIM発行手数料等は申込条件を確認。",
         "url": "https://www.iijmio.jp/gigaplan/",
-        "verifiedAt": "2026-12-23"
+        "verifiedAt": "2026-12-23",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       },
       {
         "name": "45ギガプラン（音声SIM）",
@@ -945,7 +1036,10 @@ window.FOLIO_PROVIDERS = [
         "extra": "データシェア・繰越対応。",
         "initial": "初期費用・SIM発行手数料等は申込条件を確認。",
         "url": "https://www.iijmio.jp/gigaplan/",
-        "verifiedAt": "2026-12-23"
+        "verifiedAt": "2026-12-23",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       },
       {
         "name": "55ギガプラン（音声SIM）",
@@ -959,7 +1053,10 @@ window.FOLIO_PROVIDERS = [
         "extra": "データシェア・繰越対応。",
         "initial": "初期費用・SIM発行手数料等は申込条件を確認。",
         "url": "https://www.iijmio.jp/gigaplan/",
-        "verifiedAt": "2026-12-23"
+        "verifiedAt": "2026-12-23",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       }
     ],
     "theme": "iijmio"
@@ -1004,7 +1101,10 @@ window.FOLIO_PROVIDERS = [
         "extra": "容量超過後最大200kbps。",
         "initial": "契約事務手数料・SIM発行料等は公式確認。",
         "url": "https://mineo.jp/price/mypita/",
-        "verifiedAt": "2026-12-23"
+        "verifiedAt": "2026-12-23",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       },
       {
         "name": "マイピタ 7GB（デュアルタイプ）",
@@ -1018,7 +1118,10 @@ window.FOLIO_PROVIDERS = [
         "extra": "容量超過後最大200kbps。",
         "initial": "契約事務手数料・SIM発行料等は公式確認。",
         "url": "https://mineo.jp/price/mypita/",
-        "verifiedAt": "2026-12-23"
+        "verifiedAt": "2026-12-23",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       },
       {
         "name": "マイピタ 15GB（デュアルタイプ）",
@@ -1032,7 +1135,10 @@ window.FOLIO_PROVIDERS = [
         "extra": "容量超過後最大200kbps。",
         "initial": "契約事務手数料・SIM発行料等は公式確認。",
         "url": "https://mineo.jp/price/mypita/",
-        "verifiedAt": "2026-12-23"
+        "verifiedAt": "2026-12-23",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       },
       {
         "name": "マイピタ 30GB（デュアルタイプ）",
@@ -1046,7 +1152,10 @@ window.FOLIO_PROVIDERS = [
         "extra": "容量超過後最大200kbps。",
         "initial": "契約事務手数料・SIM発行料等は公式確認。",
         "url": "https://mineo.jp/price/mypita/",
-        "verifiedAt": "2026-12-23"
+        "verifiedAt": "2026-12-23",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       },
       {
         "name": "マイピタ 50GB（デュアルタイプ）",
@@ -1060,7 +1169,10 @@ window.FOLIO_PROVIDERS = [
         "extra": "容量超過後最大200kbps。",
         "initial": "契約事務手数料・SIM発行料等は公式確認。",
         "url": "https://mineo.jp/price/mypita/",
-        "verifiedAt": "2026-12-23"
+        "verifiedAt": "2026-12-23",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       },
       {
         "name": "マイそく スタンダード",
@@ -1073,7 +1185,10 @@ window.FOLIO_PROVIDERS = [
         "extra": "平日12〜13時は最大32kbps（プレミアムを除く）。",
         "initial": "契約事務手数料等は公式確認。",
         "url": "https://mineo.jp/price/mysoku/",
-        "verifiedAt": "2026-12-23"
+        "verifiedAt": "2026-12-23",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "verify"
       },
       {
         "name": "マイそく プレミアム",
@@ -1086,7 +1201,10 @@ window.FOLIO_PROVIDERS = [
         "extra": "平日12〜13時は最大200kbps。",
         "initial": "契約事務手数料等は公式確認。",
         "url": "https://mineo.jp/price/mysoku/",
-        "verifiedAt": "2026-12-23"
+        "verifiedAt": "2026-12-23",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "verify"
       }
     ],
     "theme": "mineo"
@@ -1204,7 +1322,10 @@ window.FOLIO_PROVIDERS = [
         "initial": "SIMカード1回線につき3,300円（税込）。エントリーパッケージ等の例外あり。",
         "cancel": "契約期間・解約条件は最新の重要事項説明書を確認。",
         "url": "https://aeonmobile.jp/plan/",
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-24",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       },
       {
         "name": "シェア音声プラン（容量選択）",
@@ -1301,7 +1422,10 @@ window.FOLIO_PROVIDERS = [
         "initial": "SIMカード1回線につき3,300円（税込）。",
         "cancel": "契約条件・SIM追加／削除手続きは公式確認。",
         "url": "https://aeonmobile.jp/plan/",
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-24",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       }
     ]
   },
@@ -1343,7 +1467,10 @@ window.FOLIO_PROVIDERS = [
         "conditions": "初月無料。2回線目以降のモバイル複数回線割等は対象条件を確認。",
         "extra": "余ったデータ容量は翌月繰越。エンタメフリー・オプション等は別料金。",
         "url": "https://join.biglobe.ne.jp/mobile/plan/",
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-24",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       },
       {
         "name": "データSIM（ベーシック）",
@@ -1377,7 +1504,10 @@ window.FOLIO_PROVIDERS = [
         "conditions": "データSIMはタイプD等、利用可能な回線・容量に制限あり。",
         "extra": "シェアSIMの追加料金は別プラン項目を参照。",
         "url": "https://join.biglobe.ne.jp/mobile/plan/",
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-24",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "sms-data"
       },
       {
         "name": "シェアSIM追加（音声）",
@@ -1389,7 +1519,10 @@ window.FOLIO_PROVIDERS = [
         "conditions": "音声通話SIMのシェア可能プランに最大4枚追加。",
         "extra": "追加手数料3,300円／枚、SIMカード準備料433円／枚。",
         "url": "https://join.biglobe.ne.jp/mobile/plan/share-sim/",
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-24",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       },
       {
         "name": "シェアSIM追加（データ）",
@@ -1401,7 +1534,10 @@ window.FOLIO_PROVIDERS = [
         "conditions": "3GB以上のシェア可能プラン。タイプDのみ。最大4枚。",
         "extra": "追加手数料3,300円／枚、SIMカード準備料433円／枚。",
         "url": "https://join.biglobe.ne.jp/mobile/plan/share-sim/",
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-24",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "verify"
       }
     ]
   },
@@ -1432,7 +1568,10 @@ window.FOLIO_PROVIDERS = [
         "initial": "契約事務手数料・SIM発行料は申込窓口・キャンペーンにより異なるため公式確認。",
         "cancel": "最低利用期間・解約金・MNP転出条件は最新の重要事項説明書・約款を確認。",
         "verifiedAt": "2026-12-24",
-        "url": "https://www.nihontsushin.com/service/index.html"
+        "url": "https://www.nihontsushin.com/service/index.html",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       },
       {
         "name": "合理的みんなのプラン",
@@ -1447,7 +1586,10 @@ window.FOLIO_PROVIDERS = [
         "initial": "契約事務手数料・SIM発行料は申込窓口・キャンペーンにより異なるため公式確認。",
         "cancel": "最低利用期間・解約金・MNP転出条件は最新の重要事項説明書・約款を確認。",
         "verifiedAt": "2026-12-24",
-        "url": "https://www.nihontsushin.com/service/index.html"
+        "url": "https://www.nihontsushin.com/service/index.html",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       },
       {
         "name": "合理的50GBプラン",
@@ -1462,7 +1604,10 @@ window.FOLIO_PROVIDERS = [
         "initial": "契約事務手数料・SIM発行料は申込窓口・キャンペーンにより異なるため公式確認。",
         "cancel": "最低利用期間・解約金・MNP転出条件は最新の重要事項説明書・約款を確認。",
         "verifiedAt": "2026-12-24",
-        "url": "https://www.nihontsushin.com/service/index.html"
+        "url": "https://www.nihontsushin.com/service/index.html",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       },
       {
         "name": "ネットだけプラン",
@@ -1477,7 +1622,10 @@ window.FOLIO_PROVIDERS = [
         "initial": "契約事務手数料・SIM発行料は申込窓口・キャンペーンにより異なるため公式確認。",
         "cancel": "最低利用期間・解約金・MNP転出条件は最新の重要事項説明書・約款を確認。",
         "verifiedAt": "2026-12-24",
-        "url": "https://www.nihontsushin.com/service/index.html"
+        "url": "https://www.nihontsushin.com/service/index.html",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "data"
       }
     ]
   },
@@ -2005,7 +2153,10 @@ window.FOLIO_PROVIDERS = [
         "initial": "契約事務手数料・SIM発行料は申込窓口・キャンペーンにより異なるため公式確認。",
         "cancel": "最低利用期間・解約金・MNP転出条件は最新の重要事項説明書・約款を確認。",
         "verifiedAt": "2026-12-24",
-        "url": "https://his-mobile.com/news20260828-2.html"
+        "url": "https://his-mobile.com/news20260828-2.html",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       }
     ]
   },
@@ -2100,7 +2251,10 @@ window.FOLIO_PROVIDERS = [
         "initial": "契約事務手数料3,300円（税込）。AプランSU等、一部免除条件あり。",
         "cancel": "契約期間の縛りなし・契約解除料なし（詳細は重要事項説明書確認）。",
         "url": "https://www.jcom.co.jp/service/mobile/price/",
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-24",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       }
     ]
   },
@@ -2158,7 +2312,10 @@ window.FOLIO_PROVIDERS = [
         "conditions": "九電・BBIQとのセット割で料金が変わる。上記は通常料金。",
         "extra": "回線タイプ別にSMS料金・機能が異なる。",
         "url": "https://www.qtmobile.jp/price/",
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-24",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       },
       {
         "name": "データコース",
@@ -2200,7 +2357,10 @@ window.FOLIO_PROVIDERS = [
         "conditions": "ドコモ・au・ソフトバンク回線。上記は基本料金。",
         "extra": "データ容量追加50円／100MB。",
         "url": "https://www.qtmobile.jp/price/",
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-24",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "data"
       }
     ]
   },
@@ -2294,7 +2454,10 @@ window.FOLIO_PROVIDERS = [
         "conditions": "全プランで容量シェア機能・カウントフリーオプション利用可能。",
         "extra": "5Gオプション無料。100MB〜1.5TBの全38容量。",
         "url": "https://www.linksmate.jp/plan/",
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-24",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       },
       {
         "name": "LinksMate（SMS＋データ）",
@@ -2371,7 +2534,10 @@ window.FOLIO_PROVIDERS = [
         "voice": "音声通話なし。SMS送信料別途。",
         "conditions": "容量シェア機能利用可能。",
         "url": "https://www.linksmate.jp/plan/",
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-24",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "sms-data"
       },
       {
         "name": "LinksMate（データ通信のみ）",
@@ -2448,7 +2614,10 @@ window.FOLIO_PROVIDERS = [
         "voice": "音声通話なし。",
         "conditions": "容量シェア機能利用可能。",
         "url": "https://www.linksmate.jp/plan/",
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-24",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "data"
       },
       {
         "name": "LinksMate SIM追加（音声＋SMS＋データ）",
@@ -2459,7 +2628,10 @@ window.FOLIO_PROVIDERS = [
         "voice": "通話料別途。",
         "conditions": "追加SIM月額462円。最大5回線まで。",
         "url": "https://www.linksmate.jp/plan/",
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-24",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       },
       {
         "name": "LinksMate SIM追加（SMS＋データ）",
@@ -2470,7 +2642,10 @@ window.FOLIO_PROVIDERS = [
         "voice": "音声通話なし。",
         "conditions": "追加SIM月額242円。最大5回線まで。",
         "url": "https://www.linksmate.jp/plan/",
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-24",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "sms-data"
       },
       {
         "name": "LinksMate SIM追加（データのみ）",
@@ -2481,7 +2656,10 @@ window.FOLIO_PROVIDERS = [
         "voice": "音声通話・SMSなし。",
         "conditions": "追加SIM月額110円。最大5回線まで。",
         "url": "https://www.linksmate.jp/plan/",
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-24",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "data"
       }
     ]
   },
@@ -2534,7 +2712,10 @@ window.FOLIO_PROVIDERS = [
         "voice": "国内通話11円／30秒（エキモバでんわ）。未使用時22円／30秒。",
         "extra": "追加容量チャージ220円／1GB。",
         "url": "https://bb.excite.co.jp/exmb/sim/fit/",
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-24",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       },
       {
         "name": "Fitプラン（データSIM）",
@@ -2571,7 +2752,10 @@ window.FOLIO_PROVIDERS = [
         "voice": "音声通話なし。",
         "extra": "追加容量チャージ220円／1GB。",
         "url": "https://bb.excite.co.jp/exmb/sim/fit/",
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-24",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "data"
       },
       {
         "name": "Fitプラン（SMS SIM）",
@@ -2607,7 +2791,10 @@ window.FOLIO_PROVIDERS = [
         "sim": "SMS付きデータSIM",
         "voice": "音声通話なし。SMS送信料別途。",
         "url": "https://bb.excite.co.jp/exmb/sim/fit/",
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-24",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "sms-data"
       },
       {
         "name": "Flatプラン（音声SIM）",
@@ -2640,7 +2827,10 @@ window.FOLIO_PROVIDERS = [
         "voice": "国内通話11円／30秒（エキモバでんわ）。未使用時22円／30秒。",
         "extra": "最大4枚の追加SIMでデータシェア可能。追加音声SIM528円／枚。",
         "url": "https://bb.excite.co.jp/exmb/sim/flat/",
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-24",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "voice"
       },
       {
         "name": "Flatプラン（データSIM）",
@@ -2673,7 +2863,10 @@ window.FOLIO_PROVIDERS = [
         "voice": "音声通話なし。",
         "extra": "データシェアの追加SIM料金はタイプ別に公式確認。",
         "url": "https://bb.excite.co.jp/exmb/sim/flat/",
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-24",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "data"
       },
       {
         "name": "Flatプラン（データシェア追加SIM）",
@@ -2685,7 +2878,10 @@ window.FOLIO_PROVIDERS = [
         "conditions": "最大4枚まで追加可能。追加SIM種別ごとに月額料金が異なる。",
         "extra": "音声SIM追加528円／枚、SMS SIM追加462円／枚、データSIM追加220円／枚。",
         "url": "https://bb.excite.co.jp/exmb/sim/flat/",
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-24",
+        "status": "受付状況・対象条件を公式確認",
+        "availability": "verify",
+        "simCategory": "data"
       }
     ]
   },
