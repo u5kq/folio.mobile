@@ -185,3 +185,11 @@
 
 .plan-discount-confirm{display:flex!important;align-items:flex-start;gap:8px!important;padding:10px 11px;margin:0 0 8px;background:#fff;border:1px solid #deddd5;border-radius:6px;font-size:10px;line-height:1.6;color:#333}
 .plan-discount-confirm input{flex:0 0 15px;width:15px;height:15px;min-height:0;margin:1px 0 0;accent-color:#222}
+
+/* Apple-like finish selector in the sales estimate */
+.sales-color-swatches{display:flex;flex-wrap:wrap;align-items:flex-start;gap:9px;margin:0;padding:4px 0 12px;grid-column:1/-1}
+.sales-color-chip{display:flex;flex-direction:column;align-items:center;gap:6px;min-width:50px;padding:3px 4px 6px;border:0;background:transparent;color:#333;cursor:pointer}
+.sales-color-chip>span{display:block;width:28px;height:28px;border-radius:50%;background:var(--swatch-color);border:1px solid #0002;outline:2px solid transparent;outline-offset:3px;transition:outline-color .15s,transform .15s}
+.sales-color-chip:hover>span{transform:scale(1.07)}.sales-color-chip.is-selected>span{outline-color:#222}
+.sales-color-chip small{font-size:9px;white-space:nowrap;color:#666}
+@media(max-width:600px){.sales-color-swatches{gap:7px}.sales-color-chip{min-width:45px}.sales-color-chip>span{width:26px;height:26px}}
