@@ -1102,7 +1102,207 @@ window.FOLIO_PROVIDERS = [
     "channel": "イオン店舗・オンライン",
     "summary": "全国のイオン店舗でも相談できるMVNO。容量の選択肢や家族シェアを確認します。",
     "status": "現行ブランド",
-    "website": "https://aeonmobile.jp/"
+    "website": "https://aeonmobile.jp/",
+    "plans": [
+      {
+        "name": "音声プラン（容量選択）",
+        "detail": "0.5GB〜150GBから選べる音声SIM向け月額プラン。家族でデータ容量を分け合うシェア音声プランも選択可能。",
+        "priceMode": "capacity",
+        "capacity": "0.5GB〜150GB（容量選択制）",
+        "capacityOptions": [
+          {
+            "capacity": "0.5GB",
+            "price": 803
+          },
+          {
+            "capacity": "1GB",
+            "price": 858
+          },
+          {
+            "capacity": "2GB",
+            "price": 968
+          },
+          {
+            "capacity": "3GB",
+            "price": 1078
+          },
+          {
+            "capacity": "4GB",
+            "price": 1188
+          },
+          {
+            "capacity": "5GB",
+            "price": 1298
+          },
+          {
+            "capacity": "6GB",
+            "price": 1408
+          },
+          {
+            "capacity": "7GB",
+            "price": 1518
+          },
+          {
+            "capacity": "8GB",
+            "price": 1628
+          },
+          {
+            "capacity": "9GB",
+            "price": 1738
+          },
+          {
+            "capacity": "10GB",
+            "price": 1848
+          },
+          {
+            "capacity": "20GB",
+            "price": 1958
+          },
+          {
+            "capacity": "30GB",
+            "price": 2508
+          },
+          {
+            "capacity": "40GB",
+            "price": 3058
+          },
+          {
+            "capacity": "50GB",
+            "price": 3608
+          },
+          {
+            "capacity": "60GB",
+            "price": 4158
+          },
+          {
+            "capacity": "70GB",
+            "price": 4708
+          },
+          {
+            "capacity": "80GB",
+            "price": 5258
+          },
+          {
+            "capacity": "90GB",
+            "price": 5808
+          },
+          {
+            "capacity": "100GB",
+            "price": 6358
+          },
+          {
+            "capacity": "150GB",
+            "price": 9108
+          }
+        ],
+        "voice": "国内通話 11円／30秒（一部対象外番号あり）。",
+        "addons": "定額かけ放題オプションあり。料金・対象通話は公式確認。",
+        "extra": "高速データ容量超過後は最大200kbps。余ったデータの繰越・シェア条件は契約タイプを確認。",
+        "conditions": "音声プランは1人利用、シェア音声プランは複数SIMで容量共有。ドコモ回線／au回線を選択。イオンゴールドカード割等は対象条件を確認。",
+        "sim": "音声SIM／データSIM／シェア音声プラン。ドコモ・au回線（タイプ別）。",
+        "initial": "SIMカード1回線につき3,300円（税込）。エントリーパッケージ等の例外あり。",
+        "cancel": "契約期間・解約条件は最新の重要事項説明書を確認。",
+        "url": "https://aeonmobile.jp/plan/",
+        "verifiedAt": "2026-12-24"
+      },
+      {
+        "name": "シェア音声プラン（容量選択）",
+        "detail": "1人目の音声SIMを基本に、2〜8人でデータ容量を分け合うプラン。回線数に応じた追加SIM料金・音声利用料が発生。",
+        "priceMode": "capacity",
+        "capacity": "1GB〜150GB（合計容量を共有）",
+        "capacityOptions": [
+          {
+            "capacity": "1GB",
+            "price": 1188
+          },
+          {
+            "capacity": "2GB",
+            "price": 1298
+          },
+          {
+            "capacity": "3GB",
+            "price": 1408
+          },
+          {
+            "capacity": "4GB",
+            "price": 1518
+          },
+          {
+            "capacity": "5GB",
+            "price": 1628
+          },
+          {
+            "capacity": "6GB",
+            "price": 1738
+          },
+          {
+            "capacity": "7GB",
+            "price": 1848
+          },
+          {
+            "capacity": "8GB",
+            "price": 1958
+          },
+          {
+            "capacity": "9GB",
+            "price": 2068
+          },
+          {
+            "capacity": "10GB",
+            "price": 2178
+          },
+          {
+            "capacity": "20GB",
+            "price": 2288
+          },
+          {
+            "capacity": "30GB",
+            "price": 2838
+          },
+          {
+            "capacity": "40GB",
+            "price": 3388
+          },
+          {
+            "capacity": "50GB",
+            "price": 3938
+          },
+          {
+            "capacity": "60GB",
+            "price": 4488
+          },
+          {
+            "capacity": "70GB",
+            "price": 5038
+          },
+          {
+            "capacity": "80GB",
+            "price": 5588
+          },
+          {
+            "capacity": "90GB",
+            "price": 6138
+          },
+          {
+            "capacity": "100GB",
+            "price": 6688
+          },
+          {
+            "capacity": "150GB",
+            "price": 9438
+          }
+        ],
+        "voice": "音声SIM追加分は1人につき月額220円（税込）。国内通話11円／30秒。",
+        "addons": "SIMカード追加料金・定額かけ放題は人数とSIM種別で異なる。",
+        "extra": "2〜8人でデータ容量を共有。SIM追加料・音声利用料が別途加算されます。",
+        "conditions": "1人目のシェア基本料に、追加SIM利用料・音声利用料を加算。人数別の合計額は公式料金表で確認。",
+        "sim": "音声SIM・データSIMを組み合わせ可能。ドコモ・au回線（タイプ別）。",
+        "initial": "SIMカード1回線につき3,300円（税込）。",
+        "cancel": "契約条件・SIM追加／削除手続きは公式確認。",
+        "url": "https://aeonmobile.jp/plan/",
+        "verifiedAt": "2026-12-24"
+      }
+    ]
   },
   {
     "id": "biglobe",
@@ -1130,7 +1330,69 @@ window.FOLIO_PROVIDERS = [
     "channel": "オンライン",
     "summary": "合理的な料金プランを掲げるMVNO。データ量・通話条件・追加データを確認します。",
     "status": "現行ブランド",
-    "website": "https://www.nihontsushin.com/"
+    "website": "https://www.nihontsushin.com/",
+    "plans": [
+      {
+        "name": "合理的シンプル290プラン",
+        "detail": "月額基本料290円で1GB付き。小容量利用向け。",
+        "price": 290,
+        "capacity": "1GB",
+        "voice": "国内通話 11円／30秒。無料通話なし。",
+        "addons": "5分かけ放題＋390円／月、月70分無料通話＋390円／月、通話かけ放題＋1,600円／月。",
+        "extra": "追加データ1GBあたり220円。追加容量の上限等はマイページで設定。",
+        "conditions": "ドコモ回線。音声SIM／eSIM。通話専用アプリ不要。",
+        "sim": "音声SIM／eSIM（プランにより異なる）",
+        "initial": "契約事務手数料・SIM発行料は申込窓口・キャンペーンにより異なるため公式確認。",
+        "cancel": "最低利用期間・解約金・MNP転出条件は最新の重要事項説明書・約款を確認。",
+        "verifiedAt": "2026-12-24",
+        "url": "https://www.nihontsushin.com/service/index.html"
+      },
+      {
+        "name": "合理的みんなのプラン",
+        "detail": "20GB付き。5分かけ放題または月70分無料通話のいずれかを選択できる。",
+        "price": 1390,
+        "capacity": "20GB",
+        "voice": "5分以内の国内通話無料、または月70分まで無料通話のいずれかを選択。超過分は11円／30秒。",
+        "addons": "通話かけ放題＋1,600円／月。",
+        "extra": "追加データ1GBあたり220円。",
+        "conditions": "ドコモ回線。音声SIM／eSIM。無料通話方式は申込時に選択。",
+        "sim": "音声SIM／eSIM（プランにより異なる）",
+        "initial": "契約事務手数料・SIM発行料は申込窓口・キャンペーンにより異なるため公式確認。",
+        "cancel": "最低利用期間・解約金・MNP転出条件は最新の重要事項説明書・約款を確認。",
+        "verifiedAt": "2026-12-24",
+        "url": "https://www.nihontsushin.com/service/index.html"
+      },
+      {
+        "name": "合理的50GBプラン",
+        "detail": "50GB付き。5分かけ放題または月70分無料通話を選択できる大容量プラン。",
+        "price": 2178,
+        "capacity": "50GB",
+        "voice": "5分以内の国内通話無料、または月70分まで無料通話のいずれかを選択。超過分は11円／30秒。",
+        "addons": "通話かけ放題＋1,200円／月。",
+        "extra": "追加データ1GBあたり220円。",
+        "conditions": "ドコモ回線。音声SIM／eSIM。無料通話方式は申込時に選択。",
+        "sim": "音声SIM／eSIM（プランにより異なる）",
+        "initial": "契約事務手数料・SIM発行料は申込窓口・キャンペーンにより異なるため公式確認。",
+        "cancel": "最低利用期間・解約金・MNP転出条件は最新の重要事項説明書・約款を確認。",
+        "verifiedAt": "2026-12-24",
+        "url": "https://www.nihontsushin.com/service/index.html"
+      },
+      {
+        "name": "ネットだけプラン",
+        "detail": "音声通話なしのデータ通信専用プラン。20GBまで利用可能。",
+        "price": 1200,
+        "capacity": "20GB（データ専用）",
+        "voice": "音声通話なし。",
+        "addons": "音声通話オプションなし。",
+        "extra": "1GB以下の月は119円。追加データは20GB単位1,200円。",
+        "conditions": "ドコモ回線。データ通信専用SIM。",
+        "sim": "データ専用SIM／eSIM",
+        "initial": "契約事務手数料・SIM発行料は申込窓口・キャンペーンにより異なるため公式確認。",
+        "cancel": "最低利用期間・解約金・MNP転出条件は最新の重要事項説明書・約款を確認。",
+        "verifiedAt": "2026-12-24",
+        "url": "https://www.nihontsushin.com/service/index.html"
+      }
+    ]
   },
   {
     "id": "bmobile",
@@ -1186,7 +1448,54 @@ window.FOLIO_PROVIDERS = [
     "channel": "オンライン・一部店頭",
     "summary": "旅行会社系のモバイルブランド。プランごとの回線・通話条件を確認します。",
     "status": "現行ブランド",
-    "website": "https://his-mobile.com/"
+    "website": "https://his-mobile.com/",
+    "plans": [
+      {
+        "name": "自由自在3.0プラン",
+        "detail": "100MB〜30GBから容量を選べる音声SIMプラン。20GB・30GBは6分かけ放題込み。",
+        "priceMode": "capacity",
+        "capacity": "100MB〜30GB",
+        "capacityOptions": [
+          {
+            "capacity": "100MB",
+            "price": 280
+          },
+          {
+            "capacity": "1GB",
+            "price": 550
+          },
+          {
+            "capacity": "3GB",
+            "price": 770
+          },
+          {
+            "capacity": "7GB",
+            "price": 990
+          },
+          {
+            "capacity": "10GB",
+            "price": 1299
+          },
+          {
+            "capacity": "20GB",
+            "price": 1699
+          },
+          {
+            "capacity": "30GB",
+            "price": 1999
+          }
+        ],
+        "voice": "国内通話 9円／30秒。20GB・30GBは6分かけ放題込み。",
+        "addons": "6分かけ放題＋500円／月（20GB・30GBは基本料金に込み）。完全かけ放題＋1,480円／月。",
+        "extra": "データ容量超過後の速度・追加データ条件は公式確認。",
+        "conditions": "2026年9月17日提供開始。海外eSIM 4GB・15日間を年1回提供する付帯特典あり。対象国・条件を確認。",
+        "sim": "音声SIM／eSIM（対応条件を公式確認）",
+        "initial": "契約事務手数料・SIM発行料は申込窓口・キャンペーンにより異なるため公式確認。",
+        "cancel": "最低利用期間・解約金・MNP転出条件は最新の重要事項説明書・約款を確認。",
+        "verifiedAt": "2026-12-24",
+        "url": "https://his-mobile.com/news20260828-2.html"
+      }
+    ]
   },
   {
     "id": "y-u-mobile",
@@ -1242,7 +1551,46 @@ window.FOLIO_PROVIDERS = [
     "channel": "オンライン・J:COM窓口",
     "summary": "ケーブルテレビ事業者J:COMのモバイルサービス。J:COMサービスとのセット条件を確認します。",
     "status": "現行ブランド",
-    "website": "https://www.jcom.co.jp/service/mobile/"
+    "website": "https://www.jcom.co.jp/service/mobile/",
+    "plans": [
+      {
+        "name": "J:COM MOBILE Aプラン ST／SU",
+        "detail": "1GB・5GB・10GB・20GB・50GBから選べる音声プラン。対象J:COMサービス利用者はデータ盛で容量増量。",
+        "priceMode": "capacity",
+        "capacity": "1GB／5GB／10GB／20GB／50GB（データ盛適用で最大60GB）",
+        "capacityOptions": [
+          {
+            "capacity": "1GB",
+            "price": 1408
+          },
+          {
+            "capacity": "5GB",
+            "price": 1958
+          },
+          {
+            "capacity": "10GB",
+            "price": 2508
+          },
+          {
+            "capacity": "20GB",
+            "price": 3058
+          },
+          {
+            "capacity": "50GB",
+            "price": 3828
+          }
+        ],
+        "voice": "国内通話 22円／30秒。",
+        "addons": "5分かけ放題＋550円／月、60分かけ放題＋1,650円／月。",
+        "extra": "容量超過後は1GB・5GBプラン最大200kbps、10GB・20GB・50GBプラン最大1Mbps。余った容量は翌月末まで繰越。",
+        "conditions": "対象J:COMサービス（ネット・テレビ・電気・固定電話等）との組み合わせでデータ盛。容量増量後は5GB・10GB・20GB・30GB・60GB。家族全員適用等の詳細条件は公式確認。",
+        "sim": "音声SIM（ST）／eSIM（SU）。au回線。",
+        "initial": "契約事務手数料3,300円（税込）。AプランSU等、一部免除条件あり。",
+        "cancel": "契約期間の縛りなし・契約解除料なし（詳細は重要事項説明書確認）。",
+        "url": "https://www.jcom.co.jp/service/mobile/price/",
+        "verifiedAt": "2026-12-24"
+      }
+    ]
   },
   {
     "id": "qt",
