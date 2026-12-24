@@ -1349,7 +1349,7 @@ window.FOLIO_PROVIDERS = [
         "name": "データSIM（ベーシック）",
         "detail": "音声通話を使わないデータ通信専用SIM。",
         "priceMode": "capacity",
-        "capacity": "3GB／6GB（公開料金表で確認できる容量）",
+        "capacity": "3GB／6GB／12GB／20GB／30GB",
         "capacityOptions": [
           {
             "capacity": "3GB",
@@ -1358,6 +1358,18 @@ window.FOLIO_PROVIDERS = [
           {
             "capacity": "6GB",
             "price": 1595
+          },
+          {
+            "capacity": "12GB",
+            "price": 2970
+          },
+          {
+            "capacity": "20GB",
+            "price": 4950
+          },
+          {
+            "capacity": "30GB",
+            "price": 7425
           }
         ],
         "sim": "データSIM／SMS付きデータSIM（タイプ・回線により異なる）",
@@ -2014,13 +2026,35 @@ window.FOLIO_PROVIDERS = [
         "verifiedAt": "2026-12-24"
       },
       {
-        "name": "LinksMate SIM追加（容量シェア）",
-        "detail": "1契約内で複数SIMを利用し、契約データ容量をシェア。",
+        "name": "LinksMate SIM追加（音声＋SMS＋データ）",
+        "detail": "同一契約内で追加する音声通話対応SIM。契約データ容量をシェア。",
         "price": 462,
-        "capacity": "契約内のデータ容量を共有",
-        "sim": "追加SIM（音声＋SMS＋データ）",
-        "voice": "SIMタイプ別に通話機能・SMS機能が異なる。",
-        "conditions": "追加SIM月額料金は音声462円、SMS242円、データ110円。最大5回線まで。",
+        "capacity": "主回線の契約容量を共有",
+        "sim": "音声＋SMS＋データSIM",
+        "voice": "通話料別途。",
+        "conditions": "追加SIM月額462円。最大5回線まで。",
+        "url": "https://www.linksmate.jp/plan/",
+        "verifiedAt": "2026-12-24"
+      },
+      {
+        "name": "LinksMate SIM追加（SMS＋データ）",
+        "detail": "同一契約内で追加するSMS付きデータSIM。契約データ容量をシェア。",
+        "price": 242,
+        "capacity": "主回線の契約容量を共有",
+        "sim": "SMS＋データSIM",
+        "voice": "音声通話なし。",
+        "conditions": "追加SIM月額242円。最大5回線まで。",
+        "url": "https://www.linksmate.jp/plan/",
+        "verifiedAt": "2026-12-24"
+      },
+      {
+        "name": "LinksMate SIM追加（データのみ）",
+        "detail": "同一契約内で追加するデータ専用SIM。契約データ容量をシェア。",
+        "price": 110,
+        "capacity": "主回線の契約容量を共有",
+        "sim": "データSIM",
+        "voice": "音声通話・SMSなし。",
+        "conditions": "追加SIM月額110円。最大5回線まで。",
         "url": "https://www.linksmate.jp/plan/",
         "verifiedAt": "2026-12-24"
       }
