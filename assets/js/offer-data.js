@@ -87,7 +87,7 @@ window.FOLIO_OFFERS={
  ]
 
 /* Normalize provenance metadata for the current official-source snapshot. */
-for(const item of window.FOLIO_OFFERS.devicePrices||[]){item.verifiedAt=item.verifiedAt||window.FOLIO_OFFERS.verifiedAt;item.priceBasis=item.priceBasis||'通信会社公式掲載価格・税込（容量・購入経路は要確認）';}
+for(const item of window.FOLIO_OFFERS.devicePrices||[]){item.verifiedAt=item.verifiedAt||window.FOLIO_OFFERS.verifiedAt;item.storage=item.storage||(/(128|256|512|1024|2048)\\s*GB/i.exec(item.label||'')||[])[0]||null;item.priceBasis=item.priceBasis||'通信会社公式掲載価格・税込（容量・購入経路は要確認）';}
 for(const item of window.FOLIO_OFFERS.planDiscounts||[]){item.verifiedAt=item.verifiedAt||window.FOLIO_OFFERS.verifiedAt;item.verificationRequired=true;}
 for(const item of window.FOLIO_OFFERS.campaigns||[]){item.verifiedAt=item.verifiedAt||window.FOLIO_OFFERS.verifiedAt;item.verificationRequired=true;}
 };
