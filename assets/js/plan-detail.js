@@ -13,7 +13,7 @@ document.documentElement.style.setProperty('--plan-accent',color[0]);document.do
 document.title=plan.name+' | '+p.name+' | folio.mobile';
 put('provider-crumb',p.name);put('plan-brand-mark',p.brand||p.name);put('plan-name',plan.name);put('plan-intro',plan.detail||'料金・条件の詳細は公式情報をご確認ください。');
 put('plan-status',plan.status||'現行プラン・公式情報掲載');
-put('plan-capacity',plan.capacity||'プラン詳細を確認');
+put('plan-capacity',plan.capacity||'プラン詳細を確認');put('plan-data',plan.capacity||'公式確認待ち');
 put('plan-voice',plan.voice||'公式情報で確認');
 put('plan-sim',plan.sim||'音声SIM／eSIM等、提供条件を公式確認');
 put('plan-initial',plan.initial||'公式確認待ち');
