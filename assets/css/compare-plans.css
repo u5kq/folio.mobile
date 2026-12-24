@@ -5,3 +5,5 @@
 .plan-comparison-table th a{display:inline-block;margin:7px 8px 0 0;font-size:8px;text-decoration:underline;color:#555}.plan-comparison-table th a:first-of-type{padding:6px 8px;background:#222;color:#fff;border-radius:3px;text-decoration:none}
 
 .plan-option-copy>span{font-size:10px;color:#555;line-height:1.65}.plan-option-meta{display:block;font-size:9px;color:#777;line-height:1.6}.plan-option-copy{gap:7px}.plan-option-copy strong{font-size:14px}.plan-comparison-table td{min-width:190px;vertical-align:top;line-height:1.75;white-space:normal;overflow-wrap:anywhere}.plan-comparison-table td.unverified{color:#555}.plan-comparison-table th{line-height:1.6}
+
+.plan-option-copy{min-width:0}.plan-option-copy>span,.plan-option-meta{overflow-wrap:anywhere}.plan-comparison-table td{min-width:190px;max-width:340px;white-space:normal;overflow-wrap:anywhere;line-height:1.7}.plan-comparison-table th{min-width:140px}
