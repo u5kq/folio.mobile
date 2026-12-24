@@ -203,3 +203,84 @@ main>section{scroll-margin-top:84px}
   .brand-detail-copy>p:not(.eyebrow){margin-inline:auto}
   .brand-detail-mark-media{justify-self:center}
 }
+
+
+/* Unified page frame — one centered content axis across the main workspaces */
+:root{
+  --fm-content-width:1180px;
+  --fm-wide-width:1320px;
+  --fm-gutter:clamp(16px,4.5vw,64px);
+}
+.home-hero,
+.catalog-hero,
+.compare-hero,
+.directory-hero,
+.contract-hero{
+  padding-left:max(var(--fm-gutter),calc((100vw - var(--fm-content-width))/2));
+  padding-right:max(var(--fm-gutter),calc((100vw - var(--fm-content-width))/2));
+}
+.home-hero>*,
+.catalog-hero>*,
+.compare-hero>*{
+  max-width:var(--fm-content-width);
+}
+.home-hero>p:last-child,
+.catalog-hero>p:last-child,
+.compare-hero>p:last-child{
+  max-width:680px;
+}
+.home-workspace{
+  width:100%;
+  max-width:var(--fm-wide-width);
+  margin-inline:auto;
+  padding-left:var(--fm-gutter);
+  padding-right:var(--fm-gutter);
+}
+.home-footnote{
+  padding-left:max(var(--fm-gutter),calc((100vw - var(--fm-content-width))/2));
+  padding-right:max(var(--fm-gutter),calc((100vw - var(--fm-content-width))/2));
+}
+.catalog-body,
+.compare-main{
+  width:100%;
+  max-width:var(--fm-wide-width);
+  margin-inline:auto;
+  padding-left:var(--fm-gutter);
+  padding-right:var(--fm-gutter);
+}
+.directory-hero>*{
+  max-width:var(--fm-content-width);
+}
+.sales-pro-hero{
+  width:calc(100% - 2 * var(--fm-gutter));
+  max-width:var(--fm-wide-width);
+  margin-inline:auto;
+}
+.sales-pro-shell{
+  width:calc(100% - 2 * var(--fm-gutter));
+  margin-inline:auto;
+}
+.contract-hero{
+  width:100%;
+}
+.contract-content{
+  width:100%;
+  max-width:var(--fm-wide-width);
+  margin-inline:auto;
+  padding-left:var(--fm-gutter);
+  padding-right:var(--fm-gutter);
+}
+@media(max-width:760px){
+  :root{--fm-gutter:16px}
+  .home-hero,.catalog-hero,.compare-hero,.directory-hero,.contract-hero{
+    padding-left:var(--fm-gutter);
+    padding-right:var(--fm-gutter);
+  }
+  .home-workspace,.catalog-body,.compare-main,.contract-content{
+    padding-left:var(--fm-gutter);
+    padding-right:var(--fm-gutter);
+  }
+  .sales-pro-hero,.sales-pro-shell{
+    width:calc(100% - 24px);
+  }
+}
