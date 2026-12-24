@@ -18,7 +18,7 @@ put('plan-voice',plan.voice||'公式情報で確認');
 put('plan-sim',plan.sim||'音声SIM／eSIM等、提供条件を公式確認');
 put('plan-initial',plan.initial||'公式確認待ち');
 put('plan-addons',plan.addons||'公式確認待ち');
-put('plan-extra',plan.extra||'公式確認待ち');put('plan-data-policy',plan.extra||'公式確認待ち');
+put('plan-extra',plan.extra||plan.notes||'公式確認待ち');put('plan-data-policy',plan.extra||plan.notes||'公式確認待ち');
 put('plan-cancel',plan.cancel||'契約約款・解約条件を公式確認');
 put('plan-conditions',plan.conditions||'割引・キャンペーン・併用条件は公式情報の確認待ちです。');
 put('plan-features',plan.detail||'公式確認待ち');
