@@ -306,3 +306,65 @@ main>section{scroll-margin-top:84px}
 @media(max-width:380px){
  .device-directory-grid,.provider-options,.maker-products{grid-template-columns:minmax(0,1fr)}
 }
+
+
+
+/* Home page — centered editorial composition */
+.home-hero{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding-top:clamp(64px,8vw,104px);
+  padding-bottom:clamp(58px,7vw,88px);
+}
+.home-hero .eyebrow{width:100%;max-width:var(--fm-content-width);margin-inline:auto}
+.home-hero h1{width:100%;max-width:var(--fm-content-width);margin-inline:auto;text-align:center;text-wrap:balance}
+.home-hero>p:last-child{width:100%;max-width:680px;margin:22px auto 0;text-align:center}
+.home-workspace{
+  max-width:var(--fm-content-width);
+  padding-top:clamp(54px,6vw,76px);
+  padding-bottom:clamp(58px,7vw,88px);
+}
+.home-section-heading{
+  width:100%;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  text-align:center;
+  margin-bottom:28px;
+}
+.home-section-heading .eyebrow{margin-inline:auto}
+.home-section-heading h2{text-align:center;text-wrap:balance}
+.home-section-heading>span{margin-inline:auto}
+.home-grid{width:100%;max-width:1100px;margin-inline:auto}
+.home-card{text-align:center;align-items:center}
+.home-card-number{align-self:flex-start}
+.home-card-icon{margin:20px auto 13px}
+.home-card strong,.home-card small{text-align:center}
+.home-card-arrow{right:17px;top:15px}
+.home-footnote{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  text-align:center;
+  padding-top:26px;
+  padding-bottom:26px;
+}
+.home-footnote>span,.home-footnote p,.home-footnote a{width:100%;max-width:760px;text-align:center}
+.home-footnote p{margin-inline:auto}
+.home-footer .footer-bottom{max-width:var(--fm-content-width);margin-inline:auto}
+@media(max-width:760px){
+  .home-hero{padding-top:58px;padding-bottom:52px}
+  .home-hero h1{font-size:clamp(32px,8vw,42px);letter-spacing:-.055em}
+  .home-workspace{padding-inline:16px}
+  .home-grid{max-width:560px}
+  .home-card{align-items:center;text-align:center}
+  .home-card-number{align-self:flex-start}
+  .home-footnote{padding-inline:16px}
+}
