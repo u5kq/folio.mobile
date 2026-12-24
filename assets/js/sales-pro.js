@@ -70,7 +70,8 @@ function onLineChange(e){
  if(key==='campaignId'){updateCampaignUI(card,e.target.value,true);}
  if(key==='campaignConfirmed'){updateEstimate();return;}
  if(key==='planDiscountConfirmed'){applyPlanDiscounts(card);updateEstimate();return;}
- if(key==='deviceColor'){const currentStorage=card.querySelector('[data-key="deviceStorage"]')?.value||'';updateDeviceVariants(card,e.target.value,currentStorage);updateDevicePrice(card);updateDeviceNote(card);updateEstimate();return;}\n if(key==='deviceStorage'){updateDevicePrice(card);updateDeviceNote(card);updateEstimate();return;}
+ if(key==='deviceColor'){const currentStorage=card.querySelector('[data-key="deviceStorage"]')?.value||'';updateDeviceVariants(card,e.target.value,currentStorage);updateDevicePrice(card);updateDeviceNote(card);updateEstimate();return;}
+ if(key==='deviceStorage'){updateDevicePrice(card);updateDeviceNote(card);updateEstimate();return;}
  if(['method','terms','deviceTotal','deviceDiscount','deviceMonthly'].includes(key))updateDeviceNote(card);
  if(key==='fee')delete e.target.dataset.autoPrice;
  if(key==='discount')delete e.target.dataset.planAuto;
